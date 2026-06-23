@@ -67,14 +67,44 @@ def file_list(repo_dir, limit=400):
     return out
 
 
-def localize(model, issue, files):
-    listing = "\n".join(files[:300])
-    p = (f"Issue:\n{issue[:4000]}\n\nSource files:\n{listing}\n\n"
-         "Which 1-3 source files most likely need editing to fix this issue? "
+def _issue_tokens(issue):
+    import re as _re
+    toks = set(t.lower() for t in _re.findall(r"[A-Za-z_][A-Za-z0-9_]{3,}", issue))
+    stop = {"this", "that", "with", "from", "have", "should", "would", "when", "then",
+            "error", "issue", "code", "test", "tests", "python", "self", "none", "true", "false"}
+    return toks - stop
+
+
+def rank_files(repo_dir, files, issue, top=20):
+    """Retrieval: rank source files by how many issue identifiers appear in them."""
+    toks = _issue_tokens(issue)
+    scored = []
+    for rel in files:
+        try:
+            txt = open(os.path.join(repo_dir, rel), errors="ignore").read().lower()
+        except Exception:
+            continue
+        path_bonus = sum(2 for t in toks if t in rel.lower())
+        hits = sum(1 for t in toks if t in txt)
+        s = hits + path_bonus
+        if s > 0:
+            scored.append((s, rel))
+    scored.sort(reverse=True)
+    return [r for _, r in scored[:top]] or files[:top]
+
+
+def localize(model, issue, files, repo_dir):
+    # Retrieval-ranked shortlist first (focuses a weak model on relevant files).
+    shortlist = rank_files(repo_dir, files, issue)
+    listing = "\n".join(shortlist)
+    p = (f"Issue:\n{issue[:4000]}\n\nMost relevant source files (ranked):\n{listing}\n\n"
+         "Which 1-3 of these files most likely need editing to fix the issue? "
+         "Pick the actual buggy SOURCE files (never setup.py or test files). "
          "Reply with ONLY the file paths, one per line.")
     resp = chat(model, p, max_tokens=300)
     picks = [l.strip().strip("`-* ") for l in resp.splitlines() if l.strip()]
-    return [f for f in picks if f in files][:3]
+    picks = [f for f in picks if f in files and os.path.basename(f) != "setup.py"][:3]
+    return picks or [f for f in shortlist if os.path.basename(f) != "setup.py"][:1]
 
 
 def write_repro(model, issue, target_files, repo_dir):
@@ -170,7 +200,7 @@ def main():
             clone(inst["repo"], inst["base_commit"], repo_dir)
             py = make_venv(repo_dir)
             files = file_list(repo_dir)
-            tgt = localize(model0, inst["problem_statement"], files) or files[:1]
+            tgt = localize(model0, inst["problem_statement"], files, repo_dir) or files[:1]
             print("  localized:", tgt, flush=True)
             write_repro(model0, inst["problem_statement"], tgt, repo_dir)
             damascus_fix(repo_dir, py, inst["problem_statement"], tgt)

@@ -21,7 +21,8 @@ produces a patch when the gated loop yields nothing. Patches are scored by the o
 | Run | Resolved | Notes |
 |-----|:--------:|-------|
 | Damascus v1 | **0/4** | self-repro gate never passed; direct-fix failed on large files; one localization hit a test file |
-| **Damascus v2** | **1/4 (25%)** | after fixing localization (exclude tests) + robust direct-fix. Resolved `psf__requests-5414` |
+| Damascus v2 | **1/4 (25%)** | + exclude test files from localization, robust direct-fix. Resolved `psf__requests-5414` |
+| **Damascus v3** | **2/4 (50%)** | + **retrieval-ranked localization** (no more `setup.py`). Resolved `flask-5014` + `requests-5414`; **both non-empty patches resolved** — the 2 misses were *empty* patches |
 
 For reference, frontier agents (Codex/Claude Code) score **~65–75% on the full SWE-bench Verified**
 (published). So on repo-scale agentic SWE, Damascus + open models is **far below frontier** — but
