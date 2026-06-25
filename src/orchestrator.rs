@@ -311,7 +311,7 @@ impl<'a> Orchestrator<'a> {
                 "draft",
                 &format!("sampling {} candidate(s)…", self.cfg.scaling.candidates),
             );
-            let candidates = sample_candidates(
+            let mut candidates = sample_candidates(
                 self.provider,
                 &pool,
                 self.cfg,
@@ -329,6 +329,53 @@ impl<'a> Orchestrator<'a> {
                 default_path.clone(),
             )
             .await;
+
+            // --- 1a. Code-exec solver: for single-file leaves, add one candidate
+            // produced by executing a generated helper program. This is a router
+            // lane for closed-form/codegen tasks; the normal verifier still gates it.
+            if self.cfg.scaling.code_exec {
+                if let Some(path) = default_path.as_deref() {
+                    if let Ok(current) = std::fs::read_to_string(self.root.join(path)) {
+                        if let Some(exec_cand) = crate::generate::code_exec_candidate(
+                            self.provider,
+                            &pool[0],
+                            self.cfg,
+                            &self.root,
+                            path,
+                            prompts::code_exec_system(),
+                            prompts::code_exec_user(task, step, path, &current),
+                        )
+                        .await
+                        {
+                            candidates.push(exec_cand);
+                        }
+                    }
+                }
+            }
+            // --- 1b. Mixture-of-Agents fusion: synthesize one extra candidate
+            // from the peer drafts. Gated like any other candidate (no bypass).
+            if self.cfg.scaling.aggregate && candidates.len() >= 2 {
+                let aggregator = self
+                    .cfg
+                    .models
+                    .judge_ref()
+                    .unwrap_or_else(|_| repairer.clone());
+                let proposals: Vec<String> = candidates.iter().map(|c| c.raw.clone()).collect();
+                self.ui
+                    .phase("aggregate", "fusing drafts (mixture-of-agents)…");
+                if let Some(agg) = crate::generate::aggregate_candidates(
+                    self.provider,
+                    &aggregator,
+                    self.cfg,
+                    prompts::aggregator_system(),
+                    prompts::aggregator_user(task, step, &ctx, &proposals),
+                    default_path.clone(),
+                )
+                .await
+                {
+                    candidates.push(agg);
+                }
+            }
 
             // --- 2 & 3. Verify + select ---
             let (mut last_failure, best_attempt) = match self
@@ -420,7 +467,10 @@ impl<'a> Orchestrator<'a> {
                         continue;
                     }
                 };
-                match self.verify_changes(step, effective_check.as_deref(), &changes).await {
+                match self
+                    .verify_changes(step, effective_check.as_deref(), &changes)
+                    .await
+                {
                     Ok(verdict) if verdict.passed => {
                         self.ui.candidate(0, true, &verdict.summary());
                         match apply_blocks(&self.root, &cand.blocks) {
@@ -680,8 +730,10 @@ impl<'a> Orchestrator<'a> {
         if cmd.is_empty() || cmd.eq_ignore_ascii_case("none") {
             None
         } else {
-            self.ui
-                .dim(&format!("  self-check: {}", cmd.lines().next().unwrap_or("")));
+            self.ui.dim(&format!(
+                "  self-check: {}",
+                cmd.lines().next().unwrap_or("")
+            ));
             Some(cmd)
         }
     }

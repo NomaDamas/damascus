@@ -201,3 +201,70 @@ Output ONE shell command that returns exit 0 only when this step is correctly im
         detail = step.detail,
     )
 }
+
+pub fn aggregator_system() -> String {
+    format!(
+        "You are a senior engineer doing peer review. You are given several candidate\n\
+         solutions to the SAME step from different models. Some may be wrong or partial.\n\
+         Synthesize ONE best solution: take the correct ideas, fix the mistakes, and\n\
+         produce a single coherent change. Do NOT just copy one candidate verbatim unless\n\
+         it is clearly fully correct. Output ONLY edit blocks, no prose.\n\n{EDIT_FORMAT}"
+    )
+}
+
+pub fn aggregator_user(
+    task: &str,
+    step: &Step,
+    file_context: &str,
+    proposals: &[String],
+) -> String {
+    let mut joined = String::new();
+    for (i, p) in proposals.iter().enumerate() {
+        joined.push_str(&format!("\n--- Candidate {} ---\n{}\n", i + 1, p));
+    }
+    format!(
+        r#"Overall task: {task}
+
+Current step: {title}
+Details: {detail}
+
+Relevant files (current contents):
+{file_context}
+
+Candidate solutions from peer models:
+{joined}
+
+Synthesize the single best correct set of edit blocks for THIS step."#,
+        title = step.title,
+        detail = step.detail,
+    )
+}
+
+pub fn code_exec_system() -> String {
+    "You write a small Python 3 helper program that computes a corrected file.\n\
+     Output ONLY the Python program, preferably in one ```python block. The program\n\
+     must print the COMPLETE corrected target file to stdout and nothing else.\n\
+     The program may embed constants and use Python's standard library, but must not\n\
+     use the network or read external files."
+        .to_string()
+}
+
+pub fn code_exec_user(task: &str, step: &Step, target_path: &str, current: &str) -> String {
+    format!(
+        r#"Overall task: {task}
+
+Current step: {title}
+Details: {detail}
+
+Target file path: {target_path}
+Current target file contents:
+```
+{current}
+```
+
+Write a Python 3 program that prints the COMPLETE corrected contents of {target_path}.
+Do not print explanations, logs, markdown, or JSON — stdout must be exactly the final file text."#,
+        title = step.title,
+        detail = step.detail,
+    )
+}

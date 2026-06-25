@@ -287,24 +287,38 @@ def write_config(work: Path, candidates: int) -> None:
     """).replace("__STAGE__", "all"))
 
 
-def write_config_selfverify(work: Path, candidates: int) -> None:
-    """Honest product config: NO answer-key gate; core synthesizes its own check."""
+def write_config_selfverify(work: Path, candidates: int, models: list[str]) -> None:
+    """Honest product config: NO answer-key gate; core synthesizes its own check.
+
+    Uses the supplied model pool as diverse drafters, and a stronger/aggregator
+    role when available. This is general orchestration, not answer-key tuning.
+    """
+    pool = models or [MODEL]
+    pool = [m if m.startswith("openrouter/") else f"openrouter/{m}" for m in pool]
+    planner = pool[0]
+    drafter = pool[0]
+    judge = next((m for m in pool if "gpt-oss-120b" in m), pool[0])
+    repairer = judge
+    drafters = json.dumps(pool)
+    aggregate = "true" if len(pool) > 1 else "false"
     (work / "damascus.toml").write_text(textwrap.dedent(f"""
         [providers.openrouter]
         base_url = "https://openrouter.ai/api/v1"
         api_key_env = "OPENROUTER_API_KEY"
         [models]
-        planner = "{MODEL}"
-        drafter = "{MODEL}"
-        judge = "{MODEL}"
-        repairer = "{MODEL}"
-        drafters = ["{MODEL}"]
+        planner = "{planner}"
+        drafter = "{drafter}"
+        judge = "{judge}"
+        repairer = "{repairer}"
+        drafters = {drafters}
         [scaling]
         candidates = {candidates}
         repair_rounds = 1
         max_recursion = 1
         max_steps = 3
         concurrency = {min(candidates, 8)}
+        aggregate = {aggregate}
+        code_exec = true
         [verify]
         self_verify = true
         timeout_secs = 30
@@ -347,7 +361,7 @@ def main() -> None:
     models = [m.strip() for m in args.models.split(",") if m.strip()] or [MODEL]
     winners: dict[str, str | None] = {}
     if args.self_verify:
-        write_config_selfverify(work, args.candidates)
+        write_config_selfverify(work, args.candidates, models)
     try:
         for stage in STAGES:
             prompt = (BENCH / "stages" / f"{stage}.txt").read_text()

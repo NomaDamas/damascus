@@ -4,6 +4,9 @@
 
 use anyhow::Result;
 use futures::stream::{self, StreamExt};
+use std::path::Path;
+use std::time::{SystemTime, UNIX_EPOCH};
+use tokio::process::Command;
 
 use crate::config::Config;
 use crate::edits::{parse_blocks_fallback, EditBlock};
@@ -114,4 +117,117 @@ pub async fn repair_once(
         temperature,
         model: model.to_string(),
     }))
+}
+fn extract_python_program(text: &str) -> String {
+    let mut lines = text.lines();
+    let mut in_fence = false;
+    let mut body = String::new();
+    for line in lines.by_ref() {
+        if !in_fence {
+            if line.trim_start().starts_with("```") {
+                in_fence = true;
+            }
+            continue;
+        }
+        if line.trim_start().starts_with("```") {
+            return body;
+        }
+        body.push_str(line);
+        body.push('\n');
+    }
+    if body.trim().is_empty() {
+        text.trim().to_string()
+    } else {
+        body
+    }
+}
+
+/// Code-exec solver: ask the model to write a Python helper that prints the full
+/// corrected target file, execute it, and wrap stdout as a full-file replacement.
+/// The normal prefilter/verifier still decides whether the candidate is valid.
+pub async fn code_exec_candidate(
+    provider: &dyn ChatProvider,
+    model: &ModelRef,
+    cfg: &Config,
+    root: &Path,
+    target_path: &str,
+    system: String,
+    user: String,
+) -> Option<Candidate> {
+    let current = std::fs::read_to_string(root.join(target_path)).ok()?;
+    let req = ChatRequest {
+        model: model.clone(),
+        messages: vec![Message::system(system), Message::user(user)],
+        temperature: 0.1,
+        max_tokens: cfg.scaling.max_tokens,
+    };
+    let raw = provider.complete(req).await.ok()?;
+    let program = extract_python_program(&raw);
+    if program.trim().is_empty() {
+        return None;
+    }
+    let nonce = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .ok()?
+        .as_nanos();
+    let dir = std::env::temp_dir().join(format!("damascus-code-exec-{nonce}"));
+    std::fs::create_dir_all(&dir).ok()?;
+    let script = dir.join("solver.py");
+    std::fs::write(&script, program).ok()?;
+    let out = Command::new("python3")
+        .arg(&script)
+        .current_dir(&dir)
+        .kill_on_drop(true)
+        .output()
+        .await
+        .ok()?;
+    let _ = std::fs::remove_dir_all(&dir);
+    if !out.status.success() {
+        return None;
+    }
+    let replace = String::from_utf8(out.stdout).ok()?;
+    if replace.trim().is_empty() || replace == current {
+        return None;
+    }
+    Some(Candidate {
+        index: usize::MAX - 1,
+        raw,
+        blocks: vec![EditBlock {
+            path: target_path.to_string(),
+            search: current,
+            replace,
+        }],
+        temperature: 0.1,
+        model: format!("code-exec:{}", model),
+    })
+}
+
+/// Mixture-of-Agents fusion: one aggregator sample that synthesizes a single
+/// candidate from the peer drafts. Returns None if it yields no parseable edits.
+pub async fn aggregate_candidates(
+    provider: &dyn ChatProvider,
+    model: &ModelRef,
+    cfg: &Config,
+    system: String,
+    user: String,
+    default_path: Option<String>,
+) -> Option<Candidate> {
+    let req = ChatRequest {
+        model: model.clone(),
+        messages: vec![Message::system(system), Message::user(user)],
+        temperature: 0.2,
+        max_tokens: cfg.scaling.max_tokens,
+    };
+    let raw = provider.complete(req).await.ok()?;
+    let blocks = parse_blocks_fallback(&raw, default_path.as_deref());
+    if blocks.is_empty() {
+        return None;
+    }
+    Some(Candidate {
+        index: usize::MAX,
+        raw,
+        blocks,
+        temperature: 0.2,
+        model: format!("moa:{}", model),
+    })
 }

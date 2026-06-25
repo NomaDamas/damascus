@@ -124,6 +124,18 @@ pub struct ScalingConfig {
     /// cheap/fast model's speed. Disable to always best-of-N + judge-select.
     #[serde(default = "default_true")]
     pub early_exit: bool,
+    /// Mixture-of-Agents: after best-of-N, an aggregator model synthesizes one
+    /// extra candidate by fusing all drafts (peer-review synthesis). It passes the
+    /// same objective gate as any other candidate — fusion never bypasses the gate.
+    #[serde(default = "default_true")]
+    pub aggregate: bool,
+    /// Code-exec solver: for single-file leaves, ask a model to write a small
+    /// program that prints the complete corrected target file, execute it, and
+    /// add its output as one extra candidate. This captures closed-form/codegen
+    /// tasks where execution beats direct patching, while still using the normal
+    /// objective verifier before acceptance.
+    #[serde(default = "default_true")]
+    pub code_exec: bool,
 }
 
 impl Default for ScalingConfig {
@@ -139,6 +151,8 @@ impl Default for ScalingConfig {
             concurrency: default_concurrency(),
             explore_temperature: default_explore_temp(),
             early_exit: true,
+            aggregate: true,
+            code_exec: true,
         }
     }
 }

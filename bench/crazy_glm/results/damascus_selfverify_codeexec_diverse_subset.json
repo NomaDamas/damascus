@@ -1,0 +1,216 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "variant": "damascus:gemma4-31b:n4:self_verify",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "harness": "damascus answer.json adapter self_verify",
+  "score": 9,
+  "max_score": 60,
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 0,
+      "seconds": 184.2,
+      "stage_failed": [
+        "rust_sum_body",
+        "json_patch_result"
+      ],
+      "score_after_stage": 8
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 160.0,
+      "stage_failed": [
+        "sha256_hex",
+        "base64url",
+        "stable_sort_ids",
+        "json_pointer_values",
+        "utf8_prefix_7_bytes",
+        "interval_union",
+        "sql_three_valued_results",
+        "leaky_bucket_admissions",
+        "json_patch_error",
+        "canonical_query"
+      ],
+      "score_after_stage": 8
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 2,
+      "seconds": 40.0,
+      "stage_failed": [
+        "csv_fields",
+        "path_normalized",
+        "glob_matches",
+        "shortest_path_len",
+        "critical_path_duration",
+        "lww_value",
+        "roman_numerals",
+        "running_medians",
+        "cidr_contains",
+        "dependency_batches"
+      ],
+      "score_after_stage": 8
+    },
+    {
+      "stage": "saturation",
+      "returncode": 2,
+      "seconds": 139.4,
+      "stage_failed": [
+        "js_event_loop_order",
+        "cron_next_times",
+        "protobuf_varint",
+        "html_escaped",
+        "url_resolved",
+        "c3_mro",
+        "regex_captures",
+        "scc_groups",
+        "http_cache_fresh"
+      ],
+      "score_after_stage": 9
+    }
+  ],
+  "failed": [
+    "rust_sum_body",
+    "json_patch_result",
+    "sha256_hex",
+    "base64url",
+    "stable_sort_ids",
+    "json_pointer_values",
+    "utf8_prefix_7_bytes",
+    "interval_union",
+    "sql_three_valued_results",
+    "leaky_bucket_admissions",
+    "json_patch_error",
+    "canonical_query",
+    "csv_fields",
+    "path_normalized",
+    "glob_matches",
+    "shortest_path_len",
+    "critical_path_duration",
+    "lww_value",
+    "roman_numerals",
+    "running_medians",
+    "cidr_contains",
+    "dependency_batches",
+    "js_event_loop_order",
+    "cron_next_times",
+    "protobuf_varint",
+    "html_escaped",
+    "url_resolved",
+    "c3_mro",
+    "regex_captures",
+    "scc_groups",
+    "http_cache_fresh",
+    "edge_case_01",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_05",
+    "edge_case_06",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": "iter.iter().filter_map(|x| *x).sum::<u32>()",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [
+      "parse",
+      "typecheck",
+      "unit-test",
+      "package"
+    ],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "user=alice token=[REDACTED] path=/tmp/x",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [
+      "d",
+      "a",
+      "B",
+      "c"
+    ],
+    "sha256_hex": "4c5a2e5d6f7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f405162738495a6b7c8d",
+    "base64url": "",
+    "stable_sort_ids": [],
+    "json_pointer_values": [],
+    "utf8_prefix_7_bytes": "",
+    "interval_union": [],
+    "sql_three_valued_results": [],
+    "leaky_bucket_admissions": [],
+    "json_patch_error": "",
+    "canonical_query": "",
+    "csv_fields": [],
+    "path_normalized": "",
+    "glob_matches": [],
+    "shortest_path_len": 0,
+    "critical_path_duration": 0,
+    "lww_value": "",
+    "roman_numerals": [],
+    "running_medians": [],
+    "cidr_contains": [],
+    "dependency_batches": [],
+    "python_slices": [
+      "bd",
+      "fdb",
+      "fd"
+    ],
+    "js_event_loop_order": [],
+    "cron_next_times": [],
+    "protobuf_varint": 0,
+    "html_escaped": "",
+    "url_resolved": "",
+    "c3_mro": [],
+    "regex_captures": [],
+    "scc_groups": [],
+    "http_cache_fresh": [],
+    "edge_case_answers": []
+  },
+  "models": [
+    "google/gemma-4-31b-it",
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.6-27b",
+    "upstage/solar-pro-3"
+  ],
+  "winners": {}
+}

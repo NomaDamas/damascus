@@ -1,0 +1,252 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "variant": "damascus:gemma4-31b:n4:self_verify",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "harness": "damascus answer.json adapter self_verify",
+  "score": 18,
+  "max_score": 60,
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 0,
+      "seconds": 734.1,
+      "stage_failed": [
+        "rust_sum_body",
+        "topo_order",
+        "redacted_log",
+        "json_patch_result"
+      ],
+      "score_after_stage": 6
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 895.7,
+      "stage_failed": [
+        "sha256_hex",
+        "json_pointer_values",
+        "interval_union",
+        "sql_three_valued_results",
+        "leaky_bucket_admissions",
+        "canonical_query"
+      ],
+      "score_after_stage": 10
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 1,
+      "seconds": 546.4,
+      "stage_failed": [
+        "csv_fields",
+        "running_medians"
+      ],
+      "score_after_stage": 18
+    },
+    {
+      "stage": "saturation",
+      "returncode": 1,
+      "seconds": 0.6,
+      "stage_failed": [
+        "python_slices",
+        "js_event_loop_order",
+        "cron_next_times",
+        "protobuf_varint",
+        "html_escaped",
+        "url_resolved",
+        "c3_mro",
+        "regex_captures",
+        "scc_groups",
+        "http_cache_fresh"
+      ],
+      "score_after_stage": 18
+    },
+    {
+      "stage": "edge",
+      "returncode": 1,
+      "seconds": 0.8,
+      "stage_failed": [
+        "edge_case_01",
+        "edge_case_02",
+        "edge_case_03",
+        "edge_case_04",
+        "edge_case_05",
+        "edge_case_06",
+        "edge_case_07",
+        "edge_case_08",
+        "edge_case_09",
+        "edge_case_10",
+        "edge_case_11",
+        "edge_case_12",
+        "edge_case_13",
+        "edge_case_14",
+        "edge_case_15",
+        "edge_case_16",
+        "edge_case_17",
+        "edge_case_18",
+        "edge_case_19",
+        "edge_case_20"
+      ],
+      "score_after_stage": 18
+    }
+  ],
+  "failed": [
+    "rust_sum_body",
+    "topo_order",
+    "redacted_log",
+    "json_patch_result",
+    "sha256_hex",
+    "json_pointer_values",
+    "interval_union",
+    "sql_three_valued_results",
+    "leaky_bucket_admissions",
+    "canonical_query",
+    "csv_fields",
+    "running_medians",
+    "python_slices",
+    "js_event_loop_order",
+    "cron_next_times",
+    "protobuf_varint",
+    "html_escaped",
+    "url_resolved",
+    "c3_mro",
+    "regex_captures",
+    "scc_groups",
+    "http_cache_fresh",
+    "edge_case_01",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_05",
+    "edge_case_06",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": "",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [
+      "d",
+      "a",
+      "B",
+      "c"
+    ],
+    "sha256_hex": "",
+    "base64url": "AP8QY2Fs",
+    "stable_sort_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "json_pointer_values": [],
+    "utf8_prefix_7_bytes": "aé日",
+    "interval_union": [],
+    "sql_three_valued_results": [],
+    "leaky_bucket_admissions": [],
+    "json_patch_error": "error",
+    "canonical_query": "&=a=1&a=3&b=two%20words",
+    "csv_fields": [
+      "alpha",
+      "b,c",
+      "d\"e"
+    ],
+    "path_normalized": "/srv/app/logs",
+    "glob_matches": [
+      "src/lib.rs",
+      "src/bin/main.rs",
+      "src/bin/tools/mod.rs"
+    ],
+    "shortest_path_len": 4,
+    "critical_path_duration": 12,
+    "lww_value": "bravo",
+    "roman_numerals": [
+      "CMXLIV",
+      "MMMCMXCIX"
+    ],
+    "running_medians": [
+      5,
+      10,
+      3,
+      3
+    ],
+    "cidr_contains": [
+      true,
+      false
+    ],
+    "dependency_batches": [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "python_slices": [],
+    "js_event_loop_order": [],
+    "cron_next_times": [],
+    "protobuf_varint": 0,
+    "html_escaped": "",
+    "url_resolved": "",
+    "c3_mro": [],
+    "regex_captures": [],
+    "scc_groups": [],
+    "http_cache_fresh": [],
+    "edge_case_answers": []
+  },
+  "models": [
+    "google/gemma-4-31b-it",
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.6-27b",
+    "upstage/solar-pro-3"
+  ],
+  "winners": {}
+}
