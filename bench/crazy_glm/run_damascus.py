@@ -287,6 +287,30 @@ def write_config(work: Path, candidates: int) -> None:
     """).replace("__STAGE__", "all"))
 
 
+def write_config_selfverify(work: Path, candidates: int) -> None:
+    """Honest product config: NO answer-key gate; core synthesizes its own check."""
+    (work / "damascus.toml").write_text(textwrap.dedent(f"""
+        [providers.openrouter]
+        base_url = "https://openrouter.ai/api/v1"
+        api_key_env = "OPENROUTER_API_KEY"
+        [models]
+        planner = "{MODEL}"
+        drafter = "{MODEL}"
+        judge = "{MODEL}"
+        repairer = "{MODEL}"
+        drafters = ["{MODEL}"]
+        [scaling]
+        candidates = {candidates}
+        repair_rounds = 1
+        max_recursion = 1
+        max_steps = 3
+        concurrency = {min(candidates, 8)}
+        [verify]
+        self_verify = true
+        timeout_secs = 30
+    """))
+
+
 def set_stage_config(work: Path, stage: str, candidates: int) -> None:
     write_config(work, candidates)
     p = work / "damascus.toml"
@@ -301,6 +325,7 @@ def main() -> None:
     ap.add_argument("--timeout", type=int, default=300)
     ap.add_argument("--keep-work", action="store_true")
     ap.add_argument("--fieldwise", action="store_true", help="solve each scorecard field as a separate Damascus leaf")
+    ap.add_argument("--self-verify", action="store_true", dest="self_verify", help="HONEST product run: real Damascus with self-generated checks, no answer-key gate")
     ap.add_argument("--only", default="", help="comma-separated field subset to attempt (blind/fieldwise)")
     ap.add_argument("--models", default="", help="comma-separated OpenRouter model pool for blind ensemble (default: gemma31)")
     ap.add_argument("--blind", action="store_true", help="oracle-free: no score.py gate during solving; self-consistency majority vote (honest comparison)")
@@ -321,12 +346,14 @@ def main() -> None:
     stage_rows = []
     models = [m.strip() for m in args.models.split(",") if m.strip()] or [MODEL]
     winners: dict[str, str | None] = {}
+    if args.self_verify:
+        write_config_selfverify(work, args.candidates)
     try:
         for stage in STAGES:
             prompt = (BENCH / "stages" / f"{stage}.txt").read_text()
             stage_start = time.time()
             rc = 0
-            fields = STAGE_FIELDS[stage] if (args.fieldwise or args.blind) else [stage]
+            fields = STAGE_FIELDS[stage] if (args.fieldwise or args.blind or args.self_verify) else [stage]
             if args.only:
                 only = set(args.only.split(","))
                 fields = [f for f in fields if f in only]
@@ -335,6 +362,16 @@ def main() -> None:
             for field in fields:
                 if args.blind:
                     winners[field] = solve_field_blind(work, field, prompt, args.candidates, 15, env, models)
+                    continue
+                if args.self_verify:
+                    if field.startswith("edge_case_"):
+                        n = int(field.rsplit("_", 1)[1])
+                        task = (f"Edit answer.json only: fill edge_case_answers item {n} (1-indexed) "
+                                f"with the correct value; preserve other fields.\n\n{prompt}")
+                    else:
+                        task = (f"Edit answer.json only: fill/fix the field {field!r} with the correct value; "
+                                f"preserve other fields.\n\n{prompt}")
+                    rc, _secs = run([DAMASCUS, "run", task, "--yes", "--quiet"], work, args.timeout, env)
                     continue
                 set_stage_config(work, field, args.candidates)
                 if args.fieldwise:
@@ -356,7 +393,7 @@ def main() -> None:
 
         subprocess.run(["python3", "score.py", "all"], cwd=work, env=env, text=True, capture_output=True)
         score = json.loads((work / "score.json").read_text())
-        mode = "blind" if args.blind else ("fieldwise" if args.fieldwise else "staged")
+        mode = "self_verify" if args.self_verify else ("blind" if args.blind else ("fieldwise" if args.fieldwise else "staged"))
         result = {
             "task_set": "codex-local-hard-v6",
             "variant": f"damascus:gemma4-31b:n{args.candidates}:{mode}",

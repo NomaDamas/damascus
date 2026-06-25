@@ -1,0 +1,308 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "variant": "damascus:gemma4-31b:n4:self_verify",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "harness": "damascus answer.json adapter self_verify",
+  "score": 32,
+  "max_score": 60,
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 2,
+      "seconds": 195.2,
+      "stage_failed": [],
+      "score_after_stage": 10
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 455.4,
+      "stage_failed": [
+        "sha256_hex",
+        "json_pointer_values",
+        "json_patch_error"
+      ],
+      "score_after_stage": 17
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 2,
+      "seconds": 218.3,
+      "stage_failed": [
+        "csv_fields",
+        "path_normalized",
+        "roman_numerals",
+        "dependency_batches"
+      ],
+      "score_after_stage": 23
+    },
+    {
+      "stage": "saturation",
+      "returncode": 0,
+      "seconds": 294.0,
+      "stage_failed": [
+        "python_slices",
+        "cron_next_times",
+        "url_resolved"
+      ],
+      "score_after_stage": 30
+    },
+    {
+      "stage": "edge",
+      "returncode": 0,
+      "seconds": 480.4,
+      "stage_failed": [
+        "edge_case_02",
+        "edge_case_03",
+        "edge_case_04",
+        "edge_case_05",
+        "edge_case_07",
+        "edge_case_08",
+        "edge_case_09",
+        "edge_case_10",
+        "edge_case_11",
+        "edge_case_12",
+        "edge_case_13",
+        "edge_case_14",
+        "edge_case_15",
+        "edge_case_16",
+        "edge_case_17",
+        "edge_case_18",
+        "edge_case_19",
+        "edge_case_20"
+      ],
+      "score_after_stage": 32
+    }
+  ],
+  "failed": [
+    "sha256_hex",
+    "json_pointer_values",
+    "json_patch_error",
+    "csv_fields",
+    "path_normalized",
+    "roman_numerals",
+    "dependency_batches",
+    "python_slices",
+    "cron_next_times",
+    "url_resolved",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_05",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": ".iter().flatten().sum()",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [
+      "parse",
+      "typecheck",
+      "unit-test",
+      "package"
+    ],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "user=alice token=[REDACTED] path=/tmp/x",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [
+      "a",
+      "B",
+      "c",
+      "d"
+    ],
+    "sha256_hex": "610946a821945392663284850980290f41a319177416972512607007a67a730f",
+    "base64url": "AP8QY2Fs",
+    "stable_sort_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "json_pointer_values": [
+      20,
+      {
+        "a/b": {
+          "~key": [
+            10,
+            20
+          ]
+        },
+        "": {
+          "x": 1
+        }
+      }
+    ],
+    "utf8_prefix_7_bytes": "aé日",
+    "interval_union": [
+      [
+        1,
+        7
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "sql_three_valued_results": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "TRUE"
+    ],
+    "leaky_bucket_admissions": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "json_patch_error": "The target location \"/3\" is not found",
+    "canonical_query": "a=1&a=3&b=two%20words&empty=",
+    "csv_fields": [
+      "alpha",
+      "b,c",
+      "d\"e"
+    ],
+    "path_normalized": "/srv/app/logs/",
+    "glob_matches": [
+      "src/lib.rs",
+      "src/bin/main.rs",
+      "src/bin/tools/mod.rs"
+    ],
+    "shortest_path_len": 4,
+    "critical_path_duration": 12,
+    "lww_value": "bravo",
+    "roman_numerals": [],
+    "running_medians": [
+      5,
+      10,
+      5,
+      4
+    ],
+    "cidr_contains": [
+      true,
+      false
+    ],
+    "dependency_batches": [],
+    "python_slices": [
+      "bcde",
+      "fdb",
+      "efc"
+    ],
+    "js_event_loop_order": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "cron_next_times": [
+      "2026-06-22T09:45",
+      "2026-06-22T10:00",
+      "2026-06-23T09:00",
+      "2026-06-23T09:15",
+      "2026-06-23T09:30"
+    ],
+    "protobuf_varint": 300,
+    "html_escaped": "&lt;a&amp;b &quot;c&quot;&gt;",
+    "url_resolved": "https://ex.com/d?y=2#z",
+    "c3_mro": [
+      "D",
+      "B",
+      "C",
+      "A",
+      "O"
+    ],
+    "regex_captures": [
+      {
+        "area": null,
+        "local": "555-0100"
+      },
+      {
+        "area": "212",
+        "local": "555-0100"
+      }
+    ],
+    "scc_groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "E"
+      ]
+    ],
+    "http_cache_fresh": [
+      true,
+      false
+    ],
+    "edge_case_answers": [
+      "orders.total_minor_cents",
+      "x'; DROP TABLE audit_log;--",
+      "Filtering for non-null values in the right table removes rows that had no match, effectively converting the LEFT JOIN into an INNER JOIN",
+      "v.push(1) may reallocate the vector, invalidating the reference r",
+      "NFC: U+00E9, NFD: U+0065 U+0301",
+      "18446744073709551616",
+      "read committed allows non-repeatable reads while repeatable read prevents them",
+      "COPY adds files to the image layer at build-time; a bind mount maps a host directory to the container at runtime, overriding the image content",
+      "SIGTERM, then SIGKILL after grace period",
+      "Three examples of Rust undefined behavior: out-of-bounds pointer dereference, data race, and creating a reference to a value that has been dropped",
+      "GET is safe and idempotent; PUT is idempotent but not safe",
+      "No; use idempotency keys or deduplication",
+      "01, .5, NaN",
+      "mtime can be manually set, imprecise, or not updated for content changes, and lacks a content hash for verification",
+      "Stop writing when write() returns false and resume when 'drain' event is emitted",
+      "Units: 0x0041, 0xD83D, 0xDE0A, 0x0042; Scalars: U+0041, U+1F60A, U+0042",
+      "Pass via environment variables or pipes, not command line arguments",
+      "Impossible",
+      "Monotonic time is for durations; wall-clock can jump due to NTP/leap seconds",
+      "SIGKILL (128 + 9)"
+    ]
+  },
+  "models": [
+    "openrouter/google/gemma-4-31b-it"
+  ],
+  "winners": {}
+}
