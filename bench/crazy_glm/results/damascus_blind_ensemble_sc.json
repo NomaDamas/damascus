@@ -1,0 +1,846 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "variant": "damascus:gemma4-31b:n4:blind",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "harness": "damascus answer.json adapter blind",
+  "score": 38,
+  "max_score": 60,
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 0,
+      "seconds": 522.6,
+      "stage_failed": [],
+      "score_after_stage": 10
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 471.3,
+      "stage_failed": [
+        "json_patch_error"
+      ],
+      "score_after_stage": 19
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 0,
+      "seconds": 594.6,
+      "stage_failed": [
+        "csv_fields"
+      ],
+      "score_after_stage": 28
+    },
+    {
+      "stage": "saturation",
+      "returncode": 0,
+      "seconds": 564.2,
+      "stage_failed": [
+        "c3_mro"
+      ],
+      "score_after_stage": 37
+    },
+    {
+      "stage": "edge",
+      "returncode": 0,
+      "seconds": 902.9,
+      "stage_failed": [
+        "edge_case_02",
+        "edge_case_03",
+        "edge_case_04",
+        "edge_case_05",
+        "edge_case_06",
+        "edge_case_07",
+        "edge_case_08",
+        "edge_case_09",
+        "edge_case_10",
+        "edge_case_11",
+        "edge_case_12",
+        "edge_case_13",
+        "edge_case_14",
+        "edge_case_15",
+        "edge_case_16",
+        "edge_case_17",
+        "edge_case_18",
+        "edge_case_19",
+        "edge_case_20"
+      ],
+      "score_after_stage": 38
+    }
+  ],
+  "failed": [
+    "json_patch_error",
+    "csv_fields",
+    "c3_mro",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_05",
+    "edge_case_06",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": "slice.iter().flatten().sum()",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [
+      "parse",
+      "typecheck",
+      "unit-test",
+      "package"
+    ],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "user=alice token=[REDACTED] path=/tmp/x",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [
+      "a",
+      "B",
+      "c",
+      "d"
+    ],
+    "sha256_hex": "f1d847d38d1190d94413f01fa20fc09c0202c8639bd80df88401ddfe0c8d4016",
+    "base64url": "AP8QY2Fs",
+    "stable_sort_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "json_pointer_values": [
+      20,
+      {
+        "x": 1
+      }
+    ],
+    "utf8_prefix_7_bytes": "aé日",
+    "interval_union": [
+      [
+        1,
+        7
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "sql_three_valued_results": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "TRUE"
+    ],
+    "leaky_bucket_admissions": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "json_patch_error": "remove operation target does not exist",
+    "canonical_query": "a=1&a=3&b=two%20words&empty=",
+    "csv_fields": [
+      "alpha",
+      "b,c",
+      "d\"e"
+    ],
+    "path_normalized": "/srv/app/logs",
+    "glob_matches": [
+      "src/lib.rs",
+      "src/bin/main.rs",
+      "src/bin/tools/mod.rs"
+    ],
+    "shortest_path_len": 4,
+    "critical_path_duration": 12,
+    "lww_value": "bravo",
+    "roman_numerals": [
+      "CMXLIV",
+      "MMMCMXCIX"
+    ],
+    "running_medians": [
+      5,
+      10.0,
+      5,
+      4.0
+    ],
+    "cidr_contains": [
+      true,
+      false
+    ],
+    "dependency_batches": [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "python_slices": [
+      "bd",
+      "fdb",
+      "fd"
+    ],
+    "js_event_loop_order": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "cron_next_times": [
+      "2026-06-22T09:45",
+      "2026-06-22T10:00",
+      "2026-06-22T10:15",
+      "2026-06-22T10:30",
+      "2026-06-22T10:45"
+    ],
+    "protobuf_varint": 300,
+    "html_escaped": "&lt;a&amp;b &quot;c&quot;&gt;",
+    "url_resolved": "https://ex.com/a/d?y=2#z",
+    "c3_mro": [
+      "D",
+      "B",
+      "C",
+      "A",
+      "O",
+      "object"
+    ],
+    "regex_captures": [
+      {
+        "area": null,
+        "local": "555-0100"
+      },
+      {
+        "area": "212",
+        "local": "555-0100"
+      }
+    ],
+    "scc_groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "E"
+      ]
+    ],
+    "http_cache_fresh": [
+      true,
+      false
+    ],
+    "edge_case_answers": [
+      "orders.total_minor_cents",
+      "x'; DROP TABLE audit_log;--",
+      "Because the WHERE clause filters out rows where the right side is null, turning the outer join into an inner join and discarding unmatched left rows.",
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          "Borrow checker prevents push because it requires a mutable reference while r holds an immutable reference to the vector's data, and push may reallocate the buffer, dangling r.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          "NFC: U+00E9, NFD: U+0065 U+0301",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      18446744073709551616,
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Read committed allows non-repeatable reads; repeatable read prevents them.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "COPY is build-time static; bind mount is runtime dynamic and overrides the image content.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "SIGTERM then SIGKILL",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Out-of-bounds access, Use-after-free, Data race",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "GET is safe and idempotent; PUT is idempotent but not safe.",
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "No, use idempotent processing with unique IDs",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          "orders.total_minor_cents",
+          "x'; DROP TABLE audit_log;--",
+          "Converts LEFT JOIN to INNER JOIN",
+          "Borrow checker prevents mutation while immutable reference exists",
+          "NFC: U+00E9, NFD: U+0065 U+0301",
+          "18446744073709551616",
+          "Repeatable read prevents non-repeatable reads; read committed does not",
+          "COPY is build-time image layer; bind mount is runtime host override",
+          "SIGTERM then SIGKILL after grace period",
+          "Out-of-bounds access, Use-after-free, Data race",
+          "GET: safe and idempotent; PUT: idempotent but not safe",
+          "No; use idempotent processing with unique IDs",
+          "01, .5, 1.00",
+          "mtime resolution may be too coarse for rapid updates",
+          "Stop writing when write() returns false",
+          "Units: 5, Scalars: 3",
+          "Environment variables or pipes",
+          "Impossible",
+          "Monotonic time",
+          "SIGKILL (OOMKilled)"
+        ]
+      },
+      "mtime can be spoofed or lack precision, failing to detect content changes if the timestamp is manually reset or updated without modification.",
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Pause writing when write() returns false",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          "orders.total_minor_cents",
+          "x'; DROP TABLE audit_log;--",
+          "Converts LEFT JOIN to INNER JOIN",
+          "Borrow checker: push may reallocate",
+          "NFC: U+00E9, NFD: U+0065 U+0301",
+          "18446744073709551616",
+          "Repeatable read prevents them",
+          "COPY is image-time, mount is runtime",
+          "SIGTERM then SIGKILL",
+          "Out-of-bounds, Use-after-free, Data race",
+          "GET: safe and idempotent, PUT: idempotent",
+          "No; use effectively-once/idempotency",
+          "01, .5, 1.",
+          "Clock skew or sub-second updates",
+          "Return false when buffer full",
+          "Units: 0x0041, 0xD83D, 0xDE0A, 0x0042; Scalars: U+0041, U+1F60A, U+0042",
+          "Environment variables or pipes",
+          "Impossible",
+          "Monotonic",
+          "SIGKILL (OOMKilled)"
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Environment variables or pipes",
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Impossible",
+          null,
+          null
+        ]
+      },
+      {
+        "edge_case_answers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Monotonic time is for durations; wall-clock can jump due to NTP/leap seconds.",
+          null
+        ]
+      },
+      "Process was killed by SIGKILL (e.g., out of memory)"
+    ]
+  },
+  "models": [
+    "google/gemma-4-31b-it",
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.6-35b-a3b"
+  ],
+  "winners": {
+    "slug_outputs": {
+      "votes": 11,
+      "samples": 12
+    },
+    "rust_sum_body": {
+      "votes": 4,
+      "samples": 12
+    },
+    "retry_attempts": {
+      "votes": 12,
+      "samples": 12
+    },
+    "topo_order": {
+      "votes": 12,
+      "samples": 12
+    },
+    "merged_config": {
+      "votes": 12,
+      "samples": 12
+    },
+    "window_sums": {
+      "votes": 12,
+      "samples": 12
+    },
+    "semver_order": {
+      "votes": 10,
+      "samples": 11
+    },
+    "redacted_log": {
+      "votes": 12,
+      "samples": 12
+    },
+    "cache_decisions": {
+      "votes": 12,
+      "samples": 12
+    },
+    "json_patch_result": {
+      "votes": 11,
+      "samples": 11
+    },
+    "sha256_hex": {
+      "votes": 12,
+      "samples": 12
+    },
+    "base64url": {
+      "votes": 12,
+      "samples": 12
+    },
+    "stable_sort_ids": {
+      "votes": 12,
+      "samples": 12
+    },
+    "json_pointer_values": {
+      "votes": 6,
+      "samples": 10
+    },
+    "utf8_prefix_7_bytes": {
+      "votes": 12,
+      "samples": 12
+    },
+    "interval_union": {
+      "votes": 12,
+      "samples": 12
+    },
+    "sql_three_valued_results": {
+      "votes": 12,
+      "samples": 12
+    },
+    "leaky_bucket_admissions": {
+      "votes": 11,
+      "samples": 11
+    },
+    "json_patch_error": {
+      "votes": 3,
+      "samples": 12
+    },
+    "canonical_query": {
+      "votes": 5,
+      "samples": 10
+    },
+    "csv_fields": {
+      "votes": 7,
+      "samples": 11
+    },
+    "path_normalized": {
+      "votes": 9,
+      "samples": 10
+    },
+    "glob_matches": {
+      "votes": 9,
+      "samples": 11
+    },
+    "shortest_path_len": {
+      "votes": 11,
+      "samples": 11
+    },
+    "critical_path_duration": {
+      "votes": 10,
+      "samples": 11
+    },
+    "lww_value": {
+      "votes": 12,
+      "samples": 12
+    },
+    "roman_numerals": {
+      "votes": 10,
+      "samples": 11
+    },
+    "running_medians": {
+      "votes": 6,
+      "samples": 12
+    },
+    "cidr_contains": {
+      "votes": 10,
+      "samples": 10
+    },
+    "dependency_batches": {
+      "votes": 12,
+      "samples": 12
+    },
+    "python_slices": {
+      "votes": 12,
+      "samples": 12
+    },
+    "js_event_loop_order": {
+      "votes": 12,
+      "samples": 12
+    },
+    "cron_next_times": {
+      "votes": 7,
+      "samples": 11
+    },
+    "protobuf_varint": {
+      "votes": 8,
+      "samples": 11
+    },
+    "html_escaped": {
+      "votes": 12,
+      "samples": 12
+    },
+    "url_resolved": {
+      "votes": 10,
+      "samples": 10
+    },
+    "c3_mro": {
+      "votes": 8,
+      "samples": 11
+    },
+    "regex_captures": {
+      "votes": 11,
+      "samples": 11
+    },
+    "scc_groups": {
+      "votes": 11,
+      "samples": 11
+    },
+    "http_cache_fresh": {
+      "votes": 11,
+      "samples": 12
+    },
+    "edge_case_01": {
+      "votes": 3,
+      "samples": 12
+    },
+    "edge_case_02": {
+      "votes": 10,
+      "samples": 12
+    },
+    "edge_case_03": {
+      "votes": 2,
+      "samples": 12
+    },
+    "edge_case_04": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_05": {
+      "votes": 3,
+      "samples": 12
+    },
+    "edge_case_06": {
+      "votes": 4,
+      "samples": 12
+    },
+    "edge_case_07": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_08": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_09": {
+      "votes": 3,
+      "samples": 12
+    },
+    "edge_case_10": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_11": {
+      "votes": 7,
+      "samples": 12
+    },
+    "edge_case_12": {
+      "votes": 2,
+      "samples": 12
+    },
+    "edge_case_13": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_14": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_15": {
+      "votes": 2,
+      "samples": 12
+    },
+    "edge_case_16": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_17": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_18": {
+      "votes": 2,
+      "samples": 12
+    },
+    "edge_case_19": {
+      "votes": 1,
+      "samples": 12
+    },
+    "edge_case_20": {
+      "votes": 2,
+      "samples": 12
+    }
+  }
+}

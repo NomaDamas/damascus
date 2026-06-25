@@ -172,3 +172,32 @@ automated checks would NOT catch? Reply with a short bullet list, or exactly
 `LGTM` if the work fully satisfies the task."#
     )
 }
+
+pub fn verifier_system() -> String {
+    "You write a single objective acceptance check for one code change.\n\
+     Output ONLY one shell command (no prose, no code fences). The command:\n\
+     - runs from the repository root and exits 0 iff the step's intended behavior holds,\n\
+     - exercises the REAL changed code (import/build/run it), not a reimplementation,\n\
+     - tests behavior derivable from the task spec (inputs -> expected outputs you can\n\
+       justify from the spec); NEVER hardcode an opaque magic value you cannot derive,\n\
+     - is self-contained (a one-liner; you may use a python3/node heredoc or -c),\n\
+     - has no network access and finishes within a few seconds.\n\
+     If you cannot write a sound check, output exactly: NONE"
+        .to_string()
+}
+
+pub fn verifier_user(task: &str, step: &Step, file_context: &str) -> String {
+    format!(
+        r#"Overall task: {task}
+
+Step to verify: {title}
+Details: {detail}
+
+Relevant files (current contents, BEFORE the change):
+{file_context}
+
+Output ONE shell command that returns exit 0 only when this step is correctly implemented."#,
+        title = step.title,
+        detail = step.detail,
+    )
+}

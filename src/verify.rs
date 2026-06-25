@@ -201,6 +201,7 @@ mod tests {
             test: Some("true".into()),
             lint: None,
             timeout_secs: 10,
+            self_verify: false,
         };
         let v = verify(dir.path(), &cfg, None).await;
         assert!(v.passed);
@@ -215,6 +216,7 @@ mod tests {
             test: Some("echo boom >&2; false".into()),
             lint: None,
             timeout_secs: 10,
+            self_verify: false,
         };
         let v = verify(dir.path(), &cfg, None).await;
         assert!(!v.passed);
@@ -229,6 +231,7 @@ mod tests {
             test: Some("false".into()),
             lint: None,
             timeout_secs: 10,
+            self_verify: false,
         };
         let v = verify(dir.path(), &cfg, Some("true")).await;
         assert!(v.passed);
@@ -243,6 +246,7 @@ mod tests {
             test: None,
             lint: None,
             timeout_secs: 1,
+            self_verify: false,
         };
         let v = verify(dir.path(), &cfg, None).await;
         assert!(!v.passed);

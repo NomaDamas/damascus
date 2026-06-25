@@ -184,6 +184,12 @@ pub struct VerifyConfig {
     /// Per-command timeout in seconds.
     #[serde(default = "default_timeout")]
     pub timeout_secs: u64,
+    /// When no `test` gate and no per-step `check` exist, let the model synthesize
+    /// a behavioral self-check (executed in the candidate's sandbox) so a candidate
+    /// can still be objectively gated. The check exercises intended behavior derived
+    /// from the task spec; it must not hardcode opaque expected values.
+    #[serde(default = "default_true")]
+    pub self_verify: bool,
 }
 
 fn default_timeout() -> u64 {
@@ -209,6 +215,7 @@ impl Default for VerifyConfig {
             test: None,
             lint: None,
             timeout_secs: default_timeout(),
+            self_verify: true,
         }
     }
 }

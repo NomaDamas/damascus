@@ -1,0 +1,284 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "variant": "damascus:gemma4-31b:n4:fieldwise",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "harness": "damascus answer.json adapter fieldwise",
+  "score": 37,
+  "max_score": 60,
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 2,
+      "seconds": 202.2,
+      "stage_failed": [
+        "json_patch_result"
+      ],
+      "score_after_stage": 9
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 463.2,
+      "stage_failed": [
+        "sha256_hex",
+        "json_pointer_values"
+      ],
+      "score_after_stage": 17
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 0,
+      "seconds": 265.3,
+      "stage_failed": [
+        "csv_fields"
+      ],
+      "score_after_stage": 26
+    },
+    {
+      "stage": "saturation",
+      "returncode": 0,
+      "seconds": 248.1,
+      "stage_failed": [
+        "python_slices"
+      ],
+      "score_after_stage": 35
+    },
+    {
+      "stage": "edge",
+      "returncode": 2,
+      "seconds": 778.5,
+      "stage_failed": [
+        "edge_case_02",
+        "edge_case_03",
+        "edge_case_04",
+        "edge_case_05",
+        "edge_case_07",
+        "edge_case_08",
+        "edge_case_09",
+        "edge_case_10",
+        "edge_case_11",
+        "edge_case_12",
+        "edge_case_13",
+        "edge_case_14",
+        "edge_case_15",
+        "edge_case_16",
+        "edge_case_17",
+        "edge_case_18",
+        "edge_case_19",
+        "edge_case_20"
+      ],
+      "score_after_stage": 37
+    }
+  ],
+  "failed": [
+    "json_patch_result",
+    "sha256_hex",
+    "json_pointer_values",
+    "csv_fields",
+    "python_slices",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_05",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": "slice.iter().flatten().sum()",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [
+      "parse",
+      "typecheck",
+      "unit-test",
+      "package"
+    ],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "user=alice token=[REDACTED] path=/tmp/x",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [],
+    "sha256_hex": "",
+    "base64url": "AP8QY2Fs",
+    "stable_sort_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "json_pointer_values": [],
+    "utf8_prefix_7_bytes": "aé日",
+    "interval_union": [
+      [
+        1,
+        7
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "sql_three_valued_results": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "TRUE"
+    ],
+    "leaky_bucket_admissions": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "json_patch_error": "index 3 out of bounds",
+    "canonical_query": "a=1&a=3&b=two%20words&empty=",
+    "csv_fields": [],
+    "path_normalized": "/srv/app/logs",
+    "glob_matches": [
+      "src/lib.rs",
+      "src/bin/main.rs",
+      "src/bin/tools/mod.rs"
+    ],
+    "shortest_path_len": 4,
+    "critical_path_duration": 12,
+    "lww_value": "bravo",
+    "roman_numerals": [
+      "CMXLIV",
+      "MMMCMXCIX"
+    ],
+    "running_medians": [
+      5,
+      10,
+      5,
+      4
+    ],
+    "cidr_contains": [
+      true,
+      false
+    ],
+    "dependency_batches": [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "python_slices": [],
+    "js_event_loop_order": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "cron_next_times": [
+      "2026-06-22T09:45",
+      "2026-06-22T10:00",
+      "2026-06-22T10:15",
+      "2026-06-22T10:30",
+      "2026-06-22T10:45"
+    ],
+    "protobuf_varint": 300,
+    "html_escaped": "&lt;a&amp;b &quot;c&quot;&gt;",
+    "url_resolved": "https://ex.com/a/d?y=2#z",
+    "c3_mro": [
+      "D",
+      "B",
+      "C",
+      "A",
+      "O"
+    ],
+    "regex_captures": [
+      {
+        "area": null,
+        "local": "555-0100"
+      },
+      {
+        "area": "212",
+        "local": "555-0100"
+      }
+    ],
+    "scc_groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "E"
+      ]
+    ],
+    "http_cache_fresh": [
+      true,
+      false
+    ],
+    "edge_case_answers": [
+      "orders.total_minor_cents",
+      "x'; DROP TABLE audit_log;--",
+      "It converts the LEFT JOIN into an INNER JOIN by filtering out rows where the right table has no match.",
+      "Pushing to the vector may trigger reallocation, invalidating the reference r.",
+      "NFC: U+00E9, NFD: U+0065 U+0301",
+      "18446744073709551616",
+      "Read Committed allows non-repeatable reads; Repeatable Read prevents them.",
+      "COPY is immutable at runtime; bind mount is dynamic and overrides image contents.",
+      "SIGTERM followed by SIGKILL after grace period.",
+      "Out-of-bounds access, use-after-free, data race.",
+      "GET: safe and idempotent; PUT: idempotent but not safe.",
+      "No; use idempotent processing with unique request IDs.",
+      "012, .5, 1.",
+      "mtime doesn't detect content changes if the timestamp is manually set or resolution is low.",
+      "Pause writing when writable returns false; resume on 'drain' event.",
+      "Units: [0x0041, 0xD83D, 0xDE02, 0x0042], Scalars: [U+0041, U+1F602, U+0042]",
+      "Pass secrets via environment variables or pipes, not command-line arguments.",
+      "Impossible; a cyclic dependency has no topological ordering.",
+      "Wall-clock can jump/drift; monotonic time is steady for measuring elapsed duration.",
+      "Process killed by SIGKILL (Signal 9), often due to Out-Of-Memory (OOM)."
+    ]
+  }
+}

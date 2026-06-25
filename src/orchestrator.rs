@@ -264,6 +264,21 @@ impl<'a> Orchestrator<'a> {
                     false,
                 ),
             };
+            // Self-generated verifier: when no global `test` gate and no planner
+            // `check` exist, synthesize a behavioral acceptance check so candidates
+            // can still be objectively gated (general capability, not task-specific).
+            let effective_check = {
+                let synthesized = if self.cfg.verify.self_verify
+                    && self.cfg.verify.test.is_none()
+                    && step.check.is_none()
+                {
+                    self.ui.phase("verify", "synthesizing a self-check…");
+                    self.synthesize_check(task, step, &ctx).await
+                } else {
+                    None
+                };
+                step.check.clone().or(synthesized)
+            };
             // When the leaf scopes to exactly one file, a model that ignores the
             // edit format and just emits code can still be used: its output is
             // treated as a full-file create for that path.
@@ -317,7 +332,7 @@ impl<'a> Orchestrator<'a> {
 
             // --- 2 & 3. Verify + select ---
             let (mut last_failure, best_attempt) = match self
-                .collect(step, candidates, &contract)
+                .collect(step, effective_check.as_deref(), candidates, &contract)
                 .await
             {
                 Collected::Passing { mut scored, tried } => {
@@ -333,7 +348,7 @@ impl<'a> Orchestrator<'a> {
                             self.run_prefilter(&cand.candidate.blocks, &contract)
                         {
                             if self
-                                .verify_changes(step, &changes)
+                                .verify_changes(step, effective_check.as_deref(), &changes)
                                 .await
                                 .map(|v| v.passed)
                                 .unwrap_or(false)
@@ -405,7 +420,7 @@ impl<'a> Orchestrator<'a> {
                         continue;
                     }
                 };
-                match self.verify_changes(step, &changes).await {
+                match self.verify_changes(step, effective_check.as_deref(), &changes).await {
                     Ok(verdict) if verdict.passed => {
                         self.ui.candidate(0, true, &verdict.summary());
                         match apply_blocks(&self.root, &cand.blocks) {
@@ -489,6 +504,7 @@ impl<'a> Orchestrator<'a> {
     async fn collect(
         &self,
         step: &Step,
+        check_override: Option<&str>,
         candidates: Vec<Candidate>,
         contract: &Contract,
     ) -> Collected {
@@ -532,7 +548,7 @@ impl<'a> Orchestrator<'a> {
         let mut scored: Vec<Scored> = Vec::new();
         let mut stream =
             futures::stream::iter(passers.into_iter().map(|(cand, changes)| async move {
-                let res = self.verify_changes(step, &changes).await;
+                let res = self.verify_changes(step, check_override, &changes).await;
                 (cand, changes, res)
             }))
             .buffer_unordered(conc);
@@ -608,6 +624,7 @@ impl<'a> Orchestrator<'a> {
     async fn verify_changes(
         &self,
         step: &Step,
+        check_override: Option<&str>,
         changes: &crate::edits::Changes,
     ) -> Result<Verdict> {
         let sandbox = Sandbox::create(&self.root, &step.title)?;
@@ -619,14 +636,54 @@ impl<'a> Orchestrator<'a> {
             std::fs::write(&abs, content).map_err(|e| anyhow!("writing {rel} in sandbox: {e}"))?;
         }
         // A configured global `test` gate is authoritative; only fall back to the
-        // planner's per-step check when no global test exists (weak planners can
+        // per-step / synthesized check when no global test exists (weak planners can
         // emit bogus checks, which must not override a real test command).
         let acceptance = if self.cfg.verify.test.is_some() {
             None
         } else {
-            step.check.as_deref()
+            check_override
         };
         Ok(verify(sandbox.path(), &self.cfg.verify, acceptance).await)
+    }
+
+    /// Ask the model to synthesize a single behavioral acceptance check (a shell
+    /// command, exit 0 == pass) for a step with no provided gate. Returns None when
+    /// the model declines (`NONE`) or emits nothing usable.
+    async fn synthesize_check(&self, task: &str, step: &Step, ctx: &str) -> Option<String> {
+        let model = self.cfg.models.planner_ref().ok().or_else(|| {
+            self.cfg
+                .models
+                .drafter_pool()
+                .ok()
+                .and_then(|p| p.into_iter().next())
+        })?;
+        let req = ChatRequest {
+            model,
+            messages: vec![
+                Message::system(prompts::verifier_system()),
+                Message::user(prompts::verifier_user(task, step, ctx)),
+            ],
+            temperature: 0.1,
+            max_tokens: self.cfg.scaling.max_tokens,
+        };
+        let raw = self.provider.complete(req).await.ok()?;
+        let mut cmd = raw.trim().to_string();
+        if cmd.starts_with("```") {
+            if let Some(i) = cmd.find('\n') {
+                cmd = cmd[i + 1..].to_string();
+            }
+            if let Some(i) = cmd.rfind("```") {
+                cmd = cmd[..i].to_string();
+            }
+            cmd = cmd.trim().to_string();
+        }
+        if cmd.is_empty() || cmd.eq_ignore_ascii_case("none") {
+            None
+        } else {
+            self.ui
+                .dim(&format!("  self-check: {}", cmd.lines().next().unwrap_or("")));
+            Some(cmd)
+        }
     }
 
     async fn final_review(
