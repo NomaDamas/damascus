@@ -127,7 +127,7 @@ pub struct ScalingConfig {
     /// Mixture-of-Agents: after best-of-N, an aggregator model synthesizes one
     /// extra candidate by fusing all drafts (peer-review synthesis). It passes the
     /// same objective gate as any other candidate — fusion never bypasses the gate.
-    #[serde(default = "default_true")]
+    #[serde(default)]
     pub aggregate: bool,
     /// Code-exec solver: for single-file leaves, ask a model to write a small
     /// program that prints the complete corrected target file, execute it, and
@@ -159,7 +159,7 @@ impl Default for ScalingConfig {
             concurrency: default_concurrency(),
             explore_temperature: default_explore_temp(),
             early_exit: true,
-            aggregate: true,
+            aggregate: false,
             code_exec: false,
             code_exec_first: false,
         }
@@ -343,6 +343,11 @@ temperature = 0.3     # focus-track base temperature
 temperature_step = 0.2   # focus-track ramp per candidate
 explore_temperature = 0.9  # explore-track temperature (the diverse half)
 concurrency = 8       # max model requests in flight (throughput knob)
+# Experimental solver-router lanes are opt-in. Enable only for trusted local
+# model-generated code execution; code_exec is not a security sandbox.
+aggregate = false
+code_exec = false
+code_exec_first = false
 
 [verify]
 # These are the forcing functions. A change is accepted only if they pass.
