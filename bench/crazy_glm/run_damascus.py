@@ -296,8 +296,11 @@ def grade(work: Path, stage: str, env: dict[str, str], keep_score_visible: bool)
     if not p.exists():
         p.write_text(SCORE_PY)
         wrote = True
-    subprocess.run(["python3", "score.py", stage], cwd=work, env=env, text=True, capture_output=True)
+    p = subprocess.run(["python3", "score.py", stage], cwd=work, env=env, text=True, capture_output=True)
+    if p.returncode != 0 and not (work / "score.json").exists():
+        raise RuntimeError(f"score.py failed for {stage}: {p.stdout}{p.stderr}")
     score = json.loads((work / "score.json").read_text())
+    score["grader_returncode"] = p.returncode
     if wrote and not keep_score_visible:
         p.unlink(missing_ok=True)
     return score
@@ -423,7 +426,7 @@ def main() -> None:
                 returncodes.append(rc)
             score = grade(work, stage, env, keep_score_visible=not (args.blind or args.self_verify))
             rc_summary = max(returncodes) if returncodes else rc
-            stage_rows.append({"stage": stage, "returncode": rc_summary, "returncodes": returncodes, "seconds": round(time.time() - stage_start, 1),
+            stage_rows.append({"stage": stage, "returncode": rc_summary, "returncodes": returncodes, "grader_returncode": score.get("grader_returncode"), "seconds": round(time.time() - stage_start, 1),
                                "stage_failed": score["failed"], "score_after_stage": score["score"]})
 
         score = grade(work, "all", env, keep_score_visible=True)

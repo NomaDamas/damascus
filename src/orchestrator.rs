@@ -539,6 +539,16 @@ impl<'a> Orchestrator<'a> {
                 {
                     Ok(verdict) if verdict.passed => {
                         self.ui.candidate(0, true, &verdict.summary());
+                        if !self
+                            .verify_changes(step, effective_check.as_deref(), &changes)
+                            .await
+                            .map(|v| v.passed)
+                            .unwrap_or(false)
+                        {
+                            self.ui
+                                .dim("  repair passed once but failed confirmation re-verify");
+                            continue;
+                        }
                         match apply_blocks(&self.root, &cand.blocks) {
                             Ok(report) => changed.extend(report.files_changed.into_keys()),
                             Err(e) => {

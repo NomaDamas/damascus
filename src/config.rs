@@ -134,6 +134,9 @@ pub struct ScalingConfig {
     /// add its output as one extra candidate. This captures closed-form/codegen
     /// tasks where execution beats direct patching, while still using the normal
     /// objective verifier before acceptance.
+    /// This is not a security sandbox: generated code runs as local Python with a
+    /// timeout and cleared environment, but still has host filesystem/network access.
+    /// Enable only when model-generated local code execution is acceptable.
     #[serde(default)]
     pub code_exec: bool,
     /// Route eligible single-file leaves through code-exec first instead of the

@@ -175,7 +175,7 @@ pub async fn code_exec_candidate(
     std::fs::create_dir_all(&dir).ok()?;
     let script = dir.join("solver.py");
     std::fs::write(&script, program).ok()?;
-    let out = timeout(
+    let out_res = timeout(
         Duration::from_secs(10),
         Command::new("python3")
             .arg(&script)
@@ -184,10 +184,9 @@ pub async fn code_exec_candidate(
             .kill_on_drop(true)
             .output(),
     )
-    .await
-    .ok()?
-    .ok()?;
+    .await;
     let _ = std::fs::remove_dir_all(&dir);
+    let out = out_res.ok()?.ok()?;
     if !out.status.success() {
         return None;
     }
