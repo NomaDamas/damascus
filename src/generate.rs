@@ -7,6 +7,7 @@ use futures::stream::{self, StreamExt};
 use std::path::Path;
 use std::time::{SystemTime, UNIX_EPOCH};
 use tokio::process::Command;
+use tokio::time::{timeout, Duration};
 
 use crate::config::Config;
 use crate::edits::{parse_blocks_fallback, EditBlock};
@@ -174,13 +175,18 @@ pub async fn code_exec_candidate(
     std::fs::create_dir_all(&dir).ok()?;
     let script = dir.join("solver.py");
     std::fs::write(&script, program).ok()?;
-    let out = Command::new("python3")
-        .arg(&script)
-        .current_dir(&dir)
-        .kill_on_drop(true)
-        .output()
-        .await
-        .ok()?;
+    let out = timeout(
+        Duration::from_secs(10),
+        Command::new("python3")
+            .arg(&script)
+            .current_dir(&dir)
+            .env_clear()
+            .kill_on_drop(true)
+            .output(),
+    )
+    .await
+    .ok()?
+    .ok()?;
     let _ = std::fs::remove_dir_all(&dir);
     if !out.status.success() {
         return None;

@@ -134,7 +134,7 @@ pub struct ScalingConfig {
     /// add its output as one extra candidate. This captures closed-form/codegen
     /// tasks where execution beats direct patching, while still using the normal
     /// objective verifier before acceptance.
-    #[serde(default = "default_true")]
+    #[serde(default)]
     pub code_exec: bool,
     /// Route eligible single-file leaves through code-exec first instead of the
     /// normal edit-draft loop. If no code-exec candidate verifies, repair/decompose
@@ -157,7 +157,7 @@ impl Default for ScalingConfig {
             explore_temperature: default_explore_temp(),
             early_exit: true,
             aggregate: true,
-            code_exec: true,
+            code_exec: false,
             code_exec_first: false,
         }
     }

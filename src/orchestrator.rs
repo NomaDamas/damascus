@@ -330,18 +330,33 @@ impl<'a> Orchestrator<'a> {
                                 {
                                     Ok(verdict) if verdict.passed => {
                                         self.ui.candidate(0, true, &verdict.summary());
-                                        if let Err(e) = apply_blocks(&self.root, &exec_cand.blocks)
+                                        if self
+                                            .verify_changes(
+                                                step,
+                                                effective_check.as_deref(),
+                                                &changes,
+                                            )
+                                            .await
+                                            .map(|v| v.passed)
+                                            .unwrap_or(false)
                                         {
-                                            return StepStatus::Failed {
-                                                reason: format!("applying code-exec winner: {e}"),
+                                            if let Err(e) =
+                                                apply_blocks(&self.root, &exec_cand.blocks)
+                                            {
+                                                return StepStatus::Failed {
+                                                    reason: format!(
+                                                        "applying code-exec winner: {e}"
+                                                    ),
+                                                };
+                                            }
+                                            changed.extend(changes.contents.keys().cloned());
+                                            return StepStatus::Success {
+                                                gates: verdict.summary(),
+                                                candidates: 1,
+                                                repairs: 0,
                                             };
                                         }
-                                        changed.extend(changes.contents.keys().cloned());
-                                        return StepStatus::Success {
-                                            gates: verdict.summary(),
-                                            candidates: 1,
-                                            repairs: 0,
-                                        };
+                                        self.ui.dim("  code-exec winner failed confirmation re-verify; falling through");
                                     }
                                     Ok(verdict) => {
                                         self.ui.candidate(0, false, &verdict.summary());

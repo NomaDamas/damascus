@@ -287,6 +287,22 @@ def write_config(work: Path, candidates: int) -> None:
     """).replace("__STAGE__", "all"))
 
 
+def grade(work: Path, stage: str, env: dict[str, str], keep_score_visible: bool) -> dict:
+    """Run the held-out grader. In honest modes, score.py is created only for
+    this grading call and removed immediately after to avoid solver-time oracle
+    contamination."""
+    p = work / "score.py"
+    wrote = False
+    if not p.exists():
+        p.write_text(SCORE_PY)
+        wrote = True
+    subprocess.run(["python3", "score.py", stage], cwd=work, env=env, text=True, capture_output=True)
+    score = json.loads((work / "score.json").read_text())
+    if wrote and not keep_score_visible:
+        p.unlink(missing_ok=True)
+    return score
+
+
 def write_config_selfverify(work: Path, candidates: int, models: list[str]) -> None:
     """Honest product config: NO answer-key gate; core synthesizes its own check.
 
@@ -353,7 +369,8 @@ def main() -> None:
 
     work = Path(tempfile.mkdtemp(prefix="damascus-crazy-"))
     (work / "answer.json").write_text(json.dumps(DEFAULT_ANSWER, indent=2, ensure_ascii=False) + "\n")
-    (work / "score.py").write_text(SCORE_PY)
+    if not (args.blind or args.self_verify):
+        (work / "score.py").write_text(SCORE_PY)
     (work / "stage_fields.json").write_text(json.dumps(STAGE_FIELDS))
 
     env = dict(os.environ)
@@ -368,6 +385,7 @@ def main() -> None:
             prompt = (BENCH / "stages" / f"{stage}.txt").read_text()
             stage_start = time.time()
             rc = 0
+            returncodes = []
             fields = STAGE_FIELDS[stage] if (args.fieldwise or args.blind or args.self_verify) else [stage]
             if args.only:
                 only = set(args.only.split(","))
@@ -387,6 +405,7 @@ def main() -> None:
                         task = (f"Edit answer.json only: fill/fix the field {field!r} with the correct value; "
                                 f"preserve other fields.\n\n{prompt}")
                     rc, _secs = run([DAMASCUS, "run", task, "--yes", "--quiet"], work, args.timeout, env)
+                    returncodes.append(rc)
                     continue
                 set_stage_config(work, field, args.candidates)
                 if args.fieldwise:
@@ -401,13 +420,13 @@ def main() -> None:
                     task = ("Edit answer.json only. Preserve all existing correct fields and fill/fix only "
                             f"the fields requested by this stage. Return a valid JSON object in answer.json.\n\n{prompt}")
                 rc, _secs = run([DAMASCUS, "run", task, "--yes", "--quiet"], work, args.timeout, env)
-            subprocess.run(["python3", "score.py", stage], cwd=work, env=env, text=True, capture_output=True)
-            score = json.loads((work / "score.json").read_text())
-            stage_rows.append({"stage": stage, "returncode": rc, "seconds": round(time.time() - stage_start, 1),
+                returncodes.append(rc)
+            score = grade(work, stage, env, keep_score_visible=not (args.blind or args.self_verify))
+            rc_summary = max(returncodes) if returncodes else rc
+            stage_rows.append({"stage": stage, "returncode": rc_summary, "returncodes": returncodes, "seconds": round(time.time() - stage_start, 1),
                                "stage_failed": score["failed"], "score_after_stage": score["score"]})
 
-        subprocess.run(["python3", "score.py", "all"], cwd=work, env=env, text=True, capture_output=True)
-        score = json.loads((work / "score.json").read_text())
+        score = grade(work, "all", env, keep_score_visible=True)
         mode = "self_verify" if args.self_verify else ("blind" if args.blind else ("fieldwise" if args.fieldwise else "staged"))
         result = {
             "task_set": "codex-local-hard-v6",
