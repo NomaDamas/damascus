@@ -319,6 +319,7 @@ def write_config_selfverify(work: Path, candidates: int, models: list[str]) -> N
         concurrency = {min(candidates, 8)}
         aggregate = {aggregate}
         code_exec = true
+        code_exec_first = true
         [verify]
         self_verify = true
         timeout_secs = 30

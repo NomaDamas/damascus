@@ -136,6 +136,11 @@ pub struct ScalingConfig {
     /// objective verifier before acceptance.
     #[serde(default = "default_true")]
     pub code_exec: bool,
+    /// Route eligible single-file leaves through code-exec first instead of the
+    /// normal edit-draft loop. If no code-exec candidate verifies, repair/decompose
+    /// still run normally. This is the solver-router path for closed-form tasks.
+    #[serde(default)]
+    pub code_exec_first: bool,
 }
 
 impl Default for ScalingConfig {
@@ -153,6 +158,7 @@ impl Default for ScalingConfig {
             early_exit: true,
             aggregate: true,
             code_exec: true,
+            code_exec_first: false,
         }
     }
 }

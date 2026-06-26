@@ -305,6 +305,57 @@ impl<'a> Orchestrator<'a> {
             if pool.len() > 1 {
                 self.ui.dim(&format!("  ensemble: {} models", pool.len()));
             }
+            // Solver-router fast path: for closed-form/single-file tasks, try a
+            // code-exec candidate before paying for the full edit-draft loop. This
+            // is still objectively gated and falls through on any miss.
+            if self.cfg.scaling.code_exec_first {
+                if let Some(path) = default_path.as_deref() {
+                    if let Ok(current) = std::fs::read_to_string(self.root.join(path)) {
+                        self.ui.phase("route", "trying code-exec solver first…");
+                        if let Some(exec_cand) = crate::generate::code_exec_candidate(
+                            self.provider,
+                            &pool[0],
+                            self.cfg,
+                            &self.root,
+                            path,
+                            prompts::code_exec_system(),
+                            prompts::code_exec_user(task, step, path, &current),
+                        )
+                        .await
+                        {
+                            match self.run_prefilter(&exec_cand.blocks, &contract) {
+                                Prefilter::Pass(changes) => match self
+                                    .verify_changes(step, effective_check.as_deref(), &changes)
+                                    .await
+                                {
+                                    Ok(verdict) if verdict.passed => {
+                                        self.ui.candidate(0, true, &verdict.summary());
+                                        if let Err(e) = apply_blocks(&self.root, &exec_cand.blocks)
+                                        {
+                                            return StepStatus::Failed {
+                                                reason: format!("applying code-exec winner: {e}"),
+                                            };
+                                        }
+                                        changed.extend(changes.contents.keys().cloned());
+                                        return StepStatus::Success {
+                                            gates: verdict.summary(),
+                                            candidates: 1,
+                                            repairs: 0,
+                                        };
+                                    }
+                                    Ok(verdict) => {
+                                        self.ui.candidate(0, false, &verdict.summary());
+                                    }
+                                    Err(e) => {
+                                        self.ui.warn(&format!("code-exec verify failed: {e}"))
+                                    }
+                                },
+                                other => self.ui.candidate(0, false, &other.reason()),
+                            }
+                        }
+                    }
+                }
+            }
 
             // --- 1. Best-of-N generation ---
             self.ui.phase(
