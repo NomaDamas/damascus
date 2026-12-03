@@ -1,0 +1,96 @@
+{
+  "invalidTasks": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-quick-claude-sonnet45-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__QBtrjwj",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-claude-sonnet45-chunkA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__opSJLhz",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-quick-claude-sonnet45-chunkA",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__LVQ4um6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-claude-sonnet45-chunkA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__AJ2AVTh",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-quick-claude-sonnet45-feal-single",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__x54KR9P",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-claude-sonnet45-headless-single",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__MMkZQjr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-claude-sonnet45-logsummary-single",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__cCrVts4",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-quick-claude-sonnet45-mteb-single",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__PkYJCU5",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "ApiRateLimitError",
+      "job": "aa-terminal-quick-claude-sonnet45-regex-single",
+      "score": 0.0,
+      "status": "provider_limit",
+      "task": "regex-chess",
+      "trialId": "regex-chess__xbU973u",
+      "validForScore": false
+    }
+  ],
+  "score": 0.375,
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "agent_timeout": 2,
+    "failed_verifier": 2,
+    "provider_limit": 1,
+    "solved": 3
+  },
+  "successes": 3.0,
+  "tasksSeen": 9,
+  "validTasks": 8,
+  "wilson95": [
+    0.13684175946152105,
+    0.6942621454161981
+  ]
+}

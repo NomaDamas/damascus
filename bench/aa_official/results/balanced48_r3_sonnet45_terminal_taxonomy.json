@@ -1,0 +1,181 @@
+{
+  "comboKey": "sonnet45",
+  "comboLabel": "Claude Code + Sonnet 4.5",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783196620",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__WoGHB7C",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783196620",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__YabjGnM",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783851279447603823-4051627",
+      "score": 0.0,
+      "status": "agent_exception",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__gX3whEf",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783196620",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__XHhDrHM",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783534711",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__sqZuL9P",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783534711",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__SwuHJ2Z",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783197402",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__XQNq3mC",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783534711",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__34YiHLj",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783197402",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__NwAvcfj",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783197402",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__LqRbGaE",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783534711",
+      "score": 1.0,
+      "status": "solved",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__FJVa2QY",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783725295595653355-1804392",
+      "score": 0.0,
+      "status": "agent_exception",
+      "task": "path-tracing",
+      "trialId": "path-tracing__uAzYoox",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783210019",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__zK6z54g",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783210019",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__MLg8gVz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783210019",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__LXqfFtR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-sonnet45-retry-1783198140",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__SgyWHvJ",
+      "validForScore": true
+    }
+  ],
+  "score": 0.25,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124636",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124680",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124721",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124767",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124811",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124857",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124895",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124946",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783124984",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125021",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125058",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125120",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125161",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125202",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125240",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783125300",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783196620",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783197402",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783198140",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783198452",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783210019",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783453068",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783474980",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783534711",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783725295595653355-1804392",
+    "jobs/aa-terminal-balanced48-r3-sonnet45-retry-1783851279447603823-4051627"
+  ],
+  "statusCounts": {
+    "agent_exception": 2,
+    "failed_verifier": 10,
+    "solved": 4
+  },
+  "successes": 4.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.10181901984237346,
+    0.49498768929398645
+  ]
+}

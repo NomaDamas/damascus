@@ -1,0 +1,81 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__ESDVmuW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__YDHk6QX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__jh3JApp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__XXVLrpq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__zpZZkAq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__86JemeT",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__vEZDhAz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__FLDZfYn",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5,
+  "statusCounts": {
+    "failed_verifier": 4,
+    "solved": 4
+  },
+  "successes": 4.0,
+  "tasksSeen": 8,
+  "validTasks": 8,
+  "wilson95": [
+    0.21521252682444186,
+    0.7847874731755582
+  ]
+}

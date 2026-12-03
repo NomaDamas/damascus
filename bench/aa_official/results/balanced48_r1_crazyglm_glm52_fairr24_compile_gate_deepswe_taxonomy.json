@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_fairr24_compile_gate",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r24 compile-gated repair loop",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr24_compile_gate-retry-1783727204588035480-2121282",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__cgy33E3",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr24_compile_gate-retry-1783727204588035480-2121282"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

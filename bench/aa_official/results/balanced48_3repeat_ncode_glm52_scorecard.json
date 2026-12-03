@@ -1,0 +1,82 @@
+{
+  "agentHarness": "ncode",
+  "codexEffort": "max",
+  "comboKey": "ncode_glm52",
+  "comboLabel": "n-code + GLM-5.2",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_ncode_glm52_deepswe_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "agent_exception": 16
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_ncode_glm52_sweatlas_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 16
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_ncode_glm52_terminal_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 16
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.0741026511527422
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_ncode_glm52_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1
+  ],
+  "repeatsRequested": 3,
+  "score": 0.0,
+  "statusCounts": {
+    "agent_exception": 16,
+    "failed_verifier": 32
+  },
+  "successes": 0.0,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 48
+}

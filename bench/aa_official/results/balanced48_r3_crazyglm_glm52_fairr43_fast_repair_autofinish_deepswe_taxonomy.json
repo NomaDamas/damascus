@@ -1,0 +1,198 @@
+{
+  "comboKey": "crazyglm_glm52_fairr43_fast_repair_autofinish",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r43 fast repair autofinish",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783920148629803652-3291906",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__aEtfdc3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921776276267495-3640786",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__C9int7r",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921776276267495-3640786",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__stgGLKe",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921592161835420-3599017",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__oifvfJg",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921776276267495-3640786",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__NcQWDcj",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921776276267495-3640786",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__vJhH7uz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783924256366015758-5561",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__4rXzMtg",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783923945192909938-4125242",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__hx6wQyV",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783924256366015758-5561",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__ZXcPDXF",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783924256366015758-5561",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__zzCLyjA",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783924256366015758-5561",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__2Rpjh35",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783927502827811918-722881",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__wrXMGJ2",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783927502827811918-722881",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__ZHeztAY",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926579293905917-529597",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__vA2b6M9",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783927502827811918-722881",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__v47Benp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926934746623519-529597",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__KZLTGL8",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783746739051289011-699486",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783749097196594556-1003485",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783750163853811276-1144443",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783750522467663918-1208192",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783751109090927691-1296280",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783751720290707256-1400461",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783752280829843582-1497889",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783753081320894937-1622236",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783754156301591992-1799614",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783754896006913708-1890108",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783757763318489307-2228941",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783759424564394319-2440931",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783763977577621351-3118435",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783764570688993676-3242453",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783766821596370503-3583015",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783767717475935545-3704594",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783767805580416463-3716681",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783768325726801309-3774133",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783769649640913148-3916955",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783770322897859250-3990435",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783777719785243457-439856",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783818403597705838-143463",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783844801252082642-3339648",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783900035215381498-3990126",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783900602084693652-4066842",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783900999244591564-4131847",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783901373198291718-4181518",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783901649983370514-22418",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783903220034315865-208121",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783904153150246578-334396",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783920148629803652-3291906",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921592161835420-3599017",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783921776276267495-3640786",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783923945192909938-4125242",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783924256366015758-5561",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926430666414507-522412",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926456013750960-529597",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926492411422544-529597",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926529539073241-529597",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926540308531608-529597",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926579293905917-529597",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926637880027975-5561",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926677604741657-5561",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926689499190927-5561",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926729303794582-5561",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783926934746623519-529597",
+    "jobs/aa-deepswe-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783927502827811918-722881"
+  ],
+  "statusCounts": {
+    "failed_verifier": 16
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.0,
+    0.19361341827271994
+  ]
+}

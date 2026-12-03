@@ -1,0 +1,49 @@
+{
+  "comboKey": "codex54",
+  "comboLabel": "Codex + GPT-5.4-mini",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt-5.4-mini-retry-missing",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__2cSW5mc",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt-5.4-mini-retry-missing",
+      "score": 0.9,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__fz2bEu3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt-5.4-mini-retry-missing",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__CTp3nRk",
+      "validForScore": true
+    }
+  ],
+  "score": 0.9666666666666667,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-codex-gpt-5.4-mini-retry-missing"
+  ],
+  "statusCounts": {
+    "partial_rubric": 1,
+    "solved": 2
+  },
+  "successes": 2.9,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.41008690215647237,
+    0.9991740894244443
+  ]
+}

@@ -1,0 +1,7 @@
+opencode_glm52 r1: re-running 7 non-solved terminal tasks at 1.0x
+{"event": "run", "combo": "opencode_glm52", "repeat": 1, "component": "terminal", "tasks": ["compile-compcert", "install-windows-3.11", "llm-inference-batching-scheduler", "overfull-hbox", "path-tracing", "path-tracing-reverse", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r1-opencode_glm52-retry-1783418523", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r1-opencode_glm52-retry-1783418523.log"}
+opencode_glm52 r2: re-running 7 non-solved terminal tasks at 1.0x
+{"event": "run", "combo": "opencode_glm52", "repeat": 2, "component": "terminal", "tasks": ["compile-compcert", "install-windows-3.11", "llm-inference-batching-scheduler", "overfull-hbox", "path-tracing", "path-tracing-reverse", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r2-opencode_glm52-retry-1783428312", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r2-opencode_glm52-retry-1783428312.log"}
+opencode_glm52 r3: re-running 7 non-solved terminal tasks at 1.0x
+{"event": "run", "combo": "opencode_glm52", "repeat": 3, "component": "terminal", "tasks": ["compile-compcert", "install-windows-3.11", "llm-inference-batching-scheduler", "overfull-hbox", "path-tracing", "path-tracing-reverse", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r3-opencode_glm52-retry-1783438218", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_glm52-retry-1783438218.log"}
+done

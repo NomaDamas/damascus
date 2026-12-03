@@ -1,0 +1,22 @@
+{
+  "action_counts": {
+    "bash": 5,
+    "finish": 1
+  },
+  "answer": "/app/summary.csv has been written with severity counts (ERROR, WARNING, INFO) across all required periods: today, last_7_days, last_30_days, month_to_date, and total. The file includes the header row and 15 data rows as specified.",
+  "answer_out": null,
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.01889714772,
+  "harness": "crazy-glm-agent-loop",
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "finished",
+  "steps": 6,
+  "tokens": 33087,
+  "tool_action_count": 5,
+  "verification": null,
+  "verification_passed": null,
+  "wall_seconds": 21
+}

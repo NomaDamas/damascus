@@ -1,0 +1,160 @@
+{"event": "run", "combo": "fable", "repeat": 3, "component": "terminal", "tasks": ["install-windows-3.11", "llm-inference-batching-scheduler", "mteb-leaderboard", "path-tracing", "path-tracing-reverse", "regex-chess"], "jobName": "aa-terminal-balanced48-r3-fable-retry-1783354193", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-fable-retry-1783354193.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "terminal", "tasks": ["sam-cell-seg", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r3-fable-retry-1783355916", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-fable-retry-1783355916.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "terminal", "tasks": ["sam-cell-seg", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r3-fable-retry-1783356311", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-fable-retry-1783356311.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783356413", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783356413.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783356575", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783356575.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783356825", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783356825.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783356926", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783356926.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783357087", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783357087.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783357369", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783357369.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783357471", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783357471.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783357563", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783357563.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783357649", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783357649.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783357676", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783357676.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783357770", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783357770.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783357858", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783357858.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 5,
+      "missingValidTasks": [
+        "httpx-deterministic-cookie-store",
+        "ipython-session-bundle-replay",
+        "returns-validated-error-accumulation",
+        "updo-policy-alerting",
+        "wazero-multi-module-snapshots"
+      ],
+      "repeat": 2,
+      "validTasks": 11
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 13,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a5",
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97ba9cd",
+        "task-6905333b74f22949d97ba9ce",
+        "task-6905333b74f22949d97ba9d0",
+        "task-6905333b74f22949d97ba9dd",
+        "task-6905333b74f22949d97ba9eb",
+        "task-6905333b74f22949d97ba9f1",
+        "task-6905333b74f22949d97ba9fc",
+        "task-6905333b74f22949d97baa04",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22",
+        "task-6905333b74f22949d97baa23"
+      ],
+      "repeat": 2,
+      "validTasks": 3
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "terminal",
+      "invalidTasks": 2,
+      "missingValidTasks": [
+        "sam-cell-seg",
+        "torch-pipeline-parallelism"
+      ],
+      "repeat": 3,
+      "validTasks": 14
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 16,
+      "missingValidTasks": [
+        "anko-default-function-arguments",
+        "arcane-drift-detection-baselines",
+        "bandit-incremental-cache-control",
+        "clack-async-autocomplete-options",
+        "dateutil-rfc5545-timezone-interop",
+        "drizzle-orm-window-function-builders",
+        "eicrud-keyset-pagination-cursor",
+        "gql-incremental-graphql-delivery",
+        "httpx-deterministic-cookie-store",
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "koota-composite-trait-aspects",
+        "meriyah-explicit-resource-declarations",
+        "returns-validated-error-accumulation",
+        "updo-policy-alerting",
+        "wazero-multi-module-snapshots"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 13,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a5",
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97ba9ac",
+        "task-6905333b74f22949d97ba9b3",
+        "task-6905333b74f22949d97ba9bf",
+        "task-6905333b74f22949d97ba9cd",
+        "task-6905333b74f22949d97ba9d0",
+        "task-6905333b74f22949d97ba9eb",
+        "task-6905333b74f22949d97ba9f1",
+        "task-6905333b74f22949d97baa04",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22",
+        "task-6905333b74f22949d97baa23"
+      ],
+      "repeat": 3,
+      "validTasks": 3
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

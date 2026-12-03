@@ -1,0 +1,147 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__DSdipA8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__UVtcHe9",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__cC3u3jM",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__uV5dnZQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__EfwWYnX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__ASjbedd",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__UPcCoZo",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__3zS52GR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkC",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__mMjgs8V",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkC",
+      "score": 1.0,
+      "status": "solved",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__UdkXfLn",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkC",
+      "score": 1.0,
+      "status": "solved",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__bRCRXBV",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkC",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "path-tracing",
+      "trialId": "path-tracing__F93tzHz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkD",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__rbp764p",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkD",
+      "score": 1.0,
+      "status": "solved",
+      "task": "regex-chess",
+      "trialId": "regex-chess__8tZPgJB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkD",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__UGV6WAJ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55xhigh-chunkD",
+      "score": 1.0,
+      "status": "solved",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__NcQV4VT",
+      "validForScore": true
+    }
+  ],
+  "score": 0.75,
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "failed_verifier": 3,
+    "solved": 12
+  },
+  "successes": 12.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.5050123107060135,
+    0.8981809801576265
+  ]
+}

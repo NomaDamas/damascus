@@ -1,0 +1,92 @@
+{"event": "run", "combo": "codex54", "repeat": 1, "component": "deepswe", "tasks": ["updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r1-codex54-retry-1783314699", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r1-codex54-retry-1783314699.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "codex54",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

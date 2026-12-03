@@ -1,0 +1,42 @@
+{
+    "id": "b072cf58-afe8-483b-b970-d4ad7b8918f9",
+    "started_at": "2026-07-08T08:39:44.795291",
+    "updated_at": "2026-07-08T09:01:11.750733",
+    "finished_at": "2026-07-08T09:01:11.750733",
+    "n_total_trials": 4,
+    "stats": {
+        "n_completed_trials": 4,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "crazyglm__glm-5.2__terminal-bench": {
+                "n_trials": 4,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "chess-best-move__tGPvjK4",
+                            "compile-compcert__paY8Vnb",
+                            "build-pov-ray__iPkAVG9",
+                            "dna-insert__SjyGVhZ"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,51 @@
+{
+  "agentHarness": "opencode_tts",
+  "codexEffort": null,
+  "comboKey": "opencode_glm52_tts_v28_local_smoke",
+  "comboLabel": "OpenCode TTS v28 local smoke selection + OpenRouter GLM-5.2",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v28_local_smoke_deepswe_taxonomy.json"
+      ],
+      "score": 0.3333333333333333,
+      "statusCounts": {
+        "failed_verifier": 2,
+        "solved": 1
+      },
+      "successes": 1.0,
+      "validTasks": 3,
+      "wilson95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.3333333333333333,
+  "microScore": 0.3333333333333333,
+  "microWilson95": [
+    0.0614903152761605,
+    0.7923450448735121
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "aa_mini9",
+  "repeatScorecards": [
+    "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v28_local_smoke_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1
+  ],
+  "repeatsRequested": 3,
+  "score": 0.3333333333333333,
+  "statusCounts": {
+    "failed_verifier": 2,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "targetTasks": 27,
+  "targetTasksPerRepeat": 9,
+  "validTasks": 3
+}

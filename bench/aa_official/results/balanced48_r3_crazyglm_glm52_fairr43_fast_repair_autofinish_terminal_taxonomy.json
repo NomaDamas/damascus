@@ -1,0 +1,41 @@
+{
+  "comboKey": "crazyglm_glm52_fairr43_fast_repair_autofinish",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r43 fast repair autofinish",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783938860611045238-1936474",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__hxb2MKK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783934141004742135-1445573",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__qthed8t",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783934141004742135-1445573",
+    "jobs/aa-terminal-balanced48-r3-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783938860611045238-1936474"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

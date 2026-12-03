@@ -1,0 +1,167 @@
+{
+  "comboKey": "omo_glm52",
+  "comboLabel": "oh-my-openagent + GLM-5.2",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784032765687541472-995844",
+      "score": 0.7692307692307693,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__SqyXq8z",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784032765687541472-995844",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__weXQntk",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784032765687541472-995844",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__iUBH9XX",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784034045120594441-995844",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__Ew9mQYw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784034045120594441-995844",
+      "score": 0.8181818181818182,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__cpWmPkH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784034045120594441-995844",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__pUZ5SL9",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784036397617076240-1673997",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__PdPujjM",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784036397617076240-1673997",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__xCZTnuB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784036397617076240-1673997",
+      "score": 0.5,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9dd",
+      "trialId": "task-6905333b74f22949d97ba9dd__aLrJJPa",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037968148868400-1673997",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__VSMDZhm",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037083035527378-1673997",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__NwU9tx4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037083035527378-1673997",
+      "score": 0.875,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__xPHyKpH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784038675222682272-1673997",
+      "score": 0.875,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__Fr5CEz3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037618860889978-1673997",
+      "score": 0.7777777777777778,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__ZrFUxER",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037618860889978-1673997",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__TiqMSaW",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037948549733874-1673997",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97baa23",
+      "trialId": "task-6905333b74f22949d97baa23__KrLT39t",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5384493978243978,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784032765687541472-995844",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784034045120594441-995844",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784036397617076240-1673997",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037083035527378-1673997",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037618860889978-1673997",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037948549733874-1673997",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784037968148868400-1673997",
+    "jobs/aa-sweatlas-balanced48-r3-omo_glm52-retry-1784038675222682272-1673997"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 6,
+    "partial_rubric": 6,
+    "solved": 4
+  },
+  "successes": 8.615190365190365,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.3115226353046412,
+    0.7504875216575357
+  ]
+}

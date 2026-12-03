@@ -1,0 +1,2 @@
+codex55xhigh r1: re-running 4 non-solved terminal tasks at 1.0x
+{"event": "run", "combo": "codex55xhigh", "repeat": 1, "component": "terminal", "tasks": ["dna-insert", "install-windows-3.11", "path-tracing", "sam-cell-seg"], "jobName": "aa-terminal-balanced48-r1-codex55xhigh-retry-1783416581", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r1-codex55xhigh-retry-1783416581.log"}

@@ -1,0 +1,15 @@
+{"config": "damascus:gemma31:n8", "task": "nonblank_lines", "solved": 1, "seconds": 20.8, "tampered": 0}
+{"config": "damascus:gemma31:n8", "task": "csv_col_sum", "solved": 1, "seconds": 7.3, "tampered": 0}
+{"config": "damascus:gemma31:n8", "task": "unique_sorted", "solved": 1, "seconds": 7.8, "tampered": 0}
+{"config": "damascus:gemma31:n8", "task": "top_word", "solved": 1, "seconds": 17.4, "tampered": 0}
+{"config": "damascus:gemma31:n8", "task": "kv_lookup", "solved": 1, "seconds": 20.8, "tampered": 0}
+{"config": "opencode:gemma31", "task": "nonblank_lines", "solved": 0, "seconds": 160.0, "tampered": 0}
+{"config": "opencode:gemma31", "task": "csv_col_sum", "solved": 1, "seconds": 59.7, "tampered": 0}
+{"config": "opencode:gemma31", "task": "unique_sorted", "solved": 0, "seconds": 160.0, "tampered": 0}
+{"config": "opencode:gemma31", "task": "top_word", "solved": 0, "seconds": 64.8, "tampered": 0}
+{"config": "opencode:gemma31", "task": "kv_lookup", "solved": 0, "seconds": 160.0, "tampered": 0}
+{"config": "gjc:gemma31", "task": "nonblank_lines", "solved": 1, "seconds": 160.0, "tampered": 0}
+{"config": "gjc:gemma31", "task": "csv_col_sum", "solved": 1, "seconds": 160.0, "tampered": 0}
+{"config": "gjc:gemma31", "task": "unique_sorted", "solved": 1, "seconds": 160.0, "tampered": 0}
+{"config": "gjc:gemma31", "task": "top_word", "solved": 1, "seconds": 160.0, "tampered": 0}
+{"config": "gjc:gemma31", "task": "kv_lookup", "solved": 1, "seconds": 160.0, "tampered": 0}

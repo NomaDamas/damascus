@@ -1,0 +1,103 @@
+{
+  "agentHarness": "opencode",
+  "codexEffort": null,
+  "comboKey": "opencode_nemotron",
+  "comboLabel": "opencode + Nemotron-3-Ultra-550B",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opencode_nemotron_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opencode_nemotron_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opencode_nemotron_deepswe_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "agent_nonzero_exit": 4,
+        "agent_timeout": 6,
+        "failed_verifier": 38
+      },
+      "successes": 0.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.0,
+        0.0741026511527422
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opencode_nemotron_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opencode_nemotron_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opencode_nemotron_sweatlas_taxonomy.json"
+      ],
+      "score": 0.1554404099440864,
+      "statusCounts": {
+        "agent_nonzero_exit": 20,
+        "failed_verifier": 16,
+        "partial_rubric": 10,
+        "solved": 2
+      },
+      "successes": 7.461139677316147,
+      "validTasks": 48,
+      "wilson95": [
+        0.07909079755538492,
+        0.2828555805392783
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opencode_nemotron_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opencode_nemotron_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opencode_nemotron_terminal_taxonomy.json"
+      ],
+      "score": 0.2916666666666667,
+      "statusCounts": {
+        "agent_nonzero_exit": 2,
+        "agent_timeout": 3,
+        "failed_verifier": 29,
+        "solved": 14
+      },
+      "successes": 14.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.1824141606186338,
+        0.43179527736167544
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.14903569220358437,
+  "microScore": 0.14903569220358437,
+  "microWilson95": [
+    0.10002930982462756,
+    0.21628138591075613
+  ],
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_opencode_nemotron_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_opencode_nemotron_scorecard.json",
+    "bench/aa_official/results/balanced48_r3_opencode_nemotron_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2,
+    3
+  ],
+  "repeatsRequested": 3,
+  "score": 0.14903569220358437,
+  "statusCounts": {
+    "agent_nonzero_exit": 26,
+    "agent_timeout": 9,
+    "failed_verifier": 83,
+    "partial_rubric": 10,
+    "solved": 16
+  },
+  "successes": 21.461139677316147,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 144
+}

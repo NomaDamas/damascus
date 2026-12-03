@@ -1,0 +1,43 @@
+{
+  "comboKey": "opencode_glm52_tts_v26_incumbent_stop",
+  "comboLabel": "OpenCode TTS v26 incumbent stop + OpenRouter GLM-5.2",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "aa_mini9",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-aa_mini9-r1-opencode_glm52_tts_v26_incumbent_stop-retry-1784601178611109698-1293633",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__wawFBFZ",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-aa_mini9-r1-opencode_glm52_tts_v26_incumbent_stop-retry-1784602896614511043-1516213",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__HobuwFY",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5,
+  "sourceJobs": [
+    "jobs/aa-terminal-aa_mini9-r1-opencode_glm52_tts_v26_incumbent_stop-retry-1784601178611109698-1293633",
+    "jobs/aa-terminal-aa_mini9-r1-opencode_glm52_tts_v26_incumbent_stop-retry-1784602896614511043-1516213"
+  ],
+  "statusCounts": {
+    "agent_timeout": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+  ]
+}

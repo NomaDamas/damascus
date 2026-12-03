@@ -1,0 +1,145 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraA-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__zVtTrW7",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__2bgysDB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__LaRyE2E",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__WQKT2DR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraA-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__LdAiSpr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__u9pBMUH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraA-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__rBXkDVD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraA-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__TYrwEiA",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraB-bounded2",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9dd",
+      "trialId": "task-6905333b74f22949d97ba9dd__nSYff26",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__FRDvxwt",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__ZexWbJq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__M6stFoS",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraB-bounded2",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__K4m5jEZ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraB-bounded2",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__YWnkKWs",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__oCaLaMp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-codex-gpt55xhigh-extraB-bounded2",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa23",
+      "trialId": "task-6905333b74f22949d97baa23__t75u7FC",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5625,
+  "statusCounts": {
+    "failed_verifier": 7,
+    "solved": 9
+  },
+  "successes": 9.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.33178195606776517,
+    0.7690163666481448
+  ]
+}

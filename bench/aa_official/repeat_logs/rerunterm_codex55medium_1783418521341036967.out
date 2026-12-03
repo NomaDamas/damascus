@@ -1,0 +1,8 @@
+codex55medium r1: nothing to rerun
+codex55medium r2: re-running 11 non-solved terminal tasks at 1.0x
+{"event": "run", "combo": "codex55medium", "repeat": 2, "component": "terminal", "tasks": ["chess-best-move", "compile-compcert", "dna-insert", "feal-differential-cryptanalysis", "headless-terminal", "install-windows-3.11", "llm-inference-batching-scheduler", "overfull-hbox"], "jobName": "aa-terminal-balanced48-r2-codex55medium-retry-1783418521", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r2-codex55medium-retry-1783418521.log"}
+{"event": "run", "combo": "codex55medium", "repeat": 2, "component": "terminal", "tasks": ["path-tracing", "path-tracing-reverse", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r2-codex55medium-retry-1783422521", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r2-codex55medium-retry-1783422521.log"}
+codex55medium r3: re-running 13 non-solved terminal tasks at 1.0x
+{"event": "run", "combo": "codex55medium", "repeat": 3, "component": "terminal", "tasks": ["chess-best-move", "compile-compcert", "dna-insert", "feal-differential-cryptanalysis", "headless-terminal", "install-windows-3.11", "llm-inference-batching-scheduler", "mteb-leaderboard"], "jobName": "aa-terminal-balanced48-r3-codex55medium-retry-1783424512", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-codex55medium-retry-1783424512.log"}
+{"event": "run", "combo": "codex55medium", "repeat": 3, "component": "terminal", "tasks": ["overfull-hbox", "path-tracing", "path-tracing-reverse", "regex-chess", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r3-codex55medium-retry-1783427619", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-codex55medium-retry-1783427619.log"}
+done

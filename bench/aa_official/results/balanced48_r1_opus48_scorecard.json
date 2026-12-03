@@ -1,0 +1,71 @@
+{
+  "comboKey": "opus48",
+  "comboLabel": "Claude Code + Opus 4.8",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_opus48_deepswe_taxonomy.json",
+      "score": 0.25,
+      "statusCounts": {
+        "agent_nonzero_exit": 5,
+        "failed_verifier": 7,
+        "solved": 4
+      },
+      "successes": 4.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.10181901984237346,
+        0.49498768929398645
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_opus48_sweatlas_taxonomy.json",
+      "score": 0.9320181554556555,
+      "statusCounts": {
+        "partial_rubric": 7,
+        "solved": 9
+      },
+      "successes": 14.912290487290488,
+      "validTasks": 16,
+      "wilson95": [
+        0.70957951113901,
+        0.9871677761050115
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_opus48_terminal_taxonomy.json",
+      "score": 0.8125,
+      "statusCounts": {
+        "failed_verifier": 3,
+        "solved": 13
+      },
+      "successes": 13.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.5699064013154177,
+        0.9340852122641324
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.6648393851518851,
+  "microScore": 0.6648393851518851,
+  "microWilson95": [
+    0.523545494165699,
+    0.7817032052297859
+  ],
+  "profile": "balanced48",
+  "repeat": 1,
+  "score": 0.6648393851518851,
+  "statusCounts": {
+    "agent_nonzero_exit": 5,
+    "failed_verifier": 10,
+    "partial_rubric": 7,
+    "solved": 26
+  },
+  "successes": 31.912290487290488,
+  "targetTasks": 48,
+  "validTasks": 48
+}

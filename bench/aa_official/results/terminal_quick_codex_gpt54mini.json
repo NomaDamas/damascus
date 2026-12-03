@@ -1,0 +1,101 @@
+{
+  "agent": "codex",
+  "component": "terminal",
+  "model": "gpt-5.4-mini",
+  "profile": "quick",
+  "rows": [
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "build-pov-ray"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "chess-best-move"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "compile-compcert"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "dna-insert"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "feal-differential-cryptanalysis"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "headless-terminal"
+    },
+    {
+      "exception": "MonitorTimeout",
+      "score": 0.0,
+      "task": "install-windows-3.11"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "llm-inference-batching-scheduler"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "log-summary-date-ranges"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "mteb-leaderboard"
+    },
+    {
+      "exception": "AgentTimeoutError",
+      "score": 0.0,
+      "task": "overfull-hbox"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "path-tracing"
+    },
+    {
+      "exception": "AgentTimeoutError",
+      "score": 0.0,
+      "task": "path-tracing-reverse"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "regex-chess"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "sam-cell-seg"
+    },
+    {
+      "exception": "AgentTimeoutError",
+      "score": 0.0,
+      "task": "torch-pipeline-parallelism"
+    }
+  ],
+  "score": 0.5,
+  "seed": 20260630,
+  "source_jobs": [
+    "aa-terminal-quick-codex-gpt-5.4-mini",
+    "aa-terminal-quick-codex-gpt54mini-chunkA",
+    "aa-terminal-quick-codex-gpt54mini-chunkB",
+    "aa-terminal-quick-codex-gpt54mini-feal",
+    "aa-terminal-quick-codex-gpt54mini-installwin",
+    "aa-terminal-quick-codex-gpt54mini-mteb",
+    "aa-terminal-quick-codex-gpt54mini-chunkC"
+  ],
+  "successes": 8.0,
+  "tasks": 16
+}

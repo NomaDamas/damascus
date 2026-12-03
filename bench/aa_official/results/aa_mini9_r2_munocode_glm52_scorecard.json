@@ -1,0 +1,40 @@
+{
+  "agentHarness": "munocode",
+  "comboKey": "munocode_glm52",
+  "comboLabel": "Munocode + GLM-5.2",
+  "components": {
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/aa_mini9_r2_munocode_glm52_terminal_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 1
+      },
+      "successes": 0.0,
+      "validTasks": 1,
+      "wilson95": [
+        0.0,
+        0.7934567085261071
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.7934567085261071
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "aa_mini9",
+  "repeat": 2,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "targetTasks": 9,
+  "targetTasksPerRepeat": 9,
+  "validTasks": 1
+}

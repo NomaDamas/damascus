@@ -1,0 +1,26 @@
+{
+  "agentHarness": "opencode_tts",
+  "codexEffort": null,
+  "comboKey": "opencode_glm52_tts_v25_verification_weighted",
+  "comboLabel": "OpenCode TTS v25 verification weighted + OpenRouter GLM-5.2",
+  "components": {},
+  "invalidTasks": 0,
+  "macroScore": null,
+  "microScore": null,
+  "microWilson95": [
+    0.0,
+    1.0
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "aa_mini9",
+  "repeatScorecards": [],
+  "repeatsPresent": [],
+  "repeatsRequested": 3,
+  "score": null,
+  "statusCounts": {},
+  "successes": 0,
+  "targetTasks": 27,
+  "targetTasksPerRepeat": 9,
+  "validTasks": 0
+}

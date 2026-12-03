@@ -1,0 +1,30 @@
+{
+  "action_counts": {
+    "bash": 1,
+    "list": 1,
+    "model_call": 1,
+    "read": 3
+  },
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.007744275,
+  "error": "send Crazy GLM provider HTTP request",
+  "error_chain": [
+    "send Crazy GLM provider HTTP request",
+    "error sending request for url (http://172.17.0.1:47835/chat/completions)",
+    "client error (Connect)",
+    "tcp connect error",
+    "Connection refused (os error 111)"
+  ],
+  "harness": "crazy-glm-agent-loop",
+  "max_steps": 12,
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "model-call-error",
+  "steps": 6,
+  "tokens": 7021,
+  "tool_action_count": 4,
+  "verification_passed": null,
+  "wall_seconds": 138
+}

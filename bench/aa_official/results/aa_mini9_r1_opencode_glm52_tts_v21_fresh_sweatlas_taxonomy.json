@@ -1,0 +1,53 @@
+{
+  "comboKey": "opencode_glm52_tts_v21_fresh",
+  "comboLabel": "OpenCode TTS v21 fresh + OpenRouter GLM-5.2",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "aa_mini9",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-sweatlas-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784660490132707751-4128679",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__NN6duxB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784661057001972154-4128679",
+      "score": 0.6666666666666666,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__GZ2meWU",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784661492045999063-4128679",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__BCnExQ3",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5555555555555555,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784660490132707751-4128679",
+    "jobs/aa-sweatlas-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784661057001972154-4128679",
+    "jobs/aa-sweatlas-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784661492045999063-4128679"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "partial_rubric": 1,
+    "solved": 1
+  },
+  "successes": 1.6666666666666665,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.15070773760075884,
+    0.8980138090160168
+  ]
+}

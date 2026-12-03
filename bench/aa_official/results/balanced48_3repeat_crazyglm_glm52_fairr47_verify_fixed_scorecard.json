@@ -1,0 +1,52 @@
+{
+  "agentHarness": "crazyglm",
+  "codexEffort": null,
+  "comboKey": "crazyglm_glm52_fairr47_verify_fixed",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r47 shell-safe verifier loop",
+  "components": {
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr47_verify_fixed_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_crazyglm_glm52_fairr47_verify_fixed_terminal_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 2
+      },
+      "successes": 0.0,
+      "validTasks": 2,
+      "wilson95": [
+        0.0,
+        0.6576280471103807
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.6576280471103807
+  ],
+  "model": "z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr47_verify_fixed_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_crazyglm_glm52_fairr47_verify_fixed_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2
+  ],
+  "repeatsRequested": 3,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 2
+}

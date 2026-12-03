@@ -1,0 +1,41 @@
+{
+  "comboKey": "crazyglm_glm52_fairr45_verify_loop",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r45 verifier feedback loop",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr45_verify_loop-retry-1783971887429685423-1059422",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__kFpUq8B",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr45_verify_loop-retry-1783972361968589516-1109276",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__CZCMRvq",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr45_verify_loop-retry-1783971887429685423-1059422",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr45_verify_loop-retry-1783972361968589516-1109276"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

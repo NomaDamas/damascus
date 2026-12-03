@@ -1,0 +1,160 @@
+{
+  "comboKey": "crazyglm_glm52_fairr48_runtime_bootstrap",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r48 shell-safe verifier with scripting runtime bootstrap",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784015985823809821-2235495",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__nXEmgRr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017339983002724-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__HywFwxi",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017339983002724-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__2Qbgzie",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784003845970330408-3934752",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__9ry93s6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017339983002724-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__Dz2cnR8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017339983002724-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__CSGYYqG",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017934709388585-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__Ju3Crhp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017934709388585-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__D6PqqQy",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017934709388585-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__WCvofCC",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017934709388585-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__K28EGNY",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784018518711289788-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__KB4EGnr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784018518711289788-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing",
+      "trialId": "path-tracing__FZL2oEW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784018518711289788-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__3h6defJ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784018518711289788-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__3WJ2kF4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019061804608317-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__hksjVuc",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019061804608317-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__EjWGZwc",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1783973948075611070-1317313",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784000590189591319-3585319",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784003845970330408-3934752",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784005155311158596-4066476",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784015985823809821-2235495",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017339983002724-2399388",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017934709388585-2399388",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784018518711289788-2399388",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019061804608317-2399388"
+  ],
+  "statusCounts": {
+    "failed_verifier": 16
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.0,
+    0.19361341827271994
+  ]
+}

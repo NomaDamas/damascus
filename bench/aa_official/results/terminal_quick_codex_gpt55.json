@@ -1,0 +1,73 @@
+{
+  "agent": "codex",
+  "completed_reward_rows": 11,
+  "component": "terminal",
+  "errors": 1,
+  "model": "gpt-5.5",
+  "profile": "quick",
+  "rows": [
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk01",
+      "score": 1.0,
+      "task": "break-filter-js-from-html"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk01",
+      "score": 1.0,
+      "task": "adaptive-rejection-sampler"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk01",
+      "score": 1.0,
+      "task": "bn-fit-modify"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk01",
+      "score": 1.0,
+      "task": "build-cython-ext"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk02",
+      "score": 1.0,
+      "task": "build-pov-ray"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk02",
+      "score": 1.0,
+      "task": "cancel-async-tasks"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk02",
+      "score": 1.0,
+      "task": "build-pmars"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk03",
+      "score": 1.0,
+      "task": "chess-best-move"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk03",
+      "score": 1.0,
+      "task": "cobol-modernization"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk03",
+      "score": 1.0,
+      "task": "circuit-fibsqrt"
+    },
+    {
+      "job": "aa-terminal84-codex-gpt55-chunk03",
+      "score": 1.0,
+      "task": "code-from-image"
+    }
+  ],
+  "score": 0.9166666666666666,
+  "source_jobs": [
+    "aa-terminal84-codex-gpt55-chunk01",
+    "aa-terminal84-codex-gpt55-chunk02",
+    "aa-terminal84-codex-gpt55-chunk03"
+  ],
+  "successes": 11.0,
+  "tasks": 12
+}

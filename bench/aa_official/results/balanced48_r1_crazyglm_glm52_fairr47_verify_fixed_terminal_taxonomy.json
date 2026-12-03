@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_fairr47_verify_fixed",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r47 shell-safe verifier loop",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr47_verify_fixed-retry-1783973233426742228-1224274",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__qvsipQn",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr47_verify_fixed-retry-1783973233426742228-1224274"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

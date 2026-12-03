@@ -1,0 +1,50 @@
+{
+  "artifacts": {
+    "balanced48_3repeat_status": "bench/aa_official/results/balanced48_3repeat_status.json",
+    "claude_opus48_3repeat_scorecard": "bench/aa_official/results/balanced48_3repeat_opus48_scorecard.json",
+    "claude_opus48_terminal_partial": "bench/aa_official/results/terminal_quick_claude_opus48_partial_taxonomy.json",
+    "claude_sonnet45_3repeat_scorecard": "bench/aa_official/results/balanced48_3repeat_sonnet45_scorecard.json",
+    "claude_sonnet45_deepswe": "bench/aa_official/results/deepswe_balanced48_claude_sonnet45_taxonomy.json",
+    "claude_sonnet45_scorecard": "bench/aa_official/results/balanced48_claude_sonnet45_scorecard.json",
+    "claude_sonnet45_sweatlas": "bench/aa_official/results/sweatlas_balanced48_claude_sonnet45_taxonomy.json",
+    "claude_sonnet45_terminal": "bench/aa_official/results/terminal_balanced48_claude_sonnet45_taxonomy.json",
+    "codex_gpt54mini_3repeat_scorecard": "bench/aa_official/results/balanced48_3repeat_codex54_scorecard.json",
+    "codex_gpt54mini_deepswe": "bench/aa_official/results/deepswe_balanced48_codex_gpt54mini_taxonomy.json",
+    "codex_gpt54mini_scorecard": "bench/aa_official/results/balanced48_codex_gpt54mini_scorecard.json",
+    "codex_gpt54mini_sweatlas": "bench/aa_official/results/sweatlas_balanced48_codex_gpt54mini_taxonomy.json",
+    "codex_gpt54mini_terminal": "bench/aa_official/results/terminal_balanced48_codex_gpt54mini_taxonomy.json",
+    "codex_gpt55_medium_3repeat_scorecard": "bench/aa_official/results/balanced48_3repeat_codex55medium_scorecard.json",
+    "codex_gpt55_medium_scorecard": "bench/aa_official/results/balanced48_codex_gpt55_medium_scorecard.json",
+    "codex_gpt55_xhigh_3repeat_scorecard": "bench/aa_official/results/balanced48_3repeat_codex55xhigh_scorecard.json",
+    "codex_gpt55_xhigh_scorecard": "bench/aa_official/results/balanced48_codex_gpt55_xhigh_scorecard.json"
+  },
+  "kind": "local-aa-replica-sampled-status",
+  "officialAAParityClaim": false,
+  "remainingWork": [
+    "Complete balanced48 repeats 2 and 3 for Codex gpt-5.4-mini, gpt-5.5 medium, and gpt-5.5 xhigh.",
+    "Retry Claude Sonnet DeepSWE with a clean harness path; repeat 1 currently has 14/16 harness invalid.",
+    "Complete Claude Opus balanced48 retries across all components if Claude provider/session limits permit.",
+    "Publish rows as complete 3-repeat results only when validTasks reaches 144 for a combo."
+  ],
+  "scoringPolicy": "solved / valid benchmark attempts; operational invalids are excluded and retried or disclosed",
+  "snapshots": {
+    "balanced48_3repeat_status": null,
+    "claude_opus48_3repeat_scorecard": null,
+    "claude_opus48_terminal_partial": null,
+    "claude_sonnet45_3repeat_scorecard": null,
+    "claude_sonnet45_deepswe": null,
+    "claude_sonnet45_scorecard": null,
+    "claude_sonnet45_sweatlas": null,
+    "claude_sonnet45_terminal": null,
+    "codex_gpt54mini_3repeat_scorecard": null,
+    "codex_gpt54mini_deepswe": null,
+    "codex_gpt54mini_scorecard": null,
+    "codex_gpt54mini_sweatlas": null,
+    "codex_gpt54mini_terminal": null,
+    "codex_gpt55_medium_3repeat_scorecard": null,
+    "codex_gpt55_medium_scorecard": null,
+    "codex_gpt55_xhigh_3repeat_scorecard": null,
+    "codex_gpt55_xhigh_scorecard": null
+  },
+  "threeRepeatProgress": null
+}

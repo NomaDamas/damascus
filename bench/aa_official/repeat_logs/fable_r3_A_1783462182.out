@@ -1,0 +1,93 @@
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783462182", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783462182.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783463209", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783463209.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

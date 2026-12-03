@@ -1,0 +1,64 @@
+{
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/deepswe_balanced48_codex_gpt55_xhigh_taxonomy.json",
+      "score": 0.625,
+      "statusCounts": {
+        "failed_verifier": 6,
+        "solved": 10
+      },
+      "successes": 10.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.3864064709793481,
+        0.815190174452472
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/sweatlas_balanced48_codex_gpt55_xhigh_taxonomy.json",
+      "score": 0.5625,
+      "statusCounts": {
+        "failed_verifier": 7,
+        "solved": 9
+      },
+      "successes": 9.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.33178195606776517,
+        0.7690163666481448
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/terminal_quick_codex_gpt55_xhigh_taxonomy.json",
+      "score": 0.75,
+      "statusCounts": {
+        "agent_nonzero_exit": 1,
+        "failed_verifier": 3,
+        "solved": 12
+      },
+      "successes": 12.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.5050123107060135,
+        0.8981809801576265
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.6458333333333334,
+  "microScore": 0.6458333333333334,
+  "microWilson95": [
+    0.5043879645406409,
+    0.7656654288731427
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "failed_verifier": 16,
+    "solved": 31
+  },
+  "successes": 31.0,
+  "validTasks": 48
+}

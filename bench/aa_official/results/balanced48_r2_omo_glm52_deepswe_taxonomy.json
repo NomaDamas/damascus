@@ -1,0 +1,201 @@
+{
+  "comboKey": "omo_glm52",
+  "comboLabel": "oh-my-openagent + GLM-5.2",
+  "component": "deepswe",
+  "invalidTasks": 16,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040547344478638-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__T2RJU3R",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040547344478638-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__4wyEs4D",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040547344478638-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__r3cJQ9v",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040564013489725-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__Jvi3EUu",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040564013489725-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__JyaSW6X",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040564013489725-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__GgXDNZ4",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040580772171700-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__AWzqcwq",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040580772171700-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__Nvji2V5",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040580772171700-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__iWG6rjQ",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040599617943498-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__eAGy5eE",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040599617943498-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__CjJRmSC",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040599617943498-2610472",
+      "score": 0.0,
+      "status": "provider_limit",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__h82wVCL",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040617633975844-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__GYJsKJF",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040617633975844-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__sU3sQQ2",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040617633975844-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__Zar79yX",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r2-omo_glm52-retry-1784040634743880101-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__gf9ffKi",
+      "validForScore": false
+    }
+  ],
+  "score": null,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036640515661871-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036657306007541-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036674227146240-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036698596243148-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036718842672096-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036735697087071-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036748954584497-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036766012982772-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036784743823088-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036803662785868-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036821931562901-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036838996001080-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036856672607105-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036873124146398-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784036889900299887-1673999",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040347496947929-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040364615801352-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040381199462076-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040399441664806-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040418048034887-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040435176600353-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040448329648816-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040464448548342-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040480809768068-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040501102001418-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040518313899999-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040534472142835-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040547344478638-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040564013489725-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040580772171700-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040599617943498-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040617633975844-2610472",
+    "jobs/aa-deepswe-balanced48-r2-omo_glm52-retry-1784040634743880101-2610472"
+  ],
+  "statusCounts": {
+    "harness_error": 15,
+    "provider_limit": 1
+  },
+  "successes": 0,
+  "tasksSeen": 16,
+  "validTasks": 0,
+  "wilson95": [
+    0.0,
+    1.0
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_plain",
+  "comboLabel": "Crazy GLM + GLM-5.2 plain response-format rerun",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_plain-retry-1783556243",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__xFAPDwa",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_plain-retry-1783556243"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "kind": "local-aa-replica-merged-scoreboard",
+  "generatedAt": "2026-07-10T23:15:35.241606+00:00",
+  "indexDefinition": "equal-weight mean of 3 component pass@1 (terminal, deepswe, sweatlas)",
+  "scoring": {
+    "terminal": "agent-timeout-multiplier 1.0 (uniform 1.0x rerun of timeout/crash tasks across all combos)",
+    "sweatlas": "partial-credit agg_score (AA-aligned)"
+  },
+  "officialAAParityClaim": false,
+  "deviations": [
+    "balanced48 subset (16/comp) not full AA 321",
+    "sweatlas judge=gpt-5.4-mini vs AA judge",
+    "Claude effort=high (default), not max; Codex effort explicit",
+    "open models (opencode) default reasoning params",
+    "residual terminalPending = genuine 1.0x timeouts/failures"
+  ],
+  "combos": [
+    {
+      "combo": "codex55xhigh",
+      "label": "Codex + GPT-5.5",
+      "effort": "xhigh",
+      "indexEqualWeight": 0.7190044716086383,
+      "validTotal": 144,
+      "terminalPending": 0,
+      "components": {
+        "terminal": {
+          "score": 0.7291666666666666,
+          "valid": 48,
+          "successes": 35.0,
+          "wilson95": [
+            0.5900276538379887,
+            0.834341964383671
+          ]
+        },
+        "deepswe": {
+          "score": 0.5416666666666666,
+          "valid": 48,
+          "successes": 26.0,
+          "wilson95": [
+            0.4029083309494733,
+            0.6742497814544648
+          ]
+        },
+        "sweatlas": {
+          "score": 0.8861800814925815,
+          "valid": 48,
+          "successes": 42.5366,
+          "wilson95": [
+            0.7664956075873613,
+            0.9486306196758371
+          ]
+        }
+      }
+    },
+    {
+      "combo": "opus48",
+      "label": "Claude Code + Opus 4.8",
+      "effort": "high",
+      "indexEqualWeight": 0.6763584216709216,
+      "validTotal": 144,
+      "terminalPending": 0,
+      "components": {
+        "terminal": {
+          "score": 0.7916666666666666,
+          "valid": 48,
+          "successes": 38.0,
+          "wilson95": [
+            0.6574082647864652,
+            0.8826985220411018
+          ]
+        },
+        "deepswe": {
+          "score": 0.3333333333333333,
+          "valid": 48,
+          "successes": 16.0,
+          "wilson95": [
+            0.21676601370896784,
+            0.4746015366752795
+          ]
+        },
+        "sweatlas": {
+          "score": 0.9040752650127649,
+          "valid": 48,
+          "successes": 43.3956,
+          "wilson95": [
+            0.7885576659701569,
+            0.9597067672499874
+          ]
+        }
+      }
+    },
+    {
+      "combo": "codex55medium",
+      "label": "Codex + GPT-5.5",
+      "effort": "medium",
+      "indexEqualWeight": 0.6647295220211887,
+      "validTotal": 144,
+      "terminalPending": 0,
+      "components": {
+        "terminal": {
+          "score": 0.6458333333333334,
+          "valid": 48,
+          "successes": 31.0,
+          "wilson95": [
+            0.5043879645406409,
+            0.7656654288731426
+          ]
+        },
+        "deepswe": {
+          "score": 0.4791666666666667,
+          "valid": 48,
+          "successes": 23.0,
+          "wilson95": [
+            0.34471090015787464,
+            0.6167100436401561
+          ]
+        },
+        "sweatlas": {
+          "score": 0.8691885660635661,
+          "valid": 48,
+          "successes": 41.7211,
+          "wilson95": [
+            0.746050190141918,
+            0.937611238944035
+          ]
+        }
+      }
+    },
+    {
+      "combo": "fable",
+      "label": "Claude Code + fable",
+      "effort": "high",
+      "indexEqualWeight": 0.5719240250490251,
+      "validTotal": 144,
+      "terminalPending": 14,
+      "components": {
+        "terminal": {
+          "score": 0.5416666666666666,
+          "valid": 48,
+          "successes": 26.0,
+          "wilson95": [
+            0.4029083309494733,
+            0.6742497814544648
+          ]
+        },
+        "deepswe": {
+          "score": 0.375,
+          "valid": 48,
+          "successes": 18.0,
+          "wilson95": [
+            0.2521507240406812,
+            0.5163749387475043
+          ]
+        },
+        "sweatlas": {
+          "score": 0.7991054084804086,
+          "valid": 48,
+          "successes": 38.3571,
+          "wilson95": [
+            0.6656421847602281,
+            0.8882396247155447
+          ]
+        }
+      }
+    },
+    {
+      "combo": "codex54",
+      "label": "Codex + GPT-5.4-mini",
+      "effort": "medium",
+      "indexEqualWeight": 0.48410642212725546,
+      "validTotal": 144,
+      "terminalPending": 0,
+      "components": {
+        "terminal": {
+          "score": 0.5,
+          "valid": 48,
+          "successes": 24.0,
+          "wilson95": [
+            0.36389098932037767,
+            0.6361090106796222
+          ]
+        },
+        "deepswe": {
+          "score": 0.14583333333333334,
+          "valid": 48,
+          "successes": 7.0,
+          "wilson95": [
+            0.07248157413793963,
+            0.27167447042858606
+          ]
+        },
+        "sweatlas": {
+          "score": 0.806485933048433,
+          "valid": 48,
+          "successes": 38.7113,
+          "wilson95": [
+            0.6738620905038092,
+            0.8936869352332352
+          ]
+        }
+      }
+    },
+    {
+      "combo": "opencode_glm52",
+      "label": "opencode + GLM-5.2",
+      "effort": "default",
+      "indexEqualWeight": 0.4241590199923533,
+      "validTotal": 144,
+      "terminalPending": 5,
+      "components": {
+        "terminal": {
+          "score": 0.4375,
+          "valid": 48,
+          "successes": 21.0,
+          "wilson95": [
+            0.30701054640410924,
+            0.5772522849899834
+          ]
+        },
+        "deepswe": {
+          "score": 0.20833333333333334,
+          "valid": 48,
+          "successes": 10.0,
+          "wilson95": [
+            0.11730147795889814,
+            0.3425917352135348
+          ]
+        },
+        "sweatlas": {
+          "score": 0.6266437266437266,
+          "valid": 48,
+          "successes": 30.0789,
+          "wilson95": [
+            0.48525443584477396,
+            0.7492637456503526
+          ]
+        }
+      }
+    },
+    {
+      "combo": "sonnet45",
+      "label": "Claude Code + Sonnet 4.5",
+      "effort": "high",
+      "indexEqualWeight": 0.3376058355225022,
+      "validTotal": 144,
+      "terminalPending": 2,
+      "components": {
+        "terminal": {
+          "score": 0.2708333333333333,
+          "valid": 48,
+          "successes": 13.0,
+          "wilson95": [
+            0.16565803561632889,
+            0.40997234616201117
+          ]
+        },
+        "deepswe": {
+          "score": 0.041666666666666664,
+          "valid": 48,
+          "successes": 2.0,
+          "wilson95": [
+            0.01150165207896561,
+            0.13975911147771475
+          ]
+        },
+        "sweatlas": {
+          "score": 0.7003175065675066,
+          "valid": 48,
+          "successes": 33.6152,
+          "wilson95": [
+            0.5598848973971255,
+            0.8110619991199695
+          ]
+        }
+      }
+    },
+    {
+      "combo": "opencode_nemotron",
+      "label": "opencode + Nemotron-3-Ultra-550B",
+      "effort": "default",
+      "indexEqualWeight": 0.11111111111111112,
+      "validTotal": 144,
+      "terminalPending": 5,
+      "components": {
+        "terminal": {
+          "score": 0.2916666666666667,
+          "valid": 48,
+          "successes": 14.0,
+          "wilson95": [
+            0.18241416061863375,
+            0.4317952773616755
+          ]
+        },
+        "deepswe": {
+          "score": 0.0,
+          "valid": 48,
+          "successes": 0.0,
+          "wilson95": [
+            0.0,
+            0.0741026511527422
+          ]
+        },
+        "sweatlas": {
+          "score": 0.041666666666666664,
+          "valid": 48,
+          "successes": 2.0,
+          "wilson95": [
+            0.01150165207896561,
+            0.13975911147771475
+          ]
+        }
+      }
+    },
+    {
+      "combo": "opencode_qwen36",
+      "label": "opencode + Qwen-3.6-27B",
+      "effort": "default",
+      "indexEqualWeight": 0.08333333333333333,
+      "validTotal": 143,
+      "terminalPending": 23,
+      "components": {
+        "terminal": {
+          "score": 0.20833333333333334,
+          "valid": 48,
+          "successes": 10.0,
+          "wilson95": [
+            0.11730147795889814,
+            0.3425917352135348
+          ]
+        },
+        "deepswe": {
+          "score": 0.0,
+          "valid": 47,
+          "successes": 0.0,
+          "wilson95": [
+            6.414589892600543e-18,
+            0.0755601711983887
+          ]
+        },
+        "sweatlas": {
+          "score": 0.041666666666666664,
+          "valid": 48,
+          "successes": 2.0,
+          "wilson95": [
+            0.01150165207896561,
+            0.13975911147771475
+          ]
+        }
+      }
+    },
+    {
+      "combo": "opencode_gemma4",
+      "label": "opencode + Gemma-4-31B",
+      "effort": "default",
+      "indexEqualWeight": 0.07064269358999752,
+      "validTotal": 144,
+      "terminalPending": 1,
+      "components": {
+        "terminal": {
+          "score": 0.0625,
+          "valid": 48,
+          "successes": 3.0,
+          "wilson95": [
+            0.021482843131227235,
+            0.1683569766274222
+          ]
+        },
+        "deepswe": {
+          "score": 0.0,
+          "valid": 48,
+          "successes": 0.0,
+          "wilson95": [
+            0.0,
+            0.0741026511527422
+          ]
+        },
+        "sweatlas": {
+          "score": 0.14942808076999253,
+          "valid": 48,
+          "successes": 7.1725,
+          "wilson95": [
+            0.07494112281312507,
+            0.27587165599615715
+          ]
+        }
+      }
+    },
+    {
+      "combo": "crazyglm_glm52",
+      "label": "crazyglm + GLM-5.2",
+      "effort": "default",
+      "indexEqualWeight": 0.044119621852997816,
+      "validTotal": 142,
+      "terminalPending": 0,
+      "components": {
+        "terminal": {
+          "score": 0.043478260869565216,
+          "valid": 46,
+          "successes": 2.0,
+          "wilson95": [
+            0.012005193588830823,
+            0.14532522919053417
+          ]
+        },
+        "deepswe": {
+          "score": 0.0,
+          "valid": 48,
+          "successes": 0.0,
+          "wilson95": [
+            0.0,
+            0.0741026511527422
+          ]
+        },
+        "sweatlas": {
+          "score": 0.08888060468942822,
+          "valid": 48,
+          "successes": 4.2663,
+          "wilson95": [
+            0.036104944855393874,
+            0.20258633878911378
+          ]
+        }
+      }
+    }
+  ]
+}

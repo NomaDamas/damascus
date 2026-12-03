@@ -1,0 +1,66 @@
+{
+  "goal": "G002 Build the most likely passing n-code basic loop",
+  "currentBestCombination": [
+    "AA_NCODE_RUNTIME=agent",
+    "nomadamas binary built with live-network,bench-network,bench-apply,bench-shell",
+    "deepswe provider_base_url uses pier_base_url",
+    "adapter writes observable ncode.command/stdout/stderr/returncode/environment-result/events.jsonl/model.patch",
+    "adapter uses base64 script wrapper to avoid multiline shell/heredoc parse failures",
+    "Rust action parser accepts opencode-style fenced JSON, action/tool/type aliases, and command string aliases",
+    "Rust prompt now gives explicit nc-action examples from turn 0",
+    "empty final answers are refused until a workspace diff exists",
+    "shell observations now include bounded redacted stdout/stderr preview"
+  ],
+  "experiments": [
+    {
+      "job": "aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784078610957896577-3725126",
+      "task": "anko-default-function-arguments",
+      "finding": "After wrapper semicolon fix, live agent loop actually ran: events.jsonl, ~7m44s, tokens, turns=96. It still produced no diff due to protocol malformations."
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784080370452332383-4071073",
+      "task": "anko-default-function-arguments",
+      "finding": "Protocol prompt + aliases removed most malformed output and enabled real read/shell actions, but reward stayed 0 and no diff was produced."
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784080759569435492-4158254",
+      "task": "arcane-drift-detection-baselines",
+      "finding": "Agent reached final/answered with turns=113 and 201690 input tokens but diff_files=0; empty final was incorrectly accepted as solved."
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784081311825844234-82638",
+      "task": "arcane-drift-detection-baselines",
+      "finding": "After refusing empty final, agent did not exit early but kept inspecting. Shell observations only showed byte counts, preventing file localization."
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784082000177692256-249211",
+      "task": "arcane-drift-detection-baselines",
+      "finding": "After always including shell stdout/stderr previews, model can see file listings. It still produced no patch; repeated command-string patterns with pipes were not executed correctly."
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784082648286039359-397814",
+      "task": "arcane-drift-detection-baselines",
+      "finding": "After command alias support, pipeline-like commands improved partially, but several shell commands are still refused by authority or converted incorrectly. No reward yet."
+    }
+  ],
+  "scoreStatus": {
+    "focusedPass": false,
+    "bestRewardSoFar": 0,
+    "bestF2pSoFar": "0/N on n-code after these structural fixes",
+    "opencodeReference": {
+      "arcane": "reward 1 f2p 82/82",
+      "anko": "f2p 1/2",
+      "meriyah": "f2p 45/49"
+    }
+  },
+  "currentDiagnosis": [
+    "The original n-code failure was mostly structural: broken wrapper syntax, wrong build features causing dry-run, insufficient protocol prompting, empty final acceptance, and shell observations without stdout.",
+    "The current best n-code now performs a real live tool loop with visible observations, but it still lacks opencode-level command flexibility and edit/write effectiveness.",
+    "The next highest-likelihood step is to simplify the model's write/edit path and support patch/diff application directly, because GLM explores but rarely emits valid multi-file write/edit actions under the current schema."
+  ],
+  "nextExperiments": [
+    "Add an apply_patch action alias accepting unified diff or Begin Patch envelopes and apply it through the existing bench apply authority.",
+    "Allow command-string shell alias to preserve quoted/pipeline commands more faithfully, or provide a dedicated grep/search action so the model stops emitting shell pipelines.",
+    "Run focused trio again after apply_patch/search support; acceptance threshold remains at least one focused task reward=1 or a clear f2p improvement with non-empty diff."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_fairr34_commit_artifacts",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r34 committed artifacts",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr34_commit_artifacts-retry-1783733221279657933-3001604",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__kMGSGjw",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr34_commit_artifacts-retry-1783733221279657933-3001604"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

@@ -1,0 +1,120 @@
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["httpx-deterministic-cookie-store", "kea-atomic-signal-selectors", "koota-composite-trait-aspects", "meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783408104", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783408104.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783409500", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783409500.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "deepswe", "tasks": ["httpx-deterministic-cookie-store", "meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-fable-retry-1783409554", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-fable-retry-1783409554.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783409674", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783409674.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783409965", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783409965.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783410172", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783410172.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783410222", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783410222.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783410502", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783410502.log"}
+{"event": "run", "combo": "fable", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-fable-retry-1783410723", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-fable-retry-1783410723.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 5,
+      "missingValidTasks": [
+        "httpx-deterministic-cookie-store",
+        "meriyah-explicit-resource-declarations",
+        "returns-validated-error-accumulation",
+        "updo-policy-alerting",
+        "wazero-multi-module-snapshots"
+      ],
+      "repeat": 3,
+      "validTasks": 11
+    },
+    {
+      "comboKey": "fable",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 13,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a5",
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97ba9ac",
+        "task-6905333b74f22949d97ba9b3",
+        "task-6905333b74f22949d97ba9bf",
+        "task-6905333b74f22949d97ba9cd",
+        "task-6905333b74f22949d97ba9d0",
+        "task-6905333b74f22949d97ba9eb",
+        "task-6905333b74f22949d97ba9f1",
+        "task-6905333b74f22949d97baa04",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22",
+        "task-6905333b74f22949d97baa23"
+      ],
+      "repeat": 3,
+      "validTasks": 3
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

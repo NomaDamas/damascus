@@ -1,0 +1,15 @@
+{
+  "decision": "Do not require an independent n-code CLI/runtime for the benchmark harness if that is not part of n-code's core philosophy.",
+  "reason": "Building a mature coding-agent runtime from scratch is larger than the benchmark objective. Working harnesses such as OpenCode, pi-agent, or similar can be used as execution backends while n-code keeps ownership of routing, experiment orchestration, artifact contracts, scoring analysis, and policy/evaluation layers.",
+  "correctedFrame": "n-code should not clone OpenCode internally. It should provide an adapter/backend abstraction: choose a proven coding-agent runtime for AA benchmark execution, normalize its outputs into n-code/Pier artifacts, and compare/extend only where n-code has a distinct value.",
+  "ncodeRetainedValue": [
+    "benchmark orchestration and experiment design",
+    "provider/model routing and proxy correctness",
+    "artifact normalization across backends",
+    "trajectory/result analysis",
+    "failure classification and quality gates",
+    "policy around benchmark mode vs production mode",
+    "ability to swap OpenCode/pi-agent/nomadamas-native backends"
+  ],
+  "recommendedNextStep": "Implement an n-code benchmark backend interface with OpenCode as the first proven backend, then optionally add pi-agent and nomadamas-native as comparable backends. Stop trying to make the native nc-action loop pass before the backend abstraction proves the benchmark contract."
+}

@@ -1,0 +1,74 @@
+{
+  "invalidTasks": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__ESDVmuW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__YDHk6QX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__jh3JApp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__XXVLrpq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__zpZZkAq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": null,
+      "status": "monitor_interrupted",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__b7ixXmr",
+      "validForScore": false
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__vEZDhAz",
+      "validForScore": true
+    }
+  ],
+  "score": 0.6666666666666666,
+  "statusCounts": {
+    "failed_verifier": 2,
+    "monitor_interrupted": 1,
+    "solved": 4
+  },
+  "successes": 4.0,
+  "tasksSeen": 7,
+  "validTasks": 6,
+  "wilson95": [
+    0.29998832134152864,
+    0.9032306674407831
+  ]
+}

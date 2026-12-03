@@ -1,0 +1,41 @@
+{
+  "comboKey": "crazyglm_glm52_fairr34_commit_artifacts",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r34 committed artifacts",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr34_commit_artifacts-retry-1783733409953520391-3029338",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__pa7muVR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr34_commit_artifacts-retry-1783733675916793783-3029338",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__g2QBsqo",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr34_commit_artifacts-retry-1783733409953520391-3029338",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr34_commit_artifacts-retry-1783733675916793783-3029338"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "agent": "codex",
+  "codex_effort": "medium",
+  "component": "terminal",
+  "model": "gpt-5.5",
+  "profile": "quick",
+  "rows": [
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "build-pov-ray"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "chess-best-move"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "compile-compcert"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "dna-insert"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "feal-differential-cryptanalysis"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "headless-terminal"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "install-windows-3.11"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "llm-inference-batching-scheduler"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "log-summary-date-ranges"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "mteb-leaderboard"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "overfull-hbox"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "path-tracing"
+    },
+    {
+      "exception": null,
+      "score": 1.0,
+      "task": "path-tracing-reverse"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "regex-chess"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "sam-cell-seg"
+    },
+    {
+      "exception": null,
+      "score": 0.0,
+      "task": "torch-pipeline-parallelism"
+    }
+  ],
+  "score": 0.75,
+  "seed": 20260630,
+  "source_jobs": [
+    "aa-terminal-quick-codex-gpt-5.5-medium",
+    "aa-terminal-quick-codex-gpt55medium-chunkA",
+    "aa-terminal-quick-codex-gpt55medium-chunkB",
+    "aa-terminal-quick-codex-gpt55medium-torch"
+  ],
+  "successes": 12.0,
+  "tasks": 16
+}

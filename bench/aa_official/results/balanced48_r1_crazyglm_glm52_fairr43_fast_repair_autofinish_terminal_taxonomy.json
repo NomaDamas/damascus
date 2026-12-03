@@ -1,0 +1,65 @@
+{
+  "comboKey": "crazyglm_glm52_fairr43_fast_repair_autofinish",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r43 fast repair autofinish",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929591846894055-966537",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__ygD2dNu",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929189660480974-928263",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__wvy6Hek",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929591846894055-966537",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__wyym4es",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929591846894055-966537",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__yAQBvpu",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929591846894055-966537",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__ys4bRMX",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929189660480974-928263",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783929591846894055-966537"
+  ],
+  "statusCounts": {
+    "failed_verifier": 5
+  },
+  "successes": 0.0,
+  "tasksSeen": 5,
+  "validTasks": 5,
+  "wilson95": [
+    0.0,
+    0.43449149475208104
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_plainr4",
+  "comboLabel": "Crazy GLM + GLM-5.2 plain response-format rerun r4 compact recovery",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_plainr4-retry-1783558874",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__WQqv3nQ",
+      "validForScore": true
+    }
+  ],
+  "score": 1.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_plainr4-retry-1783558874"
+  ],
+  "statusCounts": {
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.20654329147389294,
+    1.0
+  ]
+}

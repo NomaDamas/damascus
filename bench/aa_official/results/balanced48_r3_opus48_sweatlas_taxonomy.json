@@ -1,0 +1,174 @@
+{
+  "comboKey": "opus48",
+  "comboLabel": "Claude Code + Opus 4.8",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+      "score": 0.9230769230769231,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__4S4vCXd",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__wz2kKvp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__uNubk2c",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__7dKKGst",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+      "score": 0.9090909090909091,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__JLFZ9ZF",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__iatFK5r",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+      "score": 0.8571428571428571,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__PSuDgta",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__JBNndix",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+      "score": 0.7,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9dd",
+      "trialId": "task-6905333b74f22949d97ba9dd__ZdR42Yz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+      "score": 0.8888888888888888,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__tk7er8Y",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__fEVvuT3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+      "score": 0.625,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__MwneLN9",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783339483",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__SBSYKNw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783339483",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__fEjfLKL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783339483",
+      "score": 0.75,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__YdKRC4T",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opus48-retry-1783339483",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa23",
+      "trialId": "task-6905333b74f22949d97baa23__4fG2uDj",
+      "validForScore": true
+    }
+  ],
+  "score": 0.8533249736374736,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783154348",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783154614",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783154865",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783155088",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783270899",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783270992",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783271080",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783271142",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783271234",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783307699",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783308113",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783324633",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783324898",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783325134",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783325261",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783325511",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783325753",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783337414",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783338541",
+    "jobs/aa-sweatlas-balanced48-r3-opus48-retry-1783339483"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "partial_rubric": 7,
+    "solved": 8
+  },
+  "successes": 13.653199578199578,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.6148792996638176,
+    0.9549537357969898
+  ]
+}

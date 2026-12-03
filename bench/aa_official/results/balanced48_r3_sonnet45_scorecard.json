@@ -1,0 +1,72 @@
+{
+  "comboKey": "sonnet45",
+  "comboLabel": "Claude Code + Sonnet 4.5",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_sonnet45_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "agent_nonzero_exit": 5,
+        "failed_verifier": 11
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_sonnet45_sweatlas_taxonomy.json",
+      "score": 0.6647104631479631,
+      "statusCounts": {
+        "partial_rubric": 15,
+        "solved": 1
+      },
+      "successes": 10.63536741036741,
+      "validTasks": 16,
+      "wilson95": [
+        0.4226591923148353,
+        0.8429814223903709
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_sonnet45_terminal_taxonomy.json",
+      "score": 0.25,
+      "statusCounts": {
+        "agent_exception": 2,
+        "failed_verifier": 10,
+        "solved": 4
+      },
+      "successes": 4.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.10181901984237346,
+        0.49498768929398645
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.3049034877159877,
+  "microScore": 0.3049034877159877,
+  "microWilson95": [
+    0.1932094404642797,
+    0.4455118725494933
+  ],
+  "profile": "balanced48",
+  "repeat": 3,
+  "score": 0.3049034877159877,
+  "statusCounts": {
+    "agent_exception": 2,
+    "agent_nonzero_exit": 5,
+    "failed_verifier": 21,
+    "partial_rubric": 15,
+    "solved": 5
+  },
+  "successes": 14.63536741036741,
+  "targetTasks": 48,
+  "validTasks": 48
+}

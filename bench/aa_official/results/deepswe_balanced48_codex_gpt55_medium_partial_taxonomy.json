@@ -1,0 +1,113 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__ESDVmuW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55medium-extraA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__bjhuQEV",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55medium-extraA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__RdiRp7b",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55medium-extraA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__b4U5jhQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__YDHk6QX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55medium-extraA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__UDtPxfK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__jh3JApp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__XXVLrpq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__zpZZkAq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__86JemeT",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__vEZDhAz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55medium-remB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__FLDZfYn",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5833333333333334,
+  "statusCounts": {
+    "failed_verifier": 5,
+    "solved": 7
+  },
+  "successes": 7.0,
+  "tasksSeen": 12,
+  "validTasks": 12,
+  "wilson95": [
+    0.3195073356553728,
+    0.8067425380947535
+  ]
+}

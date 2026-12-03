@@ -1,0 +1,27 @@
+{
+  "action_counts": {
+    "bash": 7,
+    "model_call": 1,
+    "parse_error": 2
+  },
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.070072893,
+  "error": "read Crazy GLM provider HTTP response within 140s",
+  "error_chain": [
+    "read Crazy GLM provider HTTP response within 140s",
+    "error decoding response body",
+    "operation timed out"
+  ],
+  "harness": "crazy-glm-agent-loop",
+  "max_steps": 12,
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "model-call-error",
+  "steps": 10,
+  "tokens": 37056,
+  "tool_action_count": 7,
+  "verification_passed": null,
+  "wall_seconds": 602
+}

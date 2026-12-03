@@ -167,23 +167,25 @@ def direct_fix(model, issue, target_files, repo_dir):
         if not os.path.exists(fp):
             continue
         cur = open(fp).read()
-        if len(cur) <= 14000:
-            # small file: full corrected rewrite
+        changed = False
+        # 1) Full corrected rewrite (works for most source files up to ~22k chars).
+        if len(cur) <= 22000:
             p = (f"Issue:\n{issue[:4000]}\n\nFile {tf} (current contents):\n```\n{cur}\n```\n\n"
                  "Output the COMPLETE corrected contents of this file that fixes the issue, "
-                 "in a single ```python block. Keep all unrelated code unchanged.")
-            resp = chat(model, p, max_tokens=8000)
+                 "in a single ```python block. You MUST change the code; keep unrelated code unchanged.")
+            resp = chat(model, p, max_tokens=12000)
             m = re.findall(r"```(?:python)?\n(.*?)```", resp, re.S)
-            if m and len(m[0].strip()) > 50:
-                open(fp, "w").write(m[0])
-        else:
-            # large file: ask for a targeted search/replace edit
-            p = (f"Issue:\n{issue[:4000]}\n\nFile {tf} is large. Output a single minimal edit as:\n"
-                 "<<<<<<< SEARCH\n<exact existing lines>\n=======\n<replacement lines>\n>>>>>>> REPLACE\n"
-                 f"Current file:\n```\n{cur[:13000]}\n```")
+            if m and len(m[0].strip()) > 50 and m[0].strip() != cur.strip():
+                open(fp, "w").write(m[0] if m[0].endswith("\n") else m[0] + "\n")
+                changed = True
+        # 2) Fallback / large files: targeted search-replace edit.
+        if not changed:
+            p = (f"Issue:\n{issue[:4000]}\n\nFix file {tf}. Output ONE minimal edit, exactly:\n"
+                 "<<<<<<< SEARCH\n<exact existing lines copied verbatim>\n=======\n<replacement lines>\n>>>>>>> REPLACE\n\n"
+                 f"File contents:\n```\n{cur[:18000]}\n```")
             resp = chat(model, p, max_tokens=3000)
             mm = re.search(r"<<<<<<< SEARCH\n(.*?)\n=======\n(.*?)\n>>>>>>> REPLACE", resp, re.S)
-            if mm and mm.group(1) in cur:
+            if mm and mm.group(1).strip() and mm.group(1) in cur:
                 open(fp, "w").write(cur.replace(mm.group(1), mm.group(2), 1))
 
 

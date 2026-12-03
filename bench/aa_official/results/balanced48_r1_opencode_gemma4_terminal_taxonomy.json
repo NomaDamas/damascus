@@ -1,0 +1,158 @@
+{
+  "comboKey": "opencode_gemma4",
+  "comboLabel": "opencode + Gemma-4-31B",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783312469",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__sVeJx3z",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783312469",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__szmEY9L",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783418524",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__GsmWgmY",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783418524",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__x35VCge",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783735760885600221-1804392",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__9MxgC7o",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783312469",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__CWy8g7M",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783314373",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__JSbCA4F",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783418524",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__kjhV8E8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783314373",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__DycsDQW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783314373",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__SZM2Z4V",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783418524",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__qBm76UV",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783314373",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing",
+      "trialId": "path-tracing__Z2P7GY6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783316199",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__nr6vDwH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783316199",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__2jAucbR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783316199",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__QA2qo4z",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-opencode_gemma4-retry-1783316199",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__Uwy9TSS",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0625,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-opencode_gemma4-retry-1783312469",
+    "jobs/aa-terminal-balanced48-r1-opencode_gemma4-retry-1783314373",
+    "jobs/aa-terminal-balanced48-r1-opencode_gemma4-retry-1783316199",
+    "jobs/aa-terminal-balanced48-r1-opencode_gemma4-retry-1783418524",
+    "jobs/aa-terminal-balanced48-r1-opencode_gemma4-retry-1783555047",
+    "jobs/aa-terminal-balanced48-r1-opencode_gemma4-retry-1783735760885600221-1804392"
+  ],
+  "statusCounts": {
+    "failed_verifier": 15,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.01111905730833121,
+    0.2832926836802987
+  ]
+}

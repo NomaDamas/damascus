@@ -1,0 +1,145 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__oreN2ac",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__spBV8QP",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__YAUCU2e",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dna-insert",
+      "trialId": "dna-insert__Z6rZHy8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__B4eKivH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__ds4ddDr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__iqkp2N7",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__LBtFqMh",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__rhtMJeE",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__ihfeBfD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__SJn2omx",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing",
+      "trialId": "path-tracing__vEHSG63",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__tJhNqNh",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.5-medium",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__SGvLKvN",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__KUAuHSJ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-torch",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__E3vYwhM",
+      "validForScore": true
+    }
+  ],
+  "score": 0.75,
+  "statusCounts": {
+    "failed_verifier": 4,
+    "solved": 12
+  },
+  "successes": 12.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.5050123107060135,
+    0.8981809801576265
+  ]
+}

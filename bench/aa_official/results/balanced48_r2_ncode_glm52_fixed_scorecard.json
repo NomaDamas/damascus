@@ -1,0 +1,50 @@
+{
+  "comboKey": "ncode_glm52_fixed",
+  "comboLabel": "n-code + GLM-5.2 fixed OpenRouter reasoning output",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_ncode_glm52_fixed_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 1
+      },
+      "successes": 0.0,
+      "validTasks": 1,
+      "wilson95": [
+        0.0,
+        0.7934567085261071
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_ncode_glm52_fixed_terminal_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 4
+      },
+      "successes": 0.0,
+      "validTasks": 4,
+      "wilson95": [
+        0.0,
+        0.48990002040399916
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.43449149475208104
+  ],
+  "profile": "balanced48",
+  "repeat": 2,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 5
+  },
+  "successes": 0.0,
+  "targetTasks": 48,
+  "validTasks": 5
+}

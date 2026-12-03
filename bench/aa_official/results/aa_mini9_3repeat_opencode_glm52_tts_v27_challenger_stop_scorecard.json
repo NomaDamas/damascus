@@ -1,0 +1,88 @@
+{
+  "agentHarness": "opencode_tts",
+  "codexEffort": null,
+  "comboKey": "opencode_glm52_tts_v27_challenger_stop",
+  "comboLabel": "OpenCode TTS v27 challenger stop + OpenRouter GLM-5.2",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v27_challenger_stop_deepswe_taxonomy.json"
+      ],
+      "score": 0.3333333333333333,
+      "statusCounts": {
+        "failed_verifier": 2,
+        "solved": 1
+      },
+      "successes": 1.0,
+      "validTasks": 3,
+      "wilson95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v27_challenger_stop_sweatlas_taxonomy.json"
+      ],
+      "score": 0.5925925925925926,
+      "statusCounts": {
+        "agent_nonzero_exit": 1,
+        "partial_rubric": 1,
+        "solved": 1
+      },
+      "successes": 1.7777777777777777,
+      "validTasks": 3,
+      "wilson95": [
+        0.1687604543880732,
+        0.9124421233065532
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v27_challenger_stop_terminal_taxonomy.json"
+      ],
+      "score": 0.3333333333333333,
+      "statusCounts": {
+        "failed_verifier": 2,
+        "solved": 1
+      },
+      "successes": 1.0,
+      "validTasks": 3,
+      "wilson95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.419753086419753,
+  "microScore": 0.41975308641975306,
+  "microWilson95": [
+    0.1727645844191329,
+    0.7147537587433668
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "aa_mini9",
+  "repeatScorecards": [
+    "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v27_challenger_stop_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1
+  ],
+  "repeatsRequested": 3,
+  "score": 0.41975308641975306,
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "failed_verifier": 4,
+    "partial_rubric": 1,
+    "solved": 3
+  },
+  "successes": 3.7777777777777777,
+  "targetTasks": 27,
+  "targetTasksPerRepeat": 9,
+  "validTasks": 9
+}

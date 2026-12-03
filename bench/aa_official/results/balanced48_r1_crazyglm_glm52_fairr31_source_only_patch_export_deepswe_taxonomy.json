@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_fairr31_source_only_patch_export",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r31 source-only patch export",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr31_source_only_patch_export-retry-1783731279029121939-2730652",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__37EJUvk",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr31_source_only_patch_export-retry-1783731279029121939-2730652"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

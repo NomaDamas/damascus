@@ -1,0 +1,161 @@
+{
+  "comboKey": "opencode_nemotron",
+  "comboLabel": "opencode + Nemotron-3-Ultra-550B",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+      "score": 0.5384615384615384,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__GuxEnh4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+      "score": 0.6,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__RWdrAo4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__ivuKrJV",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__TM2DTc4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+      "score": 0.9090909090909091,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__eJeriiD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__9bro78F",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__JLBDoF3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__ypw8hD2",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9dd",
+      "trialId": "task-6905333b74f22949d97ba9dd__bhxc37R",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+      "score": 0.8888888888888888,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__n8mYCHi",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__2Swv4GT",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__NTETLJS",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__ZxLVVjE",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842",
+      "score": 0.5555555555555556,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__7kTPgBT",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__DWCL2iU",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "task-6905333b74f22949d97baa23",
+      "trialId": "task-6905333b74f22949d97baa23__sa33UL3",
+      "validForScore": true
+    }
+  ],
+  "score": 0.34324980574980574,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154",
+    "jobs/aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739",
+    "jobs/aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 4,
+    "failed_verifier": 5,
+    "partial_rubric": 5,
+    "solved": 2
+  },
+  "successes": 5.491996891996892,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.16248927175990496,
+    0.5847082215870925
+  ]
+}

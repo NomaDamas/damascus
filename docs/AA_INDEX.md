@@ -7,11 +7,11 @@ open models (Kimi K2.7‑Code, GLM‑5.2, gpt‑oss‑120b, Gemma‑4‑26b‑a4
 criteria*.
 
 > **Honesty note.** The official AA suite (DeepSWE 113, Terminal‑Bench v2 84, SWE‑Atlas‑QnA 124,
-> 3 repeats each, real repos + program verifiers + Docker) is **not reproducible here**: the curated
-> datasets are gated/proprietary and the harness needs Docker and days of compute across many agent
-> variants. AA itself says "비슷한 추정" is acceptable. So these are **proxy estimates on smaller,
-> locally‑runnable task sets**, not official AA numbers. The *structure and metrics* match AA; the
-> *task pools and absolute scores* are our own and smaller.
+> 3 repeats each, real repos + program verifiers/Judges + Docker/Modal) is only partly reproducible
+> locally. DeepSWE and Terminal‑Bench have public official harnesses; SWE‑Atlas‑QnA has public data
+> and rubrics but depends on a Claude Opus 4.5 judge route. Exact AA leaderboard parity still needs
+> AA's pinned commits, excluded Terminal‑Bench task list, timeouts, model routes, and infra. These are
+> local AA‑like estimates unless explicitly run through the official pinned harnesses.
 
 ## Index structure (mirrors AA)
 
@@ -46,8 +46,31 @@ match a top‑tier agent harness.* The AA‑aligned index makes "match top‑tie
 target rather than a single benchmark. Damascus's levers map onto it:
 - **Implement** — best‑of‑N + verify gate + reflexion + recursive decomposition + **multi‑model
   ensemble** (a problem one open model can't solve, another in the pool can — see `passk` data).
-- **Terminal** — same Fold Loop, target = a script file, verifier = the task's checker.
-- **RepoQnA** — requires a read‑only *answer* mode (roadmap below); not Damascus's edit loop today.
+- **Terminal** — same Fold Loop, target = a script file, verifier = the task's checker; local smoke coverage exists in `bench/aa_proxy.py` and `bench/terminal/driver.py`.
+- **RepoQnA** — `damascus ask` now provides a read-only answer surface for local smoke/pilot Q&A; official SWE-Atlas parity still needs the public Harbor/Modal task set and pinned rubric judge.
+
+The active durable AA-replica run is tracked under `.gjc/ultragoal/` and `bench/aa_official/results/balanced48_3repeat_status.json`. It evaluates coding harness + model combinations, not raw model-only calls. Complete 3-repeat rows require 144 valid attempts per combo on the `balanced48` repeat unit; partial rows are diagnostic only.
+
+Official Artificial Analysis leaderboard snapshots recovered from this pane's Codex/gjc history are
+archived in `docs/AA_OFFICIAL_SCORE_HISTORY.md`. Use that file to distinguish old official AA
+anchors from the local `balanced48` replica scorecards below.
+
+### Balanced48 scorecard snapshot (2026-07-17)
+
+The current complete-row comparison lives in `bench/aa_official/results/*_scorecard.json`. Scores below are the aggregate `score` from those scorecards; `valid/target` marks whether a row is complete enough to compare as a final 3-repeat row.
+
+```text
+variant                                  model                                      score    valid/target  repeats  status
+Codex + GPT-5.5 xhigh                    gpt-5.5                                    0.7121   144/144       1,2,3    complete
+Claude Code + Opus 4.8                   claude-opus-4-8                            0.6764   144/144       1,2,3    complete
+Codex + GPT-5.5 medium                   gpt-5.5                                    0.6578   144/144       1,2,3    complete
+oh-my-openagent + GLM-5.2                openrouter/z-ai/glm-5.2                    0.4950    95/144       1,2,3    partial
+Codex + GPT-5.4-mini                     gpt-5.4-mini                               0.4881   109/144       1,2,3    partial
+opencode + GLM-5.2                       openrouter/z-ai/glm-5.2                    0.4380   144/144       1,2,3    complete
+Claude Code + Sonnet 4.5                 claude-sonnet-4-5                          0.3372   144/144       1,2,3    complete
+gajae-code + GLM-5.2                     openrouter/z-ai/glm-5.2                    0.0000   144/144       1,2,3    complete
+oh-my-pi + GLM-5.2                       openrouter/z-ai/glm-5.2                    0.0000   144/144       1,2,3    complete
+```
 
 ## Results
 
@@ -111,33 +134,42 @@ the residual gap to Codex's 100% is genuine hardest-reasoning capability, not ha
 
 ## Cross-harness comparison — same model, different harness (does the harness matter?)
 
-To prove the harness (not just the model) is responsible, we ran the **same gemma-4-31b** through
-several harnesses on the LCB problems. Damascus is model-agnostic via OpenRouter; so are OpenCode
-and gjc; Claude Code is model-locked to Claude and **cannot run gemma at all**.
+To isolate the harness from the model, we ran the **same gemma-4-31b** through Damascus,
+OpenCode, and gjc/gajae-code. Claude Code is model-locked to Claude and cannot run gemma.
+
+### LCB implementation tasks
 
 | Harness (same gemma-4-31b) | Result | Notes |
 |---|---|---|
-| Raw API (no harness, 1 shot) | **pass@1 ≈ 48%**; pass@8-oracle = 62% | single-shot ceiling; edge problems (e.g. abc399_d at 25%/shot) usually missed |
-| **Damascus** (verify-gated best-of-8) | **62%** (5/5 on the solvable subset) | **realizes the model's full pass@8 ceiling** — reliably captures edge problems a single shot misses; efficient |
-| OpenCode (general agent) | **~0** — stalls, no edits applied | **Root cause (logged):** gemma-31b emits the solution as a *markdown code block, not a `write` tool call*, so OpenCode never applies it — the model produced correct code but the harness couldn't capture it. (Damascus's fallback parser handles exactly this.) |
-| gjc / gajae-code (general agent) | solves some but **every run hits the 420s cap** — impractically slow | with default tools it even opened a browser and went off-task; restricted to coding tools it is correct sometimes but ~minutes/problem |
-| Claude Code | **N/A** | model-locked to Claude; cannot run an open model |
+| Raw API (no harness, 1 shot) | **pass@1 ≈ 48%**; pass@8-oracle = 62% | single-shot ceiling; edge problems (e.g. `abc399_d` at 25%/shot) usually missed |
+| **Damascus** (verify-gated best-of-8) | **62%** (5/8 in the canonical gemma31 run; 5/5 on the pass@8-solvable subset) | realizes the model's pass@8 ceiling where correct samples exist |
+| OpenCode (general agent) | partial run: **0/1**, 420s timeout | gemma emitted solution text/markdown rather than reliable file-edit tool calls |
+| gjc / gajae-code (general agent) | **2/8**, every task hit the 420s cap | sometimes correct, but impractically slow with this weak/tool-unreliable model |
 
-**Conclusion — Damascus's value is real and isolated:** with the *identical* weak model, Damascus
-lifts raw single-shot **48% → 62%** (the model's achievable ceiling) *and* does so efficiently,
-while general-purpose agents (OpenCode, gjc) — built assuming a strong model with reliable
-tool-calling — **flounder or time out** when driven by a weak model. The verify-gated, AST-sliced,
-best-of-N Fold Loop is precisely what a weak model needs; a generic agent loop is not. (Raw numbers:
-`bench/lcb/results/raw_gemma31.log`, `harness_cmp.jsonl`, `gjc_cmp.jsonl`.)
+### Terminal-style file tasks
+
+A second same-model run on the local Terminal-Bench proxy (`bench/terminal/results/harness_gemma31.jsonl`,
+5 safe file-processing tasks, 160s cap) shows the same shape but separates accuracy from latency:
+
+| Harness (same gemma-4-31b) | Result | avg s/task | Notes |
+|---|---:|---:|---|
+| **Damascus** (`damascus:gemma31:n8`) | **5/5** | **14.8s** | verify-gated edit capture; fastest by >10× |
+| OpenCode (`opencode:gemma31`) | 1/5 | 120.9s | one simple task solved; three timeouts |
+| gjc (`gjc:gemma31`) | 5/5 | 160.0s | correct, but every task consumed the full cap |
+
+**Conclusion — Damascus's value is real and isolated:** with the identical gemma-4-31b model,
+Damascus is not just more accurate on the harder LCB proxy; it is dramatically more efficient on
+terminal-style tasks. Generic agent loops can work with gemma on easy tasks, but they either fail to
+capture edits (OpenCode) or burn the whole timeout budget (gjc). Damascus's boring loop — explicit
+file target, best-of-N generation, deterministic edit parsing, and objective verifier — is better
+matched to weak/open models than a frontier-agent tool loop.
 
 ## Roadmap to top the index
 
 1. **Implement** (have): ensemble + high‑N already closes much of the gap on bounded tasks; the
    residual is the hardest reasoning problems where no open model in the pool samples a correct
    solution (true wall — needs a stronger pool member, not more N).
-2. **Terminal** (building): frame as a file‑creation + checker task so the existing Fold Loop applies.
-3. **RepoQnA** (new mode): add `damascus ask` — retrieval over the repo (reuse the tree‑sitter
-   `RepoIndex`) + an answer pass graded by rubric. This is also the missing **localization** piece
-   that blocks repo‑scale SWE tasks.
+2. **Terminal** (smoke built; official scale pending): local file-creation/checker tasks run through the existing Fold Loop; next step is Harbor Terminal-Bench 2.0 at AA's 84-task subset.
+3. **RepoQnA** (smoke built; official scale pending): `damascus ask` reuses `RepoIndex` for read-only repository answers in the local AA proxy. The remaining work is SWE-Atlas-QnA integration with the public task containers and a pinned rubric judge.
 4. **Efficiency**: ensemble/high‑N trades cost for accuracy; report cost/time honestly and add an
    "early‑exit on first verified pass" mode to cut spend.

@@ -1,0 +1,164 @@
+{
+  "comboKey": "opencode_qwen36",
+  "comboLabel": "opencode + Qwen-3.6-27B",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__rvcDzDq",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__KPxYYCy",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__vhTvRAg",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__a4Q7jHk",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__8xujQgL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783449937",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__DBoMNLS",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__QCD5vJz",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783449937",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__tQLa2Ej",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__7CzCDMB",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__LXvfbBu",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__CN2ATnD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__NifH8EA",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783441617",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__poJzNb8",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783441617",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__4j82Mqs",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783453903",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__JeU6Bhy",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783441617",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__F2kvtwt",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687",
+    "jobs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134",
+    "jobs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783441617",
+    "jobs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783449937",
+    "jobs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783453903"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 5,
+    "agent_timeout": 1,
+    "failed_verifier": 10
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.0,
+    0.19361341827271994
+  ]
+}

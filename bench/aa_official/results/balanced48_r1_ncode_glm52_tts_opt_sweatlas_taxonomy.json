@@ -1,0 +1,89 @@
+{
+  "comboKey": "ncode_glm52_tts_opt",
+  "comboLabel": "n-code + GLM-5.2 optimized TTS harness",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783987359745748684-2506410",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__hVX6CtP",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783987359745748684-2506410",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__UbhSLqQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783987359745748684-2506410",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__QeLNQKz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783987359745748684-2506410",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__KiuREo3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783991015916413714-2763834",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__h5UzG63",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783991015916413714-2763834",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__GgjwNAT",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783991015916413714-2763834",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__VweBPUA",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783991015916413714-2763834",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__JcaGxtG",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783987359745748684-2506410",
+    "jobs/aa-sweatlas-balanced48-r1-ncode_glm52_tts_opt-retry-1783991015916413714-2763834"
+  ],
+  "statusCounts": {
+    "failed_verifier": 8
+  },
+  "successes": 0.0,
+  "tasksSeen": 8,
+  "validTasks": 8,
+  "wilson95": [
+    0.0,
+    0.3244156195108769
+  ]
+}

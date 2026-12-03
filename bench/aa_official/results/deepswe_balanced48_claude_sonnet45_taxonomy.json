@@ -1,0 +1,159 @@
+{
+  "invalidTasks": 14,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__m6eCt7C",
+      "validForScore": false
+    },
+    {
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__W6aHadP",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__PKAv774",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__Kby3kpr",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__bLTqMcu",
+      "validForScore": false
+    },
+    {
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__cZjdwpa",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__oadWmLE",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__r89ANDJ",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__DcWU2fm",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__5zAhK6v",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__tyLPgMG",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__v3pTaCv",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__NqttPje",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__ajpfnhP",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__NurppUu",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-claude-claude-sonnet-4-5-b5-sonnet_deepswe",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__4n8CKbs",
+      "validForScore": false
+    }
+  ],
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 2,
+    "harness_error": 14
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

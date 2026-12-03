@@ -1,0 +1,102 @@
+{"event": "run", "combo": "opus48", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd", "task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0"], "jobName": "aa-sweatlas-balanced48-r2-opus48-retry-1783152619", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opus48-retry-1783152619.log"}
+{"event": "run", "combo": "opus48", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r2-opus48-retry-1783152876", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opus48-retry-1783152876.log"}
+{"event": "run", "combo": "opus48", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r2-opus48-retry-1783153100", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opus48-retry-1783153100.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options"], "jobName": "aa-deepswe-balanced48-r3-opus48-retry-1783153287", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opus48-retry-1783153287.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "deepswe", "tasks": ["dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders", "eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery"], "jobName": "aa-deepswe-balanced48-r3-opus48-retry-1783153601", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opus48-retry-1783153601.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "deepswe", "tasks": ["httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-opus48-retry-1783153949", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opus48-retry-1783153949.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-opus48-retry-1783154122", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opus48-retry-1783154122.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783154348", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783154348.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd", "task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783154614", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783154614.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783154865", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783154865.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783155088", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783155088.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

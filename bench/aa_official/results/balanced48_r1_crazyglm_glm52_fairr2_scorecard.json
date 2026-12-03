@@ -1,0 +1,36 @@
+{
+  "comboKey": "crazyglm_glm52_fairr2",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r2 strict post-change verification",
+  "components": {
+    "terminal": {
+      "invalidTasks": 1,
+      "path": "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr2_terminal_taxonomy.json",
+      "score": null,
+      "statusCounts": {
+        "harness_error": 1
+      },
+      "successes": 0.0,
+      "validTasks": 0,
+      "wilson95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "invalidTasks": 1,
+  "macroScore": null,
+  "microScore": null,
+  "microWilson95": [
+    0.0,
+    1.0
+  ],
+  "profile": "balanced48",
+  "repeat": 1,
+  "score": null,
+  "statusCounts": {
+    "harness_error": 1
+  },
+  "successes": 0.0,
+  "targetTasks": 48,
+  "validTasks": 0
+}

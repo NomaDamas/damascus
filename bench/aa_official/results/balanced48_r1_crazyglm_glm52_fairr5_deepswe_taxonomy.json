@@ -1,0 +1,64 @@
+{
+  "comboKey": "crazyglm_glm52_fairr5",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r5 deferred write/edit post-change checks",
+  "component": "deepswe",
+  "invalidTasks": 4,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572636861486573-2632941",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__LxzSiyV",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572649453007726-2632941",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__tREPw9G",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572661432968324-2632941",
+      "score": 0.0,
+      "status": "provider_limit",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__C5sAza7",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572675234569217-2632941",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__yyqZXJd",
+      "validForScore": false
+    }
+  ],
+  "score": null,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572636861486573-2632941",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572649453007726-2632941",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572661432968324-2632941",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572675234569217-2632941"
+  ],
+  "statusCounts": {
+    "harness_error": 3,
+    "provider_limit": 1
+  },
+  "successes": 0,
+  "tasksSeen": 4,
+  "validTasks": 0,
+  "wilson95": [
+    0.0,
+    1.0
+  ]
+}

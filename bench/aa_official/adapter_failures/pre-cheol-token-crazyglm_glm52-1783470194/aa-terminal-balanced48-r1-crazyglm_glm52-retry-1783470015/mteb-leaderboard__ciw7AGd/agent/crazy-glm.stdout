@@ -1,0 +1,25 @@
+{
+  "action_counts": {
+    "bash": 7,
+    "finish": 1,
+    "list": 1,
+    "parse_error": 1,
+    "rejected_repeat": 1
+  },
+  "answer": "intfloat/multilingual-e5-large",
+  "answer_out": null,
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.0162619281,
+  "harness": "crazy-glm-agent-loop",
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "finished",
+  "steps": 11,
+  "tokens": 11129,
+  "tool_action_count": 7,
+  "verification": null,
+  "verification_passed": null,
+  "wall_seconds": 53
+}

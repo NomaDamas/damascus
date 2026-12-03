@@ -1,0 +1,182 @@
+{
+  "comboKey": "sonnet45",
+  "comboLabel": "Claude Code + Sonnet 4.5",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783174604",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__LyEaUED",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783174604",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__auYfTqK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783533034",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__CvkYsYK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783174604",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__quMrVUT",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783533034",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__s2ajwZQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783174604",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__xbDJzLm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783175716",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__RDiaurD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783473837",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__9ANNzJR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783175716",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__yHDc8x7",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783175716",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__yrxxX7z",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783473837",
+      "score": 1.0,
+      "status": "solved",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__YJbH5wW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783533034",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing",
+      "trialId": "path-tracing__Q68K72q",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783473837",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__HzbvN4R",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783473837",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__K9xg4jP",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783176570",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__99LqgSa",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-sonnet45-retry-1783176570",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__pZ2K8VK",
+      "validForScore": true
+    }
+  ],
+  "score": 0.25,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783122932",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783122978",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123019",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123064",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123108",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123153",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123192",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123464",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123502",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123539",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123577",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123636",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123678",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123718",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123755",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783123816",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783166038",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783166321",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783166609",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783167057",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783167360",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783167654",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783168096",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783168387",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783174604",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783175716",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783176570",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783452931",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783473837",
+    "jobs/aa-terminal-balanced48-r2-sonnet45-retry-1783533034"
+  ],
+  "statusCounts": {
+    "failed_verifier": 12,
+    "solved": 4
+  },
+  "successes": 4.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.10181901984237346,
+    0.49498768929398645
+  ]
+}

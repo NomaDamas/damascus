@@ -1,0 +1,49 @@
+{
+  "comboKey": "crazyglm_glm52_stalled_hint_gate",
+  "comboLabel": "Crazy GLM + GLM-5.2 stalled inspection integrity hint gate",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_stalled_hint_gate-retry-1784078591328728587-3720168",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__ypU6K9n",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_stalled_hint_gate-retry-1784078591328728587-3720168",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__Y6eGfKn",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_stalled_hint_gate-retry-1784078591328728587-3720168",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__9XtzTch",
+      "validForScore": true
+    }
+  ],
+  "score": 0.6666666666666666,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_stalled_hint_gate-retry-1784078591328728587-3720168"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1,
+    "solved": 2
+  },
+  "successes": 2.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.2076549551264879,
+    0.9385096847238394
+  ]
+}

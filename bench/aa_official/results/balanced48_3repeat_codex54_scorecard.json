@@ -1,0 +1,98 @@
+{
+  "agentHarness": "codex",
+  "codexEffort": null,
+  "comboKey": "codex54",
+  "comboLabel": "Codex + GPT-5.4-mini",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_codex54_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_codex54_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_codex54_deepswe_taxonomy.json"
+      ],
+      "score": 0.12903225806451613,
+      "statusCounts": {
+        "agent_timeout": 18,
+        "failed_verifier": 9,
+        "solved": 4
+      },
+      "successes": 4.0,
+      "validTasks": 31,
+      "wilson95": [
+        0.05134201164644764,
+        0.28852756954385356
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_codex54_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_codex54_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_codex54_sweatlas_taxonomy.json"
+      ],
+      "score": 0.8547420592875138,
+      "statusCounts": {
+        "partial_rubric": 17,
+        "solved": 16
+      },
+      "successes": 28.206487956487955,
+      "validTasks": 33,
+      "wilson95": [
+        0.6981079966208649,
+        0.9373957793545519
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_codex54_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_codex54_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_codex54_terminal_taxonomy.json"
+      ],
+      "score": 0.4666666666666667,
+      "statusCounts": {
+        "failed_verifier": 24,
+        "solved": 21
+      },
+      "successes": 21.0,
+      "validTasks": 45,
+      "wilson95": [
+        0.3293490394201473,
+        0.6092279113758954
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.48348032800623225,
+  "microScore": 0.48813291703199957,
+  "microWilson95": [
+    0.39630669702694316,
+    0.5807671473086201
+  ],
+  "model": "gpt-5.4-mini",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_codex54_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_codex54_scorecard.json",
+    "bench/aa_official/results/balanced48_r3_codex54_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2,
+    3
+  ],
+  "repeatsRequested": 3,
+  "score": 0.48813291703199957,
+  "statusCounts": {
+    "agent_timeout": 18,
+    "failed_verifier": 33,
+    "partial_rubric": 17,
+    "solved": 41
+  },
+  "successes": 53.206487956487955,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 109
+}

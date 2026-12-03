@@ -1,0 +1,104 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 7,
+            "passed": 0,
+            "failed": 7,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783469563.267589,
+            "stop": 1783469563.339836
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_import",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0005336222238838673,
+                "start": 1783469563.3176174,
+                "stop": 1783469563.3263965,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_import():\n        \"\"\"Test that the headless terminal can be imported.\"\"\"\n>       from headless_terminal import HeadlessTerminal  # noqa: F401\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:13: ImportError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_send_non_interactive_command",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00023601180873811245,
+                "start": 1783469563.326539,
+                "stop": 1783469563.3279488,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_send_non_interactive_command():\n        \"\"\"Test that the headless terminal can send a non-interactive command.\"\"\"\n>       from headless_terminal import HeadlessTerminal\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:18: ImportError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_send_interactive_command",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00018350291065871716,
+                "start": 1783469563.3280537,
+                "stop": 1783469563.3293014,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_send_interactive_command():\n        \"\"\"Test that the headless terminal can interact with interactive programs.\"\"\"\n>       from headless_terminal import HeadlessTerminal\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:32: ImportError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_cancel_command",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00018017413094639778,
+                "start": 1783469563.3293977,
+                "stop": 1783469563.330619,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_cancel_command():\n        \"\"\"Test that the headless terminal can cancel a command using a modifier key.\"\"\"\n>       from headless_terminal import HeadlessTerminal\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:57: ImportError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_startup_files",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0031645940616726875,
+                "start": 1783469563.3307147,
+                "stop": 1783469563.3350785,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_startup_files():\n        \"\"\"\n        Test that the headless terminal uses an interactive bash shell and executes startup\n        files.\n        \"\"\"\n        subprocess.run(\n            [\n                f\"echo {shlex.quote('export SPECIAL_FILE=/app/special_file.txt')} >> $HOME/.bashrc\"\n            ],\n            check=True,\n            shell=True,\n        )\n    \n>       from headless_terminal import HeadlessTerminal\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:84: ImportError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_shell_state_persists_between_commands",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00017668376676738262,
+                "start": 1783469563.335176,
+                "stop": 1783469563.3364067,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_shell_state_persists_between_commands():\n        \"\"\"Test that the shell state persists between commands.\"\"\"\n>       from headless_terminal import HeadlessTerminal\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:99: ImportError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": "test_outputs.py::test_background_commands",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0018212192226201296,
+                "start": 1783469563.336501,
+                "stop": 1783469563.3397102,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_background_commands():\n        \"\"\"Test that the headless terminal can run background commands.\"\"\"\n        subprocess.run([\"mkdir\", \"/server\"], check=True)\n        subprocess.run(\"echo 'Hello, world!' > /server/index.html\", check=True, shell=True)\n    \n>       from headless_terminal import HeadlessTerminal\nE       ImportError: cannot import name 'HeadlessTerminal' from 'headless_terminal' (/app/headless_terminal.py)\n\n/tests/test_outputs.py:120: ImportError",
+                "message": "The test failed in the call phase"
+            }
+        ]
+    }
+}

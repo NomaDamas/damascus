@@ -1,0 +1,70 @@
+{
+  "comboKey": "opencode_glm52_tts_v27_challenger_stop",
+  "comboLabel": "OpenCode TTS v27 challenger stop + OpenRouter GLM-5.2",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/aa_small27_r1_opencode_glm52_tts_v27_challenger_stop_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 2
+      },
+      "successes": 0.0,
+      "validTasks": 2,
+      "wilson95": [
+        0.0,
+        0.6576280471103807
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/aa_small27_r1_opencode_glm52_tts_v27_challenger_stop_sweatlas_taxonomy.json",
+      "score": 0.5890151515151515,
+      "statusCounts": {
+        "agent_nonzero_exit": 1,
+        "failed_verifier": 1,
+        "partial_rubric": 2,
+        "solved": 2
+      },
+      "successes": 3.534090909090909,
+      "validTasks": 6,
+      "wilson95": [
+        0.24491435733317207,
+        0.863623057130108
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/aa_small27_r1_opencode_glm52_tts_v27_challenger_stop_terminal_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 6
+      },
+      "successes": 0.0,
+      "validTasks": 6,
+      "wilson95": [
+        0.0,
+        0.3903430336530645
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.19633838383838384,
+  "microScore": 0.25243506493506496,
+  "microWilson95": [
+    0.09723524613552931,
+    0.5142447678868576
+  ],
+  "profile": "aa_small27",
+  "repeat": 1,
+  "score": 0.25243506493506496,
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "failed_verifier": 9,
+    "partial_rubric": 2,
+    "solved": 2
+  },
+  "successes": 3.534090909090909,
+  "targetTasks": 27,
+  "validTasks": 14
+}

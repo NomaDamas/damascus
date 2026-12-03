@@ -1,0 +1,196 @@
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "drizzle-orm-window-function-builders",
+        "eicrud-keyset-pagination-cursor",
+        "gql-incremental-graphql-delivery",
+        "httpx-deterministic-cookie-store",
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "koota-composite-trait-aspects",
+        "meriyah-explicit-resource-declarations",
+        "returns-validated-error-accumulation",
+        "updo-policy-alerting",
+        "wazero-multi-module-snapshots"
+      ],
+      "repeat": 3,
+      "validTasks": 5
+    },
+    {
+      "comboKey": "gjc_glm52",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "drizzle-orm-window-function-builders",
+        "eicrud-keyset-pagination-cursor",
+        "gql-incremental-graphql-delivery",
+        "httpx-deterministic-cookie-store",
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "koota-composite-trait-aspects",
+        "meriyah-explicit-resource-declarations",
+        "returns-validated-error-accumulation",
+        "updo-policy-alerting",
+        "wazero-multi-module-snapshots"
+      ],
+      "repeat": 3,
+      "validTasks": 5
+    },
+    {
+      "comboKey": "omp_glm52",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

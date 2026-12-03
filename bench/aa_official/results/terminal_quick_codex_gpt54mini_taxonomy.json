@@ -1,0 +1,150 @@
+{
+  "invalidTasks": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__CZdKH4q",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__FyWALyQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__pj6kgyL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkA",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__3sznTBD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-feal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__obt35uA",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__QrU7ryC",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-installwin",
+      "score": null,
+      "status": "monitor_interrupted",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__5EQc8W7",
+      "validForScore": false
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.4-mini",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__ME8nWpw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.4-mini",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__GVdM7EW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-mteb",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__BPN86Hd",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkC",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__L8avxX3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkC",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing",
+      "trialId": "path-tracing__SQjyQ2N",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-quick-codex-gpt-5.4-mini",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__DXyf4Db",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt-5.4-mini",
+      "score": 1.0,
+      "status": "solved",
+      "task": "regex-chess",
+      "trialId": "regex-chess__27Z7jRR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkC",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__5adCe6v",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-quick-codex-gpt54mini-chunkC",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__hPJTaYx",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5333333333333333,
+  "statusCounts": {
+    "agent_timeout": 3,
+    "failed_verifier": 4,
+    "monitor_interrupted": 1,
+    "solved": 8
+  },
+  "successes": 8.0,
+  "tasksSeen": 16,
+  "validTasks": 15,
+  "wilson95": [
+    0.3011663015105079,
+    0.7519077474025355
+  ]
+}

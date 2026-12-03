@@ -1,0 +1,51 @@
+{
+  "agentHarness": "crazyglm",
+  "codexEffort": null,
+  "comboKey": "crazyglm_glm52_fairr1",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r1 post-change verification",
+  "components": {
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr1_terminal_taxonomy.json"
+      ],
+      "score": 0.5,
+      "statusCounts": {
+        "failed_verifier": 1,
+        "solved": 1
+      },
+      "successes": 1.0,
+      "validTasks": 2,
+      "wilson95": [
+        0.09452865480086614,
+        0.9054713451991339
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.5,
+  "microScore": 0.5,
+  "microWilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+  ],
+  "model": "z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr1_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1
+  ],
+  "repeatsRequested": 3,
+  "score": 0.5,
+  "statusCounts": {
+    "failed_verifier": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 2
+}

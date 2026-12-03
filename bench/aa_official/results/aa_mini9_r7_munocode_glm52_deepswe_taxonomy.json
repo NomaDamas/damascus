@@ -1,0 +1,40 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-deepswe-aa_mini9-r7-munocode_glm52-ipython-session-bundle-replay",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__zJireU7",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_mini9-r7-munocode_glm52-kea-atomic-signal-selectors",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__pAwjcfo",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_mini9-r7-munocode_glm52-returns-validated-error-accumulation",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__5gs8ggL",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 3
+  },
+  "successes": 0.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0,
+    0.5615060804490177
+  ]
+}

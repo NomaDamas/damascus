@@ -1,0 +1,115 @@
+{
+  "profile": "aa_mini9",
+  "rows": [
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 3
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 3
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 3
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "build-pov-ray",
+        "path-tracing-reverse",
+        "sam-cell-seg"
+      ],
+      "repeat": 2,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "returns-validated-error-accumulation"
+      ],
+      "repeat": 2,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22"
+      ],
+      "repeat": 2,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "build-pov-ray",
+        "path-tracing-reverse",
+        "sam-cell-seg"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "returns-validated-error-accumulation"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

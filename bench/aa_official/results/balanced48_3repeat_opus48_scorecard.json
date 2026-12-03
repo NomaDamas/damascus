@@ -1,0 +1,101 @@
+{
+  "agentHarness": "claude-code",
+  "codexEffort": null,
+  "comboKey": "opus48",
+  "comboLabel": "Claude Code + Opus 4.8",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opus48_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opus48_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opus48_deepswe_taxonomy.json"
+      ],
+      "score": 0.3333333333333333,
+      "statusCounts": {
+        "agent_exception": 1,
+        "agent_nonzero_exit": 13,
+        "failed_verifier": 18,
+        "solved": 16
+      },
+      "successes": 16.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.2167660137089678,
+        0.47460153667527943
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opus48_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opus48_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opus48_sweatlas_taxonomy.json"
+      ],
+      "score": 0.9040752650127649,
+      "statusCounts": {
+        "agent_nonzero_exit": 1,
+        "partial_rubric": 20,
+        "solved": 27
+      },
+      "successes": 43.39561272061272,
+      "validTasks": 48,
+      "wilson95": [
+        0.7885576659701569,
+        0.9597067672499874
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opus48_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opus48_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opus48_terminal_taxonomy.json"
+      ],
+      "score": 0.7916666666666666,
+      "statusCounts": {
+        "failed_verifier": 10,
+        "solved": 38
+      },
+      "successes": 38.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.6574082647864651,
+        0.8826985220411018
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.6763584216709216,
+  "microScore": 0.6763584216709216,
+  "microWilson95": [
+    0.5962181484660422,
+    0.7473335003339264
+  ],
+  "model": "claude-opus-4-8",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_opus48_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_opus48_scorecard.json",
+    "bench/aa_official/results/balanced48_r3_opus48_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2,
+    3
+  ],
+  "repeatsRequested": 3,
+  "score": 0.6763584216709216,
+  "statusCounts": {
+    "agent_exception": 1,
+    "agent_nonzero_exit": 14,
+    "failed_verifier": 28,
+    "partial_rubric": 20,
+    "solved": 81
+  },
+  "successes": 97.39561272061272,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 144
+}

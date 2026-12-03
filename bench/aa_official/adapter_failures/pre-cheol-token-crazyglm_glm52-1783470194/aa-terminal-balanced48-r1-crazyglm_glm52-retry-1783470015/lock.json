@@ -1,0 +1,206 @@
+{
+    "schema_version": 1,
+    "created_at": "2026-07-08T00:20:17.892270Z",
+    "harbor": {
+        "version": "0.16.1",
+        "is_editable": false
+    },
+    "invocation": [
+        "/home/cheol/.local/bin/harbor",
+        "run",
+        "--dataset",
+        "terminal-bench@2.0",
+        "--agent-import-path",
+        "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+        "--model",
+        "z-ai/glm-5.2",
+        "--n-concurrent",
+        "4",
+        "--job-name",
+        "aa-terminal-balanced48-r1-crazyglm_glm52-retry-1783470015",
+        "--yes",
+        "--include-task-name",
+        "mteb-leaderboard",
+        "--include-task-name",
+        "overfull-hbox",
+        "--include-task-name",
+        "path-tracing",
+        "--include-task-name",
+        "path-tracing-reverse",
+        "--agent-timeout-multiplier",
+        "1.0"
+    ],
+    "n_concurrent_trials": 4,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "ApiUsageLimitError",
+            "VerifierTimeoutError",
+            "RewardFileNotFoundError",
+            "AgentTimeoutError",
+            "RewardFileEmptyError",
+            "VerifierOutputParseError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "task": {
+                "name": "path-tracing-reverse",
+                "type": "git",
+                "digest": "sha256:d89b7f1b2a7dc968f7f0faf116b66e19dfa2ee6757d67cb5cbf7d08ce00610d0",
+                "source": "terminal-bench",
+                "path": "path-tracing-reverse",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "path-tracing",
+                "type": "git",
+                "digest": "sha256:dfff1e9272b44ff8918e0b28414b126c21a6703cf76a6fb88122c44bff41f943",
+                "source": "terminal-bench",
+                "path": "path-tracing",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "overfull-hbox",
+                "type": "git",
+                "digest": "sha256:45bdee2b2f454f45675b81fd53370c258c726720e26821c50ac871fd9ea3e1ee",
+                "source": "terminal-bench",
+                "path": "overfull-hbox",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "mteb-leaderboard",
+                "type": "git",
+                "digest": "sha256:615f9e1c95c4364da499eddc36ea461142aaab548c76af744c9fd116b6117b79",
+                "source": "terminal-bench",
+                "path": "mteb-leaderboard",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        }
+    ]
+}

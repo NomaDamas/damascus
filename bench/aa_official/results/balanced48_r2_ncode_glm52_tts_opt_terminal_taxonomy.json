@@ -1,0 +1,32 @@
+{
+  "comboKey": "ncode_glm52_tts_opt",
+  "comboLabel": "n-code + GLM-5.2 optimized TTS harness",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r2-ncode_glm52_tts_opt-retry-1783998023616440831-3292555",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__zM7EYn5",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r2-ncode_glm52_tts_opt-retry-1783998023616440831-3292555"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

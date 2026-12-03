@@ -1,0 +1,41 @@
+{
+  "comboKey": "crazyglm_glm52_fairr8",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r8 relaxed complex post-change drift",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr8-retry-1783573807751777989-2794230",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__P3hQEVm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr8-retry-1783573893743290677-2803088",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__5idE4uT",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr8-retry-1783573807751777989-2794230",
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr8-retry-1783573893743290677-2803088"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

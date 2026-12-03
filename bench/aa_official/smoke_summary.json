@@ -1,0 +1,625 @@
+{
+  "generated_by": "bench/aa_official preparation",
+  "jobs": [
+    {
+      "agent": "oracle-smoke",
+      "component": "terminal",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-terminal-oracle-smoke",
+      "metrics": [
+        {
+          "mean": 1.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-terminal-oracle-smoke/result.json",
+      "reward_stats": {
+        "reward": {
+          "1.0": [
+            "gpt2-codegolf__jfV7j9Y"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "codexmini-smoke",
+      "component": "terminal",
+      "exception_stats": {
+        "NonZeroAgentExitCodeError": [
+          "gpt2-codegolf__hWGRgcj"
+        ]
+      },
+      "exists": true,
+      "job": "aa-terminal-codexmini-smoke",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 1,
+      "n_errors": 1,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-terminal-codexmini-smoke/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "gpt2-codegolf__hWGRgcj"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "miniswe-gemma-smoke",
+      "component": "terminal",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-terminal-miniswe-gemma-smoke",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-terminal-miniswe-gemma-smoke/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "gpt2-codegolf__si6ydtT"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "damascus-gemma-smoke",
+      "component": "terminal",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-terminal-damascus-smoke-final2",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-terminal-damascus-smoke-final2/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "gpt2-codegolf__urE2Z2V"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "damascus-gemma-p5",
+      "component": "terminal",
+      "exception_stats": {
+        "AgentTimeoutError": [
+          "write-compressor__87wFgFd"
+        ]
+      },
+      "exists": true,
+      "job": "aa-terminal-damascus-p5",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 5,
+      "n_errored_trials": 1,
+      "n_errors": 1,
+      "n_total_trials": 5,
+      "n_trials": 5,
+      "path": "jobs/aa-terminal-damascus-p5/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "gpt2-codegolf__9eeoTsp",
+            "llm-inference-batching-scheduler__HfcULN2",
+            "break-filter-js-from-html__uYo24Q8",
+            "reshard-c4-data__iPt5ohR",
+            "write-compressor__87wFgFd"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "oracle-smoke",
+      "component": "deepswe",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-deepswe-oracle-smoke",
+      "metrics": [
+        {
+          "f2p": 1.0,
+          "f2p_passed": 85.0,
+          "f2p_total": 85.0,
+          "p2p": 1.0,
+          "p2p_passed": 1421.0,
+          "p2p_total": 1421.0,
+          "partial": 1.0,
+          "reward": 1.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-deepswe-oracle-smoke/result.json",
+      "reward_stats": {
+        "f2p": {
+          "1.0": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "f2p_passed": {
+          "85": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "f2p_total": {
+          "85": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "p2p": {
+          "1.0": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "p2p_passed": {
+          "1421": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "p2p_total": {
+          "1421": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "partial": {
+          "1.0": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        },
+        "reward": {
+          "1": [
+            "kombu-single-active-consumer-pri__QUvStsF"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "miniswe-gemma-smoke",
+      "component": "deepswe",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-deepswe-miniswe-gemma-smoke",
+      "metrics": [
+        {
+          "f2p": 0.0,
+          "f2p_passed": 0.0,
+          "f2p_total": 85.0,
+          "p2p": 1.0,
+          "p2p_passed": 1421.0,
+          "p2p_total": 1421.0,
+          "partial": 0.9435590969455512,
+          "reward": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-deepswe-miniswe-gemma-smoke/result.json",
+      "reward_stats": {
+        "f2p": {
+          "0.0": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "f2p_passed": {
+          "0": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "f2p_total": {
+          "85": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "p2p": {
+          "1.0": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "p2p_passed": {
+          "1421": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "p2p_total": {
+          "1421": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "partial": {
+          "0.9435590969455512": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        },
+        "reward": {
+          "0": [
+            "kombu-single-active-consumer-pri__VZJKUKL"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "damascus-gemma-smoke",
+      "component": "deepswe",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-deepswe-damascus-smoke-final",
+      "metrics": [
+        {
+          "f2p": 0.0,
+          "f2p_passed": 0.0,
+          "f2p_total": 85.0,
+          "p2p": 1.0,
+          "p2p_passed": 1421.0,
+          "p2p_total": 1421.0,
+          "partial": 0.9435590969455512,
+          "reward": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-deepswe-damascus-smoke-final/result.json",
+      "reward_stats": {
+        "f2p": {
+          "0.0": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "f2p_passed": {
+          "0": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "f2p_total": {
+          "85": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "p2p": {
+          "1.0": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "p2p_passed": {
+          "1421": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "p2p_total": {
+          "1421": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "partial": {
+          "0.9435590969455512": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        },
+        "reward": {
+          "0": [
+            "kombu-single-active-consumer-pri__UqihBNR"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "damascus-gemma-p5",
+      "component": "deepswe",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-deepswe-damascus-p5",
+      "metrics": [
+        {
+          "f2p": 0.0,
+          "f2p_passed": 0.0,
+          "f2p_total": 67.2,
+          "p2p": 1.0,
+          "p2p_passed": 623.0,
+          "p2p_total": 623.0,
+          "partial": 0.714636435023841,
+          "reward": 0.0
+        }
+      ],
+      "n_completed_trials": 5,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 5,
+      "n_trials": 5,
+      "path": "jobs/aa-deepswe-damascus-p5/result.json",
+      "reward_stats": {
+        "f2p": {
+          "0.0": [
+            "kombu-single-active-consumer-pri__jeX8guN",
+            "psd-tools-blend-range-api__f8L5d3F",
+            "katex-multicolumn-array-spans__BV3LBcx",
+            "fd-deterministic-multi-key-sorti__Hfx7scu",
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ]
+        },
+        "f2p_passed": {
+          "0": [
+            "kombu-single-active-consumer-pri__jeX8guN",
+            "psd-tools-blend-range-api__f8L5d3F",
+            "katex-multicolumn-array-spans__BV3LBcx",
+            "fd-deterministic-multi-key-sorti__Hfx7scu",
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ]
+        },
+        "f2p_total": {
+          "43": [
+            "fd-deterministic-multi-key-sorti__Hfx7scu"
+          ],
+          "45": [
+            "psd-tools-blend-range-api__f8L5d3F"
+          ],
+          "69": [
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ],
+          "85": [
+            "kombu-single-active-consumer-pri__jeX8guN"
+          ],
+          "94": [
+            "katex-multicolumn-array-spans__BV3LBcx"
+          ]
+        },
+        "p2p": {
+          "1.0": [
+            "kombu-single-active-consumer-pri__jeX8guN",
+            "psd-tools-blend-range-api__f8L5d3F",
+            "katex-multicolumn-array-spans__BV3LBcx",
+            "fd-deterministic-multi-key-sorti__Hfx7scu",
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ]
+        },
+        "p2p_passed": {
+          "109": [
+            "fd-deterministic-multi-key-sorti__Hfx7scu"
+          ],
+          "1421": [
+            "kombu-single-active-consumer-pri__jeX8guN"
+          ],
+          "599": [
+            "katex-multicolumn-array-spans__BV3LBcx"
+          ],
+          "7": [
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ],
+          "979": [
+            "psd-tools-blend-range-api__f8L5d3F"
+          ]
+        },
+        "p2p_total": {
+          "109": [
+            "fd-deterministic-multi-key-sorti__Hfx7scu"
+          ],
+          "1421": [
+            "kombu-single-active-consumer-pri__jeX8guN"
+          ],
+          "599": [
+            "katex-multicolumn-array-spans__BV3LBcx"
+          ],
+          "7": [
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ],
+          "979": [
+            "psd-tools-blend-range-api__f8L5d3F"
+          ]
+        },
+        "partial": {
+          "0.09210526315789473": [
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ],
+          "0.7171052631578947": [
+            "fd-deterministic-multi-key-sorti__Hfx7scu"
+          ],
+          "0.8643578643578643": [
+            "katex-multicolumn-array-spans__BV3LBcx"
+          ],
+          "0.9435590969455512": [
+            "kombu-single-active-consumer-pri__jeX8guN"
+          ],
+          "0.9560546875": [
+            "psd-tools-blend-range-api__f8L5d3F"
+          ]
+        },
+        "reward": {
+          "0": [
+            "kombu-single-active-consumer-pri__jeX8guN",
+            "psd-tools-blend-range-api__f8L5d3F",
+            "katex-multicolumn-array-spans__BV3LBcx",
+            "fd-deterministic-multi-key-sorti__Hfx7scu",
+            "cattrs-partial-structuring-recov__6FeoeXq"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "oracle-entrypoint-failed",
+      "component": "sweatlas-qna",
+      "exception_stats": {
+        "RuntimeError": [
+          "task-6905333b74f22949d97baa20__he2fKkW"
+        ]
+      },
+      "exists": true,
+      "job": "aa-sweatlas-qa-oracle-smoke",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 1,
+      "n_errors": 1,
+      "n_total_trials": 1,
+      "n_trials": 0,
+      "path": "jobs/aa-sweatlas-qa-oracle-smoke/result.json",
+      "reward_stats": {}
+    },
+    {
+      "agent": "oracle-default-judge-failed",
+      "component": "sweatlas-qna",
+      "exception_stats": {
+        "VerifierTimeoutError": [
+          "task-6905333b74f22949d97baa20__vE2Sm4a"
+        ]
+      },
+      "exists": true,
+      "job": "aa-sweatlas-qa-oracle-smoke2",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 1,
+      "n_errors": 1,
+      "n_total_trials": 1,
+      "n_trials": 0,
+      "path": "jobs/aa-sweatlas-qa-oracle-smoke2/result.json",
+      "reward_stats": {}
+    },
+    {
+      "agent": "oracle-openrouter-judge",
+      "component": "sweatlas-qna",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-sweatlas-qa-oracle-smoke-openrouter",
+      "metrics": [
+        {
+          "mean": 1.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-sweatlas-qa-oracle-smoke-openrouter/result.json",
+      "reward_stats": {
+        "reward": {
+          "1.0": [
+            "task-6905333b74f22949d97baa20__DwumHYh"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "miniswe-gemma-smoke",
+      "component": "sweatlas-qna",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-sweatlas-qa-miniswe-gemma-smoke",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-sweatlas-qa-miniswe-gemma-smoke/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "task-6905333b74f22949d97baa20__rgW69b6"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "damascus-gemma-smoke",
+      "component": "sweatlas-qna",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-sweatlas-qa-damascus-smoke-final",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 1,
+      "n_trials": 1,
+      "path": "jobs/aa-sweatlas-qa-damascus-smoke-final/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "task-6905333b74f22949d97baa20__dWBxyVw"
+          ]
+        }
+      }
+    },
+    {
+      "agent": "damascus-gemma-p5",
+      "component": "sweatlas-qna",
+      "exception_stats": {},
+      "exists": true,
+      "job": "aa-sweatlas-qa-damascus-p5",
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ],
+      "n_completed_trials": 5,
+      "n_errored_trials": 0,
+      "n_errors": 0,
+      "n_total_trials": 5,
+      "n_trials": 5,
+      "path": "jobs/aa-sweatlas-qa-damascus-p5/result.json",
+      "reward_stats": {
+        "reward": {
+          "0.0": [
+            "task-6905333b74f22949d97baa20__DDhmb6A",
+            "task-6905333b74f22949d97baa10__FAybeYF",
+            "task-6905333b74f22949d97ba9fa__A5qfxLF",
+            "task-6905333b74f22949d97ba9f9__8pHHPhZ",
+            "task-6905333b74f22949d97baa0c__bjjGqwu"
+          ]
+        }
+      }
+    }
+  ],
+  "notes": "Official harness smoke/subset summary; not AA leaderboard parity. Damascus rows use local custom adapter."
+}

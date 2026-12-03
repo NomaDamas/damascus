@@ -1,0 +1,42 @@
+{
+  "comboKey": "crazyglm_glm52_fairr3",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r3 strict post-change verification after docker network prune",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr3-retry-1783566783",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__MjkDn6u",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr3-retry-1783566436",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__mfvXnr8",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr3-retry-1783566436",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr3-retry-1783566783"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+  ]
+}

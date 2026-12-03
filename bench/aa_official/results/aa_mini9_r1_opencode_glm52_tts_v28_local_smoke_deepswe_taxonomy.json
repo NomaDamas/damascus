@@ -1,0 +1,51 @@
+{
+  "comboKey": "opencode_glm52_tts_v28_local_smoke",
+  "comboLabel": "OpenCode TTS v28 local smoke selection + OpenRouter GLM-5.2",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "aa_mini9",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v28_local_smoke-retry-1784614458874439782-2887121",
+      "score": 1.0,
+      "status": "solved",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__UAtRpSh",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v28_local_smoke-retry-1784616123837157631-2887121",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__md3wR6h",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v28_local_smoke-retry-1784618730048258002-2887121",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__GFegk4j",
+      "validForScore": true
+    }
+  ],
+  "score": 0.3333333333333333,
+  "sourceJobs": [
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v28_local_smoke-retry-1784614458874439782-2887121",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v28_local_smoke-retry-1784616123837157631-2887121",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v28_local_smoke-retry-1784618730048258002-2887121"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0614903152761605,
+    0.7923450448735121
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "comboKey": "opencode_glm52_tts_v21_fresh",
+  "comboLabel": "OpenCode TTS v21 fresh + OpenRouter GLM-5.2",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "aa_mini9",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784654365426606267-4128679",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__MVY6Pf9",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784654543340302324-4128679",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__6Q7Whf9",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784656394110855587-4128679",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__PhGZkyR",
+      "validForScore": true
+    }
+  ],
+  "score": 0.3333333333333333,
+  "sourceJobs": [
+    "jobs/aa-terminal-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784654365426606267-4128679",
+    "jobs/aa-terminal-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784654543340302324-4128679",
+    "jobs/aa-terminal-aa_mini9-r1-opencode_glm52_tts_v21_fresh-retry-1784656394110855587-4128679"
+  ],
+  "statusCounts": {
+    "agent_timeout": 1,
+    "failed_verifier": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0614903152761605,
+    0.7923450448735121
+  ]
+}

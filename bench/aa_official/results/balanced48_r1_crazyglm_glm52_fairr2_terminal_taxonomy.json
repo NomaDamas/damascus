@@ -1,0 +1,34 @@
+{
+  "comboKey": "crazyglm_glm52_fairr2",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r2 strict post-change verification",
+  "component": "terminal",
+  "invalidTasks": 1,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr2-retry-1783566329",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__jpoPdea",
+      "validForScore": false
+    }
+  ],
+  "score": null,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr2-retry-1783566320",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr2-retry-1783566329"
+  ],
+  "statusCounts": {
+    "harness_error": 1
+  },
+  "successes": 0,
+  "tasksSeen": 1,
+  "validTasks": 0,
+  "wilson95": [
+    0.0,
+    1.0
+  ]
+}

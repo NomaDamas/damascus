@@ -1,0 +1,68 @@
+{
+  "comboKey": "codex54",
+  "comboLabel": "Codex + GPT-5.4-mini",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_codex54_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 2
+      },
+      "successes": 0.0,
+      "validTasks": 2,
+      "wilson95": [
+        0.0,
+        0.6576280471103807
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_codex54_sweatlas_taxonomy.json",
+      "score": 0.9666666666666667,
+      "statusCounts": {
+        "partial_rubric": 1,
+        "solved": 2
+      },
+      "successes": 2.9,
+      "validTasks": 3,
+      "wilson95": [
+        0.41008690215647237,
+        0.9991740894244443
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_codex54_terminal_taxonomy.json",
+      "score": 0.5625,
+      "statusCounts": {
+        "failed_verifier": 7,
+        "solved": 9
+      },
+      "successes": 9.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.33178195606776517,
+        0.7690163666481448
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.5097222222222223,
+  "microScore": 0.5666666666666667,
+  "microWilson95": [
+    0.361216263794371,
+    0.7514978931037353
+  ],
+  "profile": "balanced48",
+  "repeat": 1,
+  "score": 0.5666666666666667,
+  "statusCounts": {
+    "failed_verifier": 9,
+    "partial_rubric": 1,
+    "solved": 11
+  },
+  "successes": 11.9,
+  "targetTasks": 48,
+  "validTasks": 21
+}

@@ -1,0 +1,158 @@
+{
+  "comboKey": "codex55medium",
+  "comboLabel": "Codex + GPT-5.5 medium",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__oreN2ac",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784048481104592478-4102094",
+      "score": 1.0,
+      "status": "solved",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__S8x4zrh",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__YAUCU2e",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dna-insert",
+      "trialId": "dna-insert__Z6rZHy8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkA",
+      "score": 1.0,
+      "status": "solved",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__B4eKivH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__ds4ddDr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__iqkp2N7",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784048481104592478-4102094",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__oShw5yB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784048481104592478-4102094",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__trYw3Vw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 1.0,
+      "status": "solved",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__ihfeBfD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784048992965053234-4102094",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__KwFB3Sw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784048992965053234-4102094",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing",
+      "trialId": "path-tracing__pwsjwKA",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784048992965053234-4102094",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__FrHzymi",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-codex55medium-retry-1784050092900592564-4102094",
+      "score": 1.0,
+      "status": "solved",
+      "task": "regex-chess",
+      "trialId": "regex-chess__aEeHH7p",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-chunkB",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__KUAuHSJ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-quick-codex-gpt55medium-torch",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__E3vYwhM",
+      "validForScore": true
+    }
+  ],
+  "score": 0.75,
+  "sourceJobs": [
+    "jobs/aa-terminal-quick-codex-gpt55medium-chunkA",
+    "jobs/aa-terminal-quick-codex-gpt55medium-chunkB",
+    "jobs/aa-terminal-quick-codex-gpt55medium-torch",
+    "jobs/aa-terminal-balanced48-r1-codex55medium-retry-1784048481104592478-4102094",
+    "jobs/aa-terminal-balanced48-r1-codex55medium-retry-1784048992965053234-4102094",
+    "jobs/aa-terminal-balanced48-r1-codex55medium-retry-1784050092900592564-4102094"
+  ],
+  "statusCounts": {
+    "failed_verifier": 4,
+    "solved": 12
+  },
+  "successes": 12.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.5050123107060135,
+    0.8981809801576265
+  ]
+}

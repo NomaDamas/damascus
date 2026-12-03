@@ -1,0 +1,60 @@
+{
+  "purpose": "Retrospective: compare requested OpenCode benchmark-contract absorption against actual work performed so far.",
+  "userIntent": "Use OpenCode's successful benchmark structure as the reference contract and make n-code's own benchmark harness satisfy that contract without turning n-code into a wholesale OpenCode clone.",
+  "overallVerdict": "Partially complied at the tactical layer, failed at the strategic layer until late. Many concrete blockers were real and useful, but the work was not consistently organized around the OpenCode benchmark contract from the start.",
+  "matchedWork": [
+    {
+      "contract": "Provider/inference path must actually reach GLM-5.2 through the benchmark proxy.",
+      "work": "Fixed deepswe n-code provider_base_url to use pier_base_url instead of container_base_url.",
+      "status": "useful"
+    },
+    {
+      "contract": "Execution must be observable like working harnesses.",
+      "work": "Added ncode.command, stdout, stderr, returncode, env summary, environment-result, events.jsonl visibility, and diagnostic artifacts.",
+      "status": "useful"
+    },
+    {
+      "contract": "n-code benchmark run must execute a real live loop, not fail immediately or dry-run.",
+      "work": "Found and fixed command-wrapper syntax issues, double-semicolon breakage, and feature-build dry-run problem; rebuilt with live-network, bench-network, bench-apply, bench-shell.",
+      "status": "useful"
+    },
+    {
+      "contract": "Model must see real tool observations.",
+      "work": "Changed shell observation from byte-count-only to bounded redacted stdout/stderr preview.",
+      "status": "useful"
+    },
+    {
+      "contract": "Implementation task completion must be based on workspace diff, not prose final.",
+      "work": "Refused final when snapshot/diff is empty.",
+      "status": "useful"
+    }
+  ],
+  "deviations": [
+    {
+      "issue": "Treated symptoms as independent bugs instead of mapping them to OpenCode harness contracts first.",
+      "impact": "Work looked like parser/wrapper whack-a-mole and did not give a clean architectural narrative early enough."
+    },
+    {
+      "issue": "Overstated 'OpenCode-grade' as if n-code should become a new OpenCode implementation.",
+      "impact": "Blurred the intended goal: absorb benchmark contracts into n-code, not clone OpenCode."
+    },
+    {
+      "issue": "Spent too much attention on nc-action protocol patching before deciding whether that protocol is the right benchmark-facing surface.",
+      "impact": "Added aliases/prompt fixes that may be useful but are not yet proven as the right long-term structure."
+    },
+    {
+      "issue": "Did not initially line up OpenCode run command, JSONL trajectory capture, permissive shell, and diff export as the baseline contract checklist.",
+      "impact": "The same facts were discovered, but in a disorderly sequence rather than as a planned harness-contract port."
+    },
+    {
+      "issue": "Architect subagent invocation used an invalid empty schema and failed.",
+      "impact": "No independent review artifact was obtained; only direct evidence remains valid."
+    }
+  ],
+  "remainingGap": "n-code now reaches a real live loop with observations, but still lacks a proven n-code-native patch/edit surface equivalent to what OpenCode exposes in practice. The next work should be framed as satisfying the extracted benchmark contract, not as ad-hoc parser expansion.",
+  "nextCorrectFrame": [
+    "Define explicit OpenCode-derived benchmark contracts: execution, tool surface, observation, patch application, diff completion, trajectory metrics.",
+    "Map each contract to n-code-native implementation points in Rust/adapter code.",
+    "Implement the smallest missing n-code-native surfaces, starting with patch/apply and trajectory/metrics export, then rerun focused trio."
+  ]
+}

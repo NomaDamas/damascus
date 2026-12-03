@@ -1,0 +1,50 @@
+{
+  "comboKey": "crazyglm_glm52_fairr43_fast_repair_autofinish",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r43 fast repair autofinish",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr43_fast_repair_autofinish_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 1
+      },
+      "successes": 0.0,
+      "validTasks": 1,
+      "wilson95": [
+        0.0,
+        0.7934567085261071
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr43_fast_repair_autofinish_terminal_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 5
+      },
+      "successes": 0.0,
+      "validTasks": 5,
+      "wilson95": [
+        0.0,
+        0.43449149475208104
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.3903430336530645
+  ],
+  "profile": "balanced48",
+  "repeat": 1,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 6
+  },
+  "successes": 0.0,
+  "targetTasks": 48,
+  "validTasks": 6
+}

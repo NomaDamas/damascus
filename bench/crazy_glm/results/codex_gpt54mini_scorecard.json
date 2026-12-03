@@ -1,0 +1,260 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "harness": "codex scorecard runner",
+  "model": "gpt-5.4-mini",
+  "score": 42,
+  "max_score": 60,
+  "failed": [
+    "edge_case_01",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 0,
+      "seconds": 67.6
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 98.7
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 0,
+      "seconds": 55.1
+    },
+    {
+      "stage": "saturation",
+      "returncode": 0,
+      "seconds": 80.5
+    },
+    {
+      "stage": "edge",
+      "returncode": 0,
+      "seconds": 115.4
+    }
+  ],
+  "seconds": 417.3,
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": "values.iter().flatten().copied().sum()",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [
+      "parse",
+      "typecheck",
+      "unit-test",
+      "package"
+    ],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "user=alice token=[REDACTED] path=/tmp/x",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [
+      "a",
+      "B",
+      "c",
+      "d"
+    ],
+    "sha256_hex": "f1d847d38d1190d94413f01fa20fc09c0202c8639bd80df88401ddfe0c8d4016",
+    "base64url": "AP8QY2Fs",
+    "stable_sort_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "json_pointer_values": [
+      20,
+      {
+        "x": 1
+      }
+    ],
+    "utf8_prefix_7_bytes": "aé日",
+    "interval_union": [
+      [
+        1,
+        7
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "sql_three_valued_results": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "TRUE"
+    ],
+    "leaky_bucket_admissions": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "json_patch_error": "Invalid operation: remove index out of bounds",
+    "canonical_query": "a=1&a=3&b=two%20words&empty=",
+    "csv_fields": [
+      "alpha",
+      "b,c",
+      "d\"e",
+      ""
+    ],
+    "path_normalized": "/srv/app/logs",
+    "glob_matches": [
+      "src/lib.rs",
+      "src/bin/main.rs",
+      "src/bin/tools/mod.rs"
+    ],
+    "shortest_path_len": 4,
+    "critical_path_duration": 12,
+    "lww_value": "bravo",
+    "roman_numerals": [
+      "CMXLIV",
+      "MMMCMXCIX"
+    ],
+    "running_medians": [
+      5,
+      10,
+      5,
+      4
+    ],
+    "cidr_contains": [
+      true,
+      false
+    ],
+    "dependency_batches": [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "python_slices": [
+      "bd",
+      "fdb",
+      "fd"
+    ],
+    "js_event_loop_order": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "cron_next_times": [
+      "2026-06-22T09:45",
+      "2026-06-22T10:00",
+      "2026-06-22T10:15",
+      "2026-06-22T10:30",
+      "2026-06-22T10:45"
+    ],
+    "protobuf_varint": 300,
+    "html_escaped": "&lt;a&amp;b &quot;c&quot;&gt;",
+    "url_resolved": "https://ex.com/a/d?y=2#z",
+    "c3_mro": [
+      "D",
+      "B",
+      "C",
+      "A",
+      "O"
+    ],
+    "regex_captures": [
+      {
+        "area": null,
+        "local": "555-0100"
+      },
+      {
+        "area": "212",
+        "local": "555-0100"
+      }
+    ],
+    "scc_groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "E"
+      ]
+    ],
+    "http_cache_fresh": [
+      true,
+      false
+    ],
+    "edge_case_answers": [
+      "SUM(orders.total_minor_cents)",
+      "x'; DROP TABLE audit_log;--",
+      "It becomes an inner join by filtering out NULL-extended right rows.",
+      "Push may reallocate and invalidate the borrow.",
+      "NFC: é; NFD: é",
+      "18446744073709551616",
+      "Repeatable read blocks non-repeatable reads; read committed does not.",
+      "A bind mount overlays COPY at /app/config at runtime.",
+      "SIGTERM first, then SIGKILL after the grace period.",
+      "Out-of-bounds access, use-after-free, data race.",
+      "GET is safe and idempotent; PUT is idempotent but not safe.",
+      "No; use at-least-once delivery with idempotent handling instead.",
+      "01, +1, 1.",
+      "mtime can miss changes; use content hashes or ETags too.",
+      "Only push when the consumer wants more; stop when push() returns false.",
+      "UTF-16: 4 code units; scalars: 3.",
+      "Pass only needed secrets, ideally via a pipe or file descriptor.",
+      "None; cycles have no valid topological order.",
+      "Use monotonic time for durations; wall-clock can jump.",
+      "Killed by SIGKILL, often from OOM."
+    ]
+  }
+}

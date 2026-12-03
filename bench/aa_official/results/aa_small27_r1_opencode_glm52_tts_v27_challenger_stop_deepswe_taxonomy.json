@@ -1,0 +1,41 @@
+{
+  "comboKey": "opencode_glm52_tts_v27_challenger_stop",
+  "comboLabel": "OpenCode TTS v27 challenger stop + OpenRouter GLM-5.2",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "aa_small27",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784649256426908891-3131716",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__hgRyAdp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784650853246499212-3131716",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__htrbL5c",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784649256426908891-3131716",
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784650853246499212-3131716"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

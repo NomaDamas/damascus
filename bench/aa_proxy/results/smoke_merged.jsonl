@@ -1,0 +1,12 @@
+{"component": "implementation", "config": "damascus:n2", "task": "impl_parentheses", "solved": 1, "seconds": 30.5, "agent_returncode": 0, "tampered": 0}
+{"component": "terminal", "config": "damascus:n2", "task": "nonblank_lines", "solved": 1, "seconds": 11.0, "agent_returncode": 0, "tampered": 0}
+{"component": "qna", "config": "damascus:n2", "task": "qna_cli_run", "solved": 1, "seconds": 14.9, "agent_returncode": 0, "rubric": ["run", "--yes", "--quiet"]}
+{"component": "implementation", "config": "codexmini", "task": "impl_parentheses", "solved": 1, "seconds": 95.3, "agent_returncode": 0, "tampered": 0}
+{"component": "terminal", "config": "codexmini", "task": "nonblank_lines", "solved": 1, "seconds": 28.9, "agent_returncode": 0, "tampered": 0}
+{"component": "qna", "config": "codexmini", "task": "qna_cli_run", "solved": 1, "seconds": 28.0, "agent_returncode": 0, "rubric": ["run", "--yes", "--quiet"]}
+{"component": "implementation", "config": "sonnet45", "task": "impl_parentheses", "solved": 1, "seconds": 55.7, "agent_returncode": 0, "tampered": 0}
+{"component": "terminal", "config": "sonnet45", "task": "nonblank_lines", "solved": 1, "seconds": 49.4, "agent_returncode": 0, "tampered": 0}
+{"component": "qna", "config": "sonnet45", "task": "qna_cli_run", "solved": 1, "seconds": 29.7, "agent_returncode": 0, "rubric": ["run", "--yes", "--quiet"]}
+{"component": "implementation", "config": "opus48", "task": "impl_parentheses", "solved": 1, "seconds": 35.3, "agent_returncode": 0, "tampered": 0}
+{"component": "terminal", "config": "opus48", "task": "nonblank_lines", "solved": 1, "seconds": 28.5, "agent_returncode": 0, "tampered": 0}
+{"component": "qna", "config": "opus48", "task": "qna_cli_run", "solved": 1, "seconds": 23.9, "agent_returncode": 0, "rubric": ["run", "--yes", "--quiet"]}

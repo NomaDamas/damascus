@@ -1,0 +1,38 @@
+{
+  "comboKey": "crazyglm_glm52_stalled_hint_gate",
+  "comboLabel": "Crazy GLM + GLM-5.2 stalled inspection integrity hint gate",
+  "components": {
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_crazyglm_glm52_stalled_hint_gate_terminal_taxonomy.json",
+      "score": 0.6666666666666666,
+      "statusCounts": {
+        "failed_verifier": 1,
+        "solved": 2
+      },
+      "successes": 2.0,
+      "validTasks": 3,
+      "wilson95": [
+        0.2076549551264879,
+        0.9385096847238394
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.6666666666666666,
+  "microScore": 0.6666666666666666,
+  "microWilson95": [
+    0.2076549551264879,
+    0.9385096847238394
+  ],
+  "profile": "balanced48",
+  "repeat": 1,
+  "score": 0.6666666666666666,
+  "statusCounts": {
+    "failed_verifier": 1,
+    "solved": 2
+  },
+  "successes": 2.0,
+  "targetTasks": 48,
+  "validTasks": 3
+}

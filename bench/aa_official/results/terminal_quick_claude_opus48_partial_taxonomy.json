@@ -1,0 +1,52 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-terminal-quick-claude-opus48-buildpov-single",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__Nmugxf5",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-quick-claude-opus48-chess-single",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__eb2UuDC",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-quick-claude-opus48-headless-single",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__WTcdZkU",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-quick-claude-opus48-logsummary-single",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__pGvcVVP",
+      "validForScore": true
+    }
+  ],
+  "score": 0.25,
+  "statusCounts": {
+    "agent_nonzero_exit": 3,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 4,
+  "validTasks": 4,
+  "wilson95": [
+    0.045586062644636216,
+    0.6993639475573634
+  ]
+}

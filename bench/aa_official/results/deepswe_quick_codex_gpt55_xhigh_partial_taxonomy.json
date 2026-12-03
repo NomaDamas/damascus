@@ -1,0 +1,32 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-A-retry",
+      "score": 1.0,
+      "status": "solved",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__5GWkNAv",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-A-retry",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__rEPVR9n",
+      "validForScore": true
+    }
+  ],
+  "score": 1.0,
+  "statusCounts": {
+    "solved": 2
+  },
+  "successes": 2.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.34237195288961925,
+    1.0
+  ]
+}

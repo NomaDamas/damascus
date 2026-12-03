@@ -1,0 +1,26 @@
+{
+  "agentHarness": "crazyglm",
+  "codexEffort": null,
+  "comboKey": "crazyglm_glm52_latex_excerpt_gate",
+  "comboLabel": "Crazy GLM + GLM-5.2 LaTeX source excerpt integrity gate",
+  "components": {},
+  "invalidTasks": 0,
+  "macroScore": null,
+  "microScore": null,
+  "microWilson95": [
+    0.0,
+    1.0
+  ],
+  "model": "z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [],
+  "repeatsPresent": [],
+  "repeatsRequested": 3,
+  "score": null,
+  "statusCounts": {},
+  "successes": 0,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 0
+}

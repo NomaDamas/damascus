@@ -1,0 +1,51 @@
+{
+  "agentHarness": "opencode_tts",
+  "codexEffort": null,
+  "comboKey": "opencode_glm52_tts_v26_incumbent_stop",
+  "comboLabel": "OpenCode TTS v26 incumbent stop + OpenRouter GLM-5.2",
+  "components": {
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v26_incumbent_stop_terminal_taxonomy.json"
+      ],
+      "score": 0.5,
+      "statusCounts": {
+        "agent_timeout": 1,
+        "solved": 1
+      },
+      "successes": 1.0,
+      "validTasks": 2,
+      "wilson95": [
+        0.09452865480086614,
+        0.9054713451991339
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.5,
+  "microScore": 0.5,
+  "microWilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "aa_mini9",
+  "repeatScorecards": [
+    "bench/aa_official/results/aa_mini9_r1_opencode_glm52_tts_v26_incumbent_stop_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1
+  ],
+  "repeatsRequested": 3,
+  "score": 0.5,
+  "statusCounts": {
+    "agent_timeout": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "targetTasks": 27,
+  "targetTasksPerRepeat": 9,
+  "validTasks": 2
+}

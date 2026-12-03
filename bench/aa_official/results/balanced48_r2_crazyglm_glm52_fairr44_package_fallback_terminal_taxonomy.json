@@ -1,0 +1,50 @@
+{
+  "comboKey": "crazyglm_glm52_fairr44_package_fallback",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r44 package fallback",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r2-crazyglm_glm52_fairr44_package_fallback-retry-1783947210621912828-2861142",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__aezCu5m",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-crazyglm_glm52_fairr44_package_fallback-retry-1783947930604323423-2945572",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__oJ9pJdS",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-crazyglm_glm52_fairr44_package_fallback-retry-1783951780423180224-3385920",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__W2skNDh",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr44_package_fallback-retry-1783947210621912828-2861142",
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr44_package_fallback-retry-1783947930604323423-2945572",
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr44_package_fallback-retry-1783951780423180224-3385920"
+  ],
+  "statusCounts": {
+    "failed_verifier": 3
+  },
+  "successes": 0.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0,
+    0.5615060804490177
+  ]
+}

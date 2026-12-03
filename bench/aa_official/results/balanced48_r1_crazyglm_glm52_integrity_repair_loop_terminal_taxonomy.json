@@ -1,0 +1,49 @@
+{
+  "comboKey": "crazyglm_glm52_integrity_repair_loop",
+  "comboLabel": "Crazy GLM + GLM-5.2 integrity repair loop",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_integrity_repair_loop-retry-1784081652259912740-173069",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__mzr9sC2",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_integrity_repair_loop-retry-1784081652259912740-173069",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__qkw9JCm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_integrity_repair_loop-retry-1784081652259912740-173069",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__yKT5qKC",
+      "validForScore": true
+    }
+  ],
+  "score": 0.6666666666666666,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_integrity_repair_loop-retry-1784081652259912740-173069"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1,
+    "solved": 2
+  },
+  "successes": 2.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.2076549551264879,
+    0.9385096847238394
+  ]
+}

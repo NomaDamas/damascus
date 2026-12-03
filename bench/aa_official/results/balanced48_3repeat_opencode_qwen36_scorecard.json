@@ -1,0 +1,105 @@
+{
+  "agentHarness": "opencode",
+  "codexEffort": null,
+  "comboKey": "opencode_qwen36",
+  "comboLabel": "opencode + Qwen-3.6-27B",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opencode_qwen36_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opencode_qwen36_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opencode_qwen36_deepswe_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "agent_nonzero_exit": 22,
+        "agent_timeout": 1,
+        "failed_verifier": 25
+      },
+      "successes": 0.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.0,
+        0.0741026511527422
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opencode_qwen36_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opencode_qwen36_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opencode_qwen36_sweatlas_taxonomy.json"
+      ],
+      "score": 0.2212708587708588,
+      "statusCounts": {
+        "agent_nonzero_exit": 21,
+        "failed_verifier": 12,
+        "partial_rubric": 13,
+        "solved": 2
+      },
+      "successes": 10.621001221001222,
+      "validTasks": 48,
+      "wilson95": [
+        0.12705487433241738,
+        0.3567959798465131
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_opencode_qwen36_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_opencode_qwen36_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_opencode_qwen36_terminal_taxonomy.json"
+      ],
+      "score": 0.20833333333333334,
+      "statusCounts": {
+        "agent_exception": 1,
+        "agent_nonzero_exit": 7,
+        "agent_timeout": 15,
+        "failed_verifier": 15,
+        "solved": 10
+      },
+      "successes": 10.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.11730147795889814,
+        0.3425917352135348
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.14320139736806406,
+  "microScore": 0.14320139736806403,
+  "microWilson95": [
+    0.09525267228872088,
+    0.2096926370288355
+  ],
+  "model": "openrouter/qwen3.6-27b",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_opencode_qwen36_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_opencode_qwen36_scorecard.json",
+    "bench/aa_official/results/balanced48_r3_opencode_qwen36_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2,
+    3
+  ],
+  "repeatsRequested": 3,
+  "score": 0.14320139736806403,
+  "statusCounts": {
+    "agent_exception": 1,
+    "agent_nonzero_exit": 50,
+    "agent_timeout": 16,
+    "failed_verifier": 52,
+    "partial_rubric": 13,
+    "solved": 12
+  },
+  "successes": 20.621001221001222,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 144
+}

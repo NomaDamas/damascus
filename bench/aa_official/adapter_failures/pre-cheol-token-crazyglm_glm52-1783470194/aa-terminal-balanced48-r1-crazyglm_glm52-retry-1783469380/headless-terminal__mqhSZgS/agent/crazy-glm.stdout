@@ -1,0 +1,25 @@
+{
+  "action_counts": {
+    "action_repair": 1,
+    "bash": 4,
+    "list": 1,
+    "patch_synthesis": 1,
+    "read": 2,
+    "rejected_post_change_drift": 2,
+    "rejected_repeat": 2,
+    "write": 1
+  },
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.05935228992,
+  "harness": "crazy-glm-agent-loop",
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "max-steps-reached",
+  "steps": 12,
+  "tokens": 35319,
+  "tool_action_count": 7,
+  "verification_passed": null,
+  "wall_seconds": 174
+}

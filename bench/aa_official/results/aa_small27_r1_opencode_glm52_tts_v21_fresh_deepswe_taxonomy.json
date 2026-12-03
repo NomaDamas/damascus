@@ -1,0 +1,78 @@
+{
+  "comboKey": "opencode_glm52_tts_v21_fresh",
+  "comboLabel": "OpenCode TTS v21 fresh + OpenRouter GLM-5.2",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "aa_small27",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784665790482489062-1203615",
+      "score": 1.0,
+      "status": "solved",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__yEpmMG6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784666763310383091-1203615",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__qzxCUXR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784667625822068636-1203615",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__kGjFnzz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784668302675939143-1203615",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__FVXLRyS",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784669548270951552-1203615",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__EEann35",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784670430154660575-1203615",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__EPnZtqY",
+      "validForScore": true
+    }
+  ],
+  "score": 0.16666666666666666,
+  "sourceJobs": [
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784665790482489062-1203615",
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784666763310383091-1203615",
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784667625822068636-1203615",
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784668302675939143-1203615",
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784669548270951552-1203615",
+    "jobs/aa-deepswe-aa_small27-r1-opencode_glm52_tts_v21_fresh-retry-1784670430154660575-1203615"
+  ],
+  "statusCounts": {
+    "failed_verifier": 5,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 6,
+  "validTasks": 6,
+  "wilson95": [
+    0.03005258587173032,
+    0.563509436563646
+  ]
+}

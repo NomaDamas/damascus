@@ -1,0 +1,79 @@
+{
+  "comboKey": "omo_glm52",
+  "comboLabel": "oh-my-openagent + GLM-5.2",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 16,
+      "path": "bench/aa_official/results/balanced48_r3_omo_glm52_deepswe_taxonomy.json",
+      "score": null,
+      "statusCounts": {
+        "harness_error": 15,
+        "provider_limit": 1
+      },
+      "successes": 0.0,
+      "validTasks": 0,
+      "wilson95": [
+        0.0,
+        1.0
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_omo_glm52_sweatlas_taxonomy.json",
+      "score": 0.5384493978243978,
+      "statusCounts": {
+        "agent_nonzero_exit": 6,
+        "partial_rubric": 6,
+        "solved": 4
+      },
+      "successes": 8.615190365190365,
+      "validTasks": 16,
+      "wilson95": [
+        0.3115226353046412,
+        0.7504875216575357
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 1,
+      "path": "bench/aa_official/results/balanced48_r3_omo_glm52_terminal_taxonomy.json",
+      "score": 0.26666666666666666,
+      "statusCounts": {
+        "agent_exception": 1,
+        "agent_nonzero_exit": 2,
+        "agent_timeout": 2,
+        "failed_verifier": 6,
+        "harness_error": 1,
+        "solved": 4
+      },
+      "successes": 4.0,
+      "validTasks": 15,
+      "wilson95": [
+        0.10897276103182815,
+        0.5195088965768674
+      ]
+    }
+  },
+  "invalidTasks": 17,
+  "macroScore": 0.4025580322455322,
+  "microScore": 0.40694162468356015,
+  "microWilson95": [
+    0.25375429444909053,
+    0.5806500018628105
+  ],
+  "profile": "balanced48",
+  "repeat": 3,
+  "score": 0.40694162468356015,
+  "statusCounts": {
+    "agent_exception": 1,
+    "agent_nonzero_exit": 8,
+    "agent_timeout": 2,
+    "failed_verifier": 6,
+    "harness_error": 16,
+    "partial_rubric": 6,
+    "provider_limit": 1,
+    "solved": 8
+  },
+  "successes": 12.615190365190365,
+  "targetTasks": 48,
+  "validTasks": 31
+}

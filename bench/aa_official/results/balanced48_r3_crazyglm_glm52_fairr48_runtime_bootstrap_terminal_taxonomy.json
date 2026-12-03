@@ -1,0 +1,32 @@
+{
+  "comboKey": "crazyglm_glm52_fairr48_runtime_bootstrap",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r48 shell-safe verifier with scripting runtime bootstrap",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r3-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1783975022994396091-1457793",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__UNS82Px",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r3-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1783975022994396091-1457793"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.0,
+    0.7934567085261071
+  ]
+}

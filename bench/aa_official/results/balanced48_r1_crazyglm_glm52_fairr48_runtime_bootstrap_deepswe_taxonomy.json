@@ -1,0 +1,156 @@
+{
+  "comboKey": "crazyglm_glm52_fairr48_runtime_bootstrap",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r48 shell-safe verifier with scripting runtime bootstrap",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784016661419725447-2316607",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__76EqXF5",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019510164065328-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__NSSVaMH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019510164065328-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__ZkeNGyE",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019510164065328-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__knbrKMf",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019510164065328-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__4r7T4Z4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784020364929001510-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__QhWNznH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784020364929001510-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__nCDTScW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784020364929001510-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__By2aZrd",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784020364929001510-2399388",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__GhRe9JU",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784021452217467924-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__jMz9kaL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784021452217467924-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__L5figcQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784021452217467924-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__BRd7GCL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784021452217467924-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__5kyjG7A",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022023188060873-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__ADzSLUx",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022023188060873-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__pSoLHcu",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022023188060873-2954861",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__BacRGSR",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784016661419725447-2316607",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784019510164065328-2399388",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784020364929001510-2399388",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784021452217467924-2954861",
+    "jobs/aa-deepswe-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022023188060873-2954861"
+  ],
+  "statusCounts": {
+    "failed_verifier": 16
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.0,
+    0.19361341827271994
+  ]
+}

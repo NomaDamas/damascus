@@ -1,0 +1,68 @@
+{
+  "comboKey": "crazyglm_glm52",
+  "comboLabel": "Crazy GLM + GLM-5.2",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_crazyglm_glm52_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 16
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_crazyglm_glm52_sweatlas_taxonomy.json",
+      "score": 0.1622159090909091,
+      "statusCounts": {
+        "failed_verifier": 12,
+        "partial_rubric": 3,
+        "solved": 1
+      },
+      "successes": 2.5954545454545457,
+      "validTasks": 16,
+      "wilson95": [
+        0.05271680866409115,
+        0.40251407447583165
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r3_crazyglm_glm52_terminal_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 16
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0540719696969697,
+  "microScore": 0.0540719696969697,
+  "microWilson95": [
+    0.017244019258929155,
+    0.15698881867256007
+  ],
+  "profile": "balanced48",
+  "repeat": 3,
+  "score": 0.0540719696969697,
+  "statusCounts": {
+    "failed_verifier": 44,
+    "partial_rubric": 3,
+    "solved": 1
+  },
+  "successes": 2.5954545454545457,
+  "targetTasks": 48,
+  "validTasks": 48
+}

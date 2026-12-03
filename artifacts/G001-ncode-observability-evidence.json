@@ -1,0 +1,35 @@
+{
+  "goal": "G001 Restore observable n-code benchmark execution",
+  "changedFiles": [
+    "bench/aa_official/ncode_agent.py",
+    "bench/aa_official/ncode_pier_agent.py",
+    "bench/aa_official/run_repeats.py"
+  ],
+  "verification": {
+    "compile": "python3 -m py_compile bench/aa_official/ncode_agent.py bench/aa_official/ncode_pier_agent.py bench/aa_official/run_repeats.py",
+    "focusedRun": "PYTHONPATH=/home/cheol/projects/onpremis_coding_agent:/home/cheol/projects/onpremis_coding_agent/bench/aa_official AA_NCODE_RUNTIME=solve-repo AA_NCODE_TTS_CANDIDATES=1 AA_NCODE_TTS_THRESHOLD=1 python3 - <<'PY' ... run_component(... anko-default-function-arguments ...)"
+  },
+  "focusedJob": "jobs/aa-deepswe-balanced48-r3-ncode_glm52_tts_opt-retry-1784074671406705295-2971166",
+  "focusedTrial": "anko-default-function-arguments__ieWMrcH",
+  "artifactsPresent": [
+    "agent/ncode.command",
+    "agent/ncode.stdout",
+    "agent/ncode.stderr",
+    "agent/ncode.returncode",
+    "agent/ncode.proxy.env",
+    "agent/ncode.binary.sha256",
+    "artifacts/model.patch"
+  ],
+  "observations": {
+    "returnCode": 2,
+    "stdout": "empty",
+    "stderr": "empty",
+    "patch": "empty",
+    "score": {"reward": 0, "f2p_passed": 0, "f2p_total": 2, "partial": 0.9834710743801653},
+    "diagnosis": "The exact expanded solve-repo command is now preserved. The command shows nomadamas solve-repo using --base-url http://192.168.1.17:51071 and model z-ai/glm-5.2. The process exits 2 without stdout/stderr, so the next goal can debug command/runtime behavior from concrete artifacts instead of missing evidence."
+  },
+  "notes": [
+    "An initial diagnostic run found a Python adapter bug: NcodePierAgent object lacked _diagnostic_command_prefix. This was fixed by making diagnostic prefix static and calling it through NcodeAgent.",
+    "G001 does not claim solving improvement. It restores observability and command evidence required to build the next loop."
+  ]
+}

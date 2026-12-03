@@ -1,0 +1,36 @@
+{
+  "comboKey": "crazyglm_glm52_fairr31_source_only_patch_export",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r31 source-only patch export",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r1_crazyglm_glm52_fairr31_source_only_patch_export_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 1
+      },
+      "successes": 0.0,
+      "validTasks": 1,
+      "wilson95": [
+        0.0,
+        0.7934567085261071
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.7934567085261071
+  ],
+  "profile": "balanced48",
+  "repeat": 1,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 1
+  },
+  "successes": 0.0,
+  "targetTasks": 48,
+  "validTasks": 1
+}

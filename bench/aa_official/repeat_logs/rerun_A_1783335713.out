@@ -1,0 +1,95 @@
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "deepswe", "tasks": ["koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-opus48-retry-1783335713", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opus48-retry-1783335713.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783337414", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783337414.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783338541", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783338541.log"}
+{"event": "run", "combo": "opus48", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-opus48-retry-1783339483", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opus48-retry-1783339483.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opus48",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

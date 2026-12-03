@@ -1,0 +1,168 @@
+{
+  "comboKey": "codex55medium",
+  "comboLabel": "Codex + GPT-5.5 medium",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783055089",
+      "score": 0.7692307692307693,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__hG5JNAQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783055408",
+      "score": 0.9,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__fBDqzJV",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783055617",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__eNvcfxE",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783055910",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__SSRuL6X",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783056110",
+      "score": 0.9090909090909091,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__YVXrB9C",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783056307",
+      "score": 0.8333333333333334,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__pMhAVkN",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783056491",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__QBKCaz8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783056784",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__2edAKDM",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783057113",
+      "score": 0.7,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9dd",
+      "trialId": "task-6905333b74f22949d97ba9dd__mjuSzaB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783057478",
+      "score": 0.7777777777777778,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__7ZQU3Ce",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783057723",
+      "score": 0.9230769230769231,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__JipfeMo",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783058049",
+      "score": 0.5,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__fwm9WRm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783058302",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__jKbKs7g",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783059717",
+      "score": 0.8888888888888888,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__ArsWFC2",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783059904",
+      "score": 0.75,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__h8Tk6AW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r3-codex55medium-retry-1783060100",
+      "score": 0.875,
+      "status": "partial_rubric",
+      "task": "task-6905333b74f22949d97baa23",
+      "trialId": "task-6905333b74f22949d97baa23__X5pNvQN",
+      "validForScore": true
+    }
+  ],
+  "score": 0.8641499125874126,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783055089",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783055408",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783055617",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783055910",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783056110",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783056307",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783056491",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783056784",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783057113",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783057478",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783057723",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783058049",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783058302",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783059717",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783059904",
+    "jobs/aa-sweatlas-balanced48-r3-codex55medium-retry-1783060100"
+  ],
+  "statusCounts": {
+    "partial_rubric": 11,
+    "solved": 5
+  },
+  "successes": 13.826398601398601,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.6272122108032661,
+    0.9600789956920368
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "comboKey": "omo_glm52",
+  "comboLabel": "oh-my-openagent + GLM-5.2",
+  "component": "terminal",
+  "invalidTasks": 1,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784029125663304470-161366",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__nXTFB5a",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784025485359700871-3571869",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__QkB5UJ2",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784025485359700871-3571869",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__hQDNxDd",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784026590178893430-3571869",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__VjPhncN",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784026590178893430-3571869",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__ATgGnoD",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784026590178893430-3571869",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__8M7RzJX",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784040186503119093-2610466",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__jhhNeYq",
+      "validForScore": false
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784040186503119093-2610466",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__xWpM3wf",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784040186503119093-2610466",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__7tZuHYP",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentSetupTimeoutError",
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784029125663304470-161366",
+      "score": 0.0,
+      "status": "agent_exception",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__A8BYjvK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784029125663304470-161366",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__TFaJg7S",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784030157825527948-161366",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "path-tracing",
+      "trialId": "path-tracing__xQWtGfq",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784030157825527948-161366",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__9FrnYit",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784030157825527948-161366",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__kSdRAre",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784041606125374958-2610466",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__oHMTuT2",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-omo_glm52-retry-1784041606125374958-2610466",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__psiVnQC",
+      "validForScore": true
+    }
+  ],
+  "score": 0.26666666666666666,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784025485359700871-3571869",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784026590178893430-3571869",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784029125663304470-161366",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784030157825527948-161366",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784036397514227327-1673993",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784036416830096929-1673993",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784036428526950528-1673993",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784036445405218466-1673993",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784036457862218532-1673993",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784036473654488019-1673993",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784040186503119093-2610466",
+    "jobs/aa-terminal-balanced48-r3-omo_glm52-retry-1784041606125374958-2610466"
+  ],
+  "statusCounts": {
+    "agent_exception": 1,
+    "agent_nonzero_exit": 2,
+    "agent_timeout": 2,
+    "failed_verifier": 6,
+    "harness_error": 1,
+    "solved": 4
+  },
+  "successes": 4.0,
+  "tasksSeen": 16,
+  "validTasks": 15,
+  "wilson95": [
+    0.10897276103182815,
+    0.5195088965768674
+  ]
+}

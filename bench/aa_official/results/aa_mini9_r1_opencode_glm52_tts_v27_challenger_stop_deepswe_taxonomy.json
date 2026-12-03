@@ -1,0 +1,54 @@
+{
+  "comboKey": "opencode_glm52_tts_v27_challenger_stop",
+  "comboLabel": "OpenCode TTS v27 challenger stop + OpenRouter GLM-5.2",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "aa_mini9",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784608234658913208-2132512",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__48Sp2b9",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784610667362031998-2431243",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__gYcMZN6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784612362653301526-2431243",
+      "score": 1.0,
+      "status": "solved",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__UoxgL8H",
+      "validForScore": true
+    }
+  ],
+  "score": 0.3333333333333333,
+  "sourceJobs": [
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784607125821084413-1797182",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784607138947774412-1797182",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784607149997936179-1797182",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784608234658913208-2132512",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784610667362031998-2431243",
+    "jobs/aa-deepswe-aa_mini9-r1-opencode_glm52_tts_v27_challenger_stop-retry-1784612362653301526-2431243"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0614903152761605,
+    0.7923450448735121
+  ]
+}

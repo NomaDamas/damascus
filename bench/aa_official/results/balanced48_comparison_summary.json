@@ -1,0 +1,333 @@
+{
+  "kind": "local-aa-replica-balanced48-comparison",
+  "notes": [
+    "Codex gpt-5.4-mini, gpt-5.5 medium, and gpt-5.5 xhigh have 48-valid-task balanced profiles for repeat 1.",
+    "Claude Sonnet 4.5 has complete Terminal and SWE-Atlas valid attempts but DeepSWE is mostly harness invalid in repeat 1.",
+    "Claude Opus 4.8 remains partial until provider/harness retries complete."
+  ],
+  "officialAAParityClaim": false,
+  "rows": [
+    {
+      "components": {
+        "deepswe": {
+          "invalidTasks": 0,
+          "path": "bench/aa_official/results/deepswe_balanced48_codex_gpt54mini_taxonomy.json",
+          "score": 0.1875,
+          "statusCounts": {
+            "agent_exception": 2,
+            "agent_nonzero_exit": 3,
+            "failed_verifier": 8,
+            "solved": 3
+          },
+          "successes": 3.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.06591478773586765,
+            0.4300935986845823
+          ]
+        },
+        "sweatlas": {
+          "invalidTasks": 0,
+          "path": "bench/aa_official/results/sweatlas_balanced48_codex_gpt54mini_taxonomy.json",
+          "score": 0.4375,
+          "statusCounts": {
+            "agent_exception": 1,
+            "agent_nonzero_exit": 1,
+            "failed_verifier": 7,
+            "solved": 7
+          },
+          "successes": 7.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.2309836333518552,
+            0.6682180439322347
+          ]
+        },
+        "terminal": {
+          "invalidTasks": 0,
+          "path": "bench/aa_official/results/terminal_balanced48_codex_gpt54mini_taxonomy.json",
+          "score": 0.4375,
+          "statusCounts": {
+            "agent_exception": 1,
+            "agent_timeout": 1,
+            "failed_verifier": 7,
+            "solved": 7
+          },
+          "successes": 7.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.2309836333518552,
+            0.6682180439322347
+          ]
+        }
+      },
+      "invalidTasks": 0,
+      "macroScore": 0.3541666666666667,
+      "missing": false,
+      "name": "codex_gpt54mini_balanced48",
+      "officialAAParityClaim": false,
+      "path": "bench/aa_official/results/balanced48_codex_gpt54mini_scorecard.json",
+      "profile": null,
+      "repeatsPresent": null,
+      "repeatsRequested": null,
+      "score": 0.3541666666666667,
+      "statusCounts": {
+        "agent_exception": 4,
+        "agent_nonzero_exit": 4,
+        "agent_timeout": 1,
+        "failed_verifier": 22,
+        "solved": 17
+      },
+      "successes": 17.0,
+      "targetTasks": null,
+      "validTasks": 48,
+      "wilson95": [
+        0.23433457112685735,
+        0.4956120354593591
+      ]
+    },
+    {
+      "components": {
+        "deepswe": {
+          "invalidTasks": 0,
+          "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/deepswe_balanced48_codex_gpt55_medium_taxonomy.json",
+          "score": 0.625,
+          "statusCounts": {
+            "failed_verifier": 6,
+            "solved": 10
+          },
+          "successes": 10.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.3864064709793481,
+            0.815190174452472
+          ]
+        },
+        "sweatlas": {
+          "invalidTasks": 0,
+          "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/sweatlas_balanced48_codex_gpt55_medium_taxonomy.json",
+          "score": 0.5,
+          "statusCounts": {
+            "failed_verifier": 8,
+            "solved": 8
+          },
+          "successes": 8.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.2799923761135083,
+            0.7200076238864916
+          ]
+        },
+        "terminal": {
+          "invalidTasks": 0,
+          "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/terminal_quick_codex_gpt55_medium_taxonomy.json",
+          "score": 0.75,
+          "statusCounts": {
+            "failed_verifier": 4,
+            "solved": 12
+          },
+          "successes": 12.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.5050123107060135,
+            0.8981809801576265
+          ]
+        }
+      },
+      "invalidTasks": 0,
+      "macroScore": 0.625,
+      "missing": false,
+      "name": "codex_gpt55_medium_balanced48",
+      "officialAAParityClaim": false,
+      "path": "bench/aa_official/results/balanced48_codex_gpt55_medium_scorecard.json",
+      "profile": null,
+      "repeatsPresent": null,
+      "repeatsRequested": null,
+      "score": 0.625,
+      "statusCounts": {
+        "failed_verifier": 18,
+        "solved": 30
+      },
+      "successes": 30.0,
+      "targetTasks": null,
+      "validTasks": 48,
+      "wilson95": [
+        0.48362506125249566,
+        0.7478492759593187
+      ]
+    },
+    {
+      "components": {
+        "deepswe": {
+          "invalidTasks": 0,
+          "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/deepswe_balanced48_codex_gpt55_xhigh_taxonomy.json",
+          "score": 0.625,
+          "statusCounts": {
+            "failed_verifier": 6,
+            "solved": 10
+          },
+          "successes": 10.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.3864064709793481,
+            0.815190174452472
+          ]
+        },
+        "sweatlas": {
+          "invalidTasks": 0,
+          "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/sweatlas_balanced48_codex_gpt55_xhigh_taxonomy.json",
+          "score": 0.5625,
+          "statusCounts": {
+            "failed_verifier": 7,
+            "solved": 9
+          },
+          "successes": 9.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.33178195606776517,
+            0.7690163666481448
+          ]
+        },
+        "terminal": {
+          "invalidTasks": 0,
+          "path": "/home/cheol/projects/onpremis_coding_agent/bench/aa_official/results/terminal_quick_codex_gpt55_xhigh_taxonomy.json",
+          "score": 0.75,
+          "statusCounts": {
+            "agent_nonzero_exit": 1,
+            "failed_verifier": 3,
+            "solved": 12
+          },
+          "successes": 12.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.5050123107060135,
+            0.8981809801576265
+          ]
+        }
+      },
+      "invalidTasks": 0,
+      "macroScore": 0.6458333333333334,
+      "missing": false,
+      "name": "codex_gpt55_xhigh_balanced48",
+      "officialAAParityClaim": false,
+      "path": "bench/aa_official/results/balanced48_codex_gpt55_xhigh_scorecard.json",
+      "profile": null,
+      "repeatsPresent": null,
+      "repeatsRequested": null,
+      "score": 0.6458333333333334,
+      "statusCounts": {
+        "agent_nonzero_exit": 1,
+        "failed_verifier": 16,
+        "solved": 31
+      },
+      "successes": 31.0,
+      "targetTasks": null,
+      "validTasks": 48,
+      "wilson95": [
+        0.5043879645406409,
+        0.7656654288731427
+      ]
+    },
+    {
+      "components": {
+        "deepswe": {
+          "invalidTasks": 14,
+          "path": "bench/aa_official/results/deepswe_balanced48_claude_sonnet45_taxonomy.json",
+          "score": 0.0,
+          "statusCounts": {
+            "failed_verifier": 2,
+            "harness_error": 14
+          },
+          "successes": 0.0,
+          "validTasks": 2,
+          "wilson95": [
+            0.0,
+            0.6576280471103807
+          ]
+        },
+        "sweatlas": {
+          "invalidTasks": 0,
+          "path": "bench/aa_official/results/sweatlas_balanced48_claude_sonnet45_taxonomy.json",
+          "score": 0.0625,
+          "statusCounts": {
+            "agent_nonzero_exit": 11,
+            "failed_verifier": 4,
+            "solved": 1
+          },
+          "successes": 1.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.01111905730833121,
+            0.2832926836802987
+          ]
+        },
+        "terminal": {
+          "invalidTasks": 0,
+          "path": "bench/aa_official/results/terminal_balanced48_claude_sonnet45_taxonomy.json",
+          "score": 0.25,
+          "statusCounts": {
+            "agent_nonzero_exit": 2,
+            "agent_timeout": 1,
+            "failed_verifier": 9,
+            "solved": 4
+          },
+          "successes": 4.0,
+          "validTasks": 16,
+          "wilson95": [
+            0.10181901984237346,
+            0.49498768929398645
+          ]
+        }
+      },
+      "invalidTasks": 14,
+      "macroScore": 0.10416666666666667,
+      "missing": false,
+      "name": "claude_sonnet45_balanced48_partial",
+      "officialAAParityClaim": false,
+      "path": "bench/aa_official/results/balanced48_claude_sonnet45_scorecard.json",
+      "profile": null,
+      "repeatsPresent": null,
+      "repeatsRequested": null,
+      "score": 0.14705882352941177,
+      "statusCounts": {
+        "agent_nonzero_exit": 13,
+        "agent_timeout": 1,
+        "failed_verifier": 15,
+        "harness_error": 14,
+        "solved": 5
+      },
+      "successes": 5.0,
+      "targetTasks": null,
+      "validTasks": 34,
+      "wilson95": [
+        0.06449346382626417,
+        0.30128388174051957
+      ]
+    },
+    {
+      "components": null,
+      "invalidTasks": 0,
+      "macroScore": null,
+      "missing": false,
+      "name": "claude_opus48_terminal_partial",
+      "officialAAParityClaim": false,
+      "path": "bench/aa_official/results/terminal_quick_claude_opus48_partial_taxonomy.json",
+      "profile": null,
+      "repeatsPresent": null,
+      "repeatsRequested": null,
+      "score": 0.25,
+      "statusCounts": {
+        "agent_nonzero_exit": 3,
+        "solved": 1
+      },
+      "successes": 1.0,
+      "targetTasks": null,
+      "validTasks": 4,
+      "wilson95": [
+        0.045586062644636216,
+        0.6993639475573634
+      ]
+    }
+  ],
+  "scoringPolicy": "solved / valid benchmark attempts; provider/auth/harness/monitor operational invalids excluded and retried or disclosed"
+}

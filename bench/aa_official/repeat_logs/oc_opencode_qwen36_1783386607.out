@@ -1,0 +1,113 @@
+{"event": "run", "combo": "opencode_qwen36", "repeat": 1, "component": "deepswe", "tasks": ["updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r1-opencode_qwen36-retry-1783386607", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r1-opencode_qwen36-retry-1783386607.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783387764", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783387764.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783395279", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783395279.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "deepswe", "tasks": ["updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783400155", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783400155.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "deepswe", "tasks": ["updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783402337", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_qwen36-retry-1783402337.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r2-opencode_qwen36-retry-1783402894", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opencode_qwen36-retry-1783402894.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r2-opencode_qwen36-retry-1783405213", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opencode_qwen36-retry-1783405213.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r2-opencode_qwen36-retry-1783407470", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opencode_qwen36-retry-1783407470.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "terminal", "tasks": ["build-pov-ray", "chess-best-move", "compile-compcert", "dna-insert", "feal-differential-cryptanalysis", "headless-terminal"], "jobName": "aa-terminal-balanced48-r3-opencode_qwen36-retry-1783408349", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_qwen36-retry-1783408349.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "terminal", "tasks": ["install-windows-3.11", "llm-inference-batching-scheduler", "log-summary-date-ranges", "mteb-leaderboard", "overfull-hbox", "path-tracing"], "jobName": "aa-terminal-balanced48-r3-opencode_qwen36-retry-1783412175", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_qwen36-retry-1783412175.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "terminal", "tasks": ["path-tracing-reverse", "regex-chess", "sam-cell-seg", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r3-opencode_qwen36-retry-1783415463", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_qwen36-retry-1783415463.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783417687.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783429134.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783441617", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783441617.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "deepswe", "tasks": ["drizzle-orm-window-function-builders", "gql-incremental-graphql-delivery", "updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783449937", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783449937.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "deepswe", "tasks": ["updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783453903", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_qwen36-retry-1783453903.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783454687", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783454687.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783457223", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783457223.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783459662", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783459662.log"}
+{"event": "run", "combo": "opencode_qwen36", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9b3"], "jobName": "aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783460059", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_qwen36-retry-1783460059.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 1,
+      "missingValidTasks": [
+        "updo-policy-alerting"
+      ],
+      "repeat": 2,
+      "validTasks": 15
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_qwen36",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

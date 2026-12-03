@@ -1,0 +1,24 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-terminal-aa_mini9-r6-munocode_glm52-build-pov-ray",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__hPAjM6q",
+      "validForScore": true
+    }
+  ],
+  "score": 1.0,
+  "statusCounts": {
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 1,
+  "validTasks": 1,
+  "wilson95": [
+    0.20654329147389294,
+    1.0
+  ]
+}

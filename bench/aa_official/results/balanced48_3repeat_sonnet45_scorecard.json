@@ -1,0 +1,100 @@
+{
+  "agentHarness": "claude-code",
+  "codexEffort": null,
+  "comboKey": "sonnet45",
+  "comboLabel": "Claude Code + Sonnet 4.5",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_sonnet45_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_sonnet45_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_sonnet45_deepswe_taxonomy.json"
+      ],
+      "score": 0.041666666666666664,
+      "statusCounts": {
+        "agent_nonzero_exit": 7,
+        "failed_verifier": 39,
+        "solved": 2
+      },
+      "successes": 2.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.011501652078965613,
+        0.13975911147771472
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_sonnet45_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_sonnet45_sweatlas_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_sonnet45_sweatlas_taxonomy.json"
+      ],
+      "score": 0.6989756771006771,
+      "statusCounts": {
+        "partial_rubric": 41,
+        "solved": 7
+      },
+      "successes": 33.5508325008325,
+      "validTasks": 48,
+      "wilson95": [
+        0.5584962318358659,
+        0.8099658719893439
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_sonnet45_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_sonnet45_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_sonnet45_terminal_taxonomy.json"
+      ],
+      "score": 0.2708333333333333,
+      "statusCounts": {
+        "agent_exception": 2,
+        "failed_verifier": 33,
+        "solved": 13
+      },
+      "successes": 13.0,
+      "validTasks": 48,
+      "wilson95": [
+        0.16565803561632889,
+        0.40997234616201117
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.337158559033559,
+  "microScore": 0.337158559033559,
+  "microWilson95": [
+    0.26506820442531887,
+    0.4177116423949604
+  ],
+  "model": "claude-sonnet-4-5",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_sonnet45_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_sonnet45_scorecard.json",
+    "bench/aa_official/results/balanced48_r3_sonnet45_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2,
+    3
+  ],
+  "repeatsRequested": 3,
+  "score": 0.337158559033559,
+  "statusCounts": {
+    "agent_exception": 2,
+    "agent_nonzero_exit": 7,
+    "failed_verifier": 72,
+    "partial_rubric": 41,
+    "solved": 22
+  },
+  "successes": 48.5508325008325,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 144
+}

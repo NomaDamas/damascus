@@ -1,0 +1,88 @@
+{
+  "agentHarness": "ncode",
+  "codexEffort": "max",
+  "comboKey": "ncode_glm52_fixed",
+  "comboLabel": "n-code + GLM-5.2 fixed OpenRouter reasoning output",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_ncode_glm52_fixed_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_ncode_glm52_fixed_deepswe_taxonomy.json",
+        "bench/aa_official/results/balanced48_r3_ncode_glm52_fixed_deepswe_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 24
+      },
+      "successes": 0.0,
+      "validTasks": 24,
+      "wilson95": [
+        0.0,
+        0.13798057582897535
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_ncode_glm52_fixed_sweatlas_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 16
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": [
+        "bench/aa_official/results/balanced48_r1_ncode_glm52_fixed_terminal_taxonomy.json",
+        "bench/aa_official/results/balanced48_r2_ncode_glm52_fixed_terminal_taxonomy.json"
+      ],
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 20
+      },
+      "successes": 0.0,
+      "validTasks": 20,
+      "wilson95": [
+        0.0,
+        0.1611301254949332
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    0.0,
+    0.06017393047793289
+  ],
+  "model": "openrouter/z-ai/glm-5.2",
+  "officialAAParityClaim": false,
+  "profile": "balanced48",
+  "repeatScorecards": [
+    "bench/aa_official/results/balanced48_r1_ncode_glm52_fixed_scorecard.json",
+    "bench/aa_official/results/balanced48_r2_ncode_glm52_fixed_scorecard.json",
+    "bench/aa_official/results/balanced48_r3_ncode_glm52_fixed_scorecard.json"
+  ],
+  "repeatsPresent": [
+    1,
+    2,
+    3
+  ],
+  "repeatsRequested": 3,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 60
+  },
+  "successes": 0.0,
+  "targetTasks": 144,
+  "targetTasksPerRepeat": 48,
+  "validTasks": 60
+}

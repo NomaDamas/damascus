@@ -1,0 +1,120 @@
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "terminal", "tasks": ["build-pov-ray", "chess-best-move", "compile-compcert", "dna-insert", "feal-differential-cryptanalysis", "headless-terminal"], "jobName": "aa-terminal-balanced48-r1-opencode_nemotron-retry-1783354993", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r1-opencode_nemotron-retry-1783354993.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "terminal", "tasks": ["install-windows-3.11", "llm-inference-batching-scheduler", "log-summary-date-ranges", "mteb-leaderboard", "overfull-hbox", "path-tracing"], "jobName": "aa-terminal-balanced48-r1-opencode_nemotron-retry-1783357279", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r1-opencode_nemotron-retry-1783357279.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "terminal", "tasks": ["path-tracing-reverse", "regex-chess", "sam-cell-seg", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r1-opencode_nemotron-retry-1783359516", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r1-opencode_nemotron-retry-1783359516.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783361380", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783361380.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783363434", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783363434.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783366929", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783366929.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "deepswe", "tasks": ["dateutil-rfc5545-timezone-interop"], "jobName": "aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783368396", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r1-opencode_nemotron-retry-1783368396.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r1-opencode_nemotron-retry-1783368456", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r1-opencode_nemotron-retry-1783368456.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r1-opencode_nemotron-retry-1783370442", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r1-opencode_nemotron-retry-1783370442.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 1, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r1-opencode_nemotron-retry-1783370908", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r1-opencode_nemotron-retry-1783370908.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "terminal", "tasks": ["build-pov-ray", "chess-best-move", "compile-compcert", "dna-insert", "feal-differential-cryptanalysis", "headless-terminal"], "jobName": "aa-terminal-balanced48-r2-opencode_nemotron-retry-1783371101", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r2-opencode_nemotron-retry-1783371101.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "terminal", "tasks": ["install-windows-3.11", "llm-inference-batching-scheduler", "log-summary-date-ranges", "mteb-leaderboard", "overfull-hbox", "path-tracing"], "jobName": "aa-terminal-balanced48-r2-opencode_nemotron-retry-1783372573", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r2-opencode_nemotron-retry-1783372573.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "terminal", "tasks": ["path-tracing-reverse", "regex-chess", "sam-cell-seg", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r2-opencode_nemotron-retry-1783374603", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r2-opencode_nemotron-retry-1783374603.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783376186", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783376186.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783380526", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783380526.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783388295", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783388295.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "deepswe", "tasks": ["arcane-drift-detection-baselines"], "jobName": "aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783401588", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r2-opencode_nemotron-retry-1783401588.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r2-opencode_nemotron-retry-1783407133", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opencode_nemotron-retry-1783407133.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r2-opencode_nemotron-retry-1783411197", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opencode_nemotron-retry-1783411197.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 2, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r2-opencode_nemotron-retry-1783412632", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r2-opencode_nemotron-retry-1783412632.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "terminal", "tasks": ["build-pov-ray", "chess-best-move", "compile-compcert", "dna-insert", "feal-differential-cryptanalysis", "headless-terminal"], "jobName": "aa-terminal-balanced48-r3-opencode_nemotron-retry-1783413741", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_nemotron-retry-1783413741.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "terminal", "tasks": ["install-windows-3.11", "llm-inference-batching-scheduler", "log-summary-date-ranges", "mteb-leaderboard", "overfull-hbox", "path-tracing"], "jobName": "aa-terminal-balanced48-r3-opencode_nemotron-retry-1783415789", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_nemotron-retry-1783415789.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "terminal", "tasks": ["path-tracing-reverse", "regex-chess", "sam-cell-seg", "torch-pipeline-parallelism"], "jobName": "aa-terminal-balanced48-r3-opencode_nemotron-retry-1783419077", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-opencode_nemotron-retry-1783419077.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783454154.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783455739.log"}
+{"event": "run", "combo": "opencode_nemotron", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-opencode_nemotron-retry-1783457842.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "opencode_nemotron",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

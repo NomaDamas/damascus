@@ -1,0 +1,40 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-sweatlas-aa_mini9-r7-munocode_glm52-task-6905333b74f22949d97ba9a9",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__LVKDbBY",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-aa_mini9-r7-munocode_glm52-task-6905333b74f22949d97baa15",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__GosZwGY",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-aa_mini9-r7-munocode_glm52-task-6905333b74f22949d97baa22",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__jMWjKsd",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 3
+  },
+  "successes": 0.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0,
+    0.5615060804490177
+  ]
+}

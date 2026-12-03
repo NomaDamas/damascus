@@ -1,0 +1,27 @@
+{
+  "action_counts": {
+    "bash": 8,
+    "model_call": 1,
+    "parse_error": 3
+  },
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.054472869,
+  "error": "send Crazy GLM provider HTTP request",
+  "error_chain": [
+    "send Crazy GLM provider HTTP request",
+    "error sending request for url (http://172.17.0.1:34295/chat/completions)",
+    "operation timed out"
+  ],
+  "harness": "crazy-glm-agent-loop",
+  "max_steps": 12,
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "model-call-error",
+  "steps": 12,
+  "tokens": 29019,
+  "tool_action_count": 8,
+  "verification_passed": null,
+  "wall_seconds": 600
+}

@@ -1,0 +1,149 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__CiWeXLk",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__EtE4ADu",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__bs5fDq3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__6GHQsCx",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__MQEeDGz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__fVqXfGy",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__CTFni35",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__WN4Eycb",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__sjMmkpb",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "ValueError",
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "agent_exception",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__dpgEJcX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__VdkroVm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing",
+      "trialId": "path-tracing__vEB2CVV",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__Fk9LTep",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "regex-chess",
+      "trialId": "regex-chess__c8dFyGt",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__xBf52xK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-codex-gpt-5.4-mini-bounded2-codex54_terminal",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__M7tTkaq",
+      "validForScore": true
+    }
+  ],
+  "score": 0.4375,
+  "statusCounts": {
+    "agent_exception": 1,
+    "agent_timeout": 1,
+    "failed_verifier": 7,
+    "solved": 7
+  },
+  "successes": 7.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.2309836333518552,
+    0.6682180439322347
+  ]
+}

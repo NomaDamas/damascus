@@ -1,0 +1,110 @@
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "terminal", "tasks": ["path-tracing-reverse", "regex-chess", "sam-cell-seg"], "jobName": "aa-terminal-balanced48-r3-sonnet45-retry-1783210019", "log": "bench/aa_official/repeat_logs/aa-terminal-balanced48-r3-sonnet45-retry-1783210019.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "deepswe", "tasks": ["anko-default-function-arguments", "arcane-drift-detection-baselines", "bandit-incremental-cache-control", "clack-async-autocomplete-options", "dateutil-rfc5545-timezone-interop", "drizzle-orm-window-function-builders"], "jobName": "aa-deepswe-balanced48-r3-sonnet45-retry-1783210451", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-sonnet45-retry-1783210451.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "deepswe", "tasks": ["eicrud-keyset-pagination-cursor", "gql-incremental-graphql-delivery", "httpx-deterministic-cookie-store", "ipython-session-bundle-replay", "kea-atomic-signal-selectors", "koota-composite-trait-aspects"], "jobName": "aa-deepswe-balanced48-r3-sonnet45-retry-1783211974", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-sonnet45-retry-1783211974.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "deepswe", "tasks": ["meriyah-explicit-resource-declarations", "returns-validated-error-accumulation", "updo-policy-alerting", "wazero-multi-module-snapshots"], "jobName": "aa-deepswe-balanced48-r3-sonnet45-retry-1783213367", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-sonnet45-retry-1783213367.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "deepswe", "tasks": ["updo-policy-alerting"], "jobName": "aa-deepswe-balanced48-r3-sonnet45-retry-1783214650", "log": "bench/aa_official/repeat_logs/aa-deepswe-balanced48-r3-sonnet45-retry-1783214650.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9a5", "task-6905333b74f22949d97ba9a9", "task-6905333b74f22949d97ba9ac", "task-6905333b74f22949d97ba9b3", "task-6905333b74f22949d97ba9bf", "task-6905333b74f22949d97ba9cd"], "jobName": "aa-sweatlas-balanced48-r3-sonnet45-retry-1783215222", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-sonnet45-retry-1783215222.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9dd", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97ba9fc"], "jobName": "aa-sweatlas-balanced48-r3-sonnet45-retry-1783216105", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-sonnet45-retry-1783216105.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15", "task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-sonnet45-retry-1783216664", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-sonnet45-retry-1783216664.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97ba9ce", "task-6905333b74f22949d97ba9d0", "task-6905333b74f22949d97ba9eb", "task-6905333b74f22949d97ba9f1", "task-6905333b74f22949d97baa04", "task-6905333b74f22949d97baa15"], "jobName": "aa-sweatlas-balanced48-r3-sonnet45-retry-1783216776", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-sonnet45-retry-1783216776.log"}
+{"event": "run", "combo": "sonnet45", "repeat": 3, "component": "sweatlas", "tasks": ["task-6905333b74f22949d97baa22", "task-6905333b74f22949d97baa23"], "jobName": "aa-sweatlas-balanced48-r3-sonnet45-retry-1783217004", "log": "bench/aa_official/repeat_logs/aa-sweatlas-balanced48-r3-sonnet45-retry-1783217004.log"}
+{
+  "profile": "balanced48",
+  "rows": [
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 1,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 2,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": true,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [],
+      "repeat": 3,
+      "validTasks": 16
+    },
+    {
+      "comboKey": "sonnet45",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 8,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9ce",
+        "task-6905333b74f22949d97ba9d0",
+        "task-6905333b74f22949d97ba9eb",
+        "task-6905333b74f22949d97ba9f1",
+        "task-6905333b74f22949d97baa04",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22",
+        "task-6905333b74f22949d97baa23"
+      ],
+      "repeat": 3,
+      "validTasks": 8
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

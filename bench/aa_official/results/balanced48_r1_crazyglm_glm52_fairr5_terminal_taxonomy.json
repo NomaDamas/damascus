@@ -1,0 +1,73 @@
+{
+  "comboKey": "crazyglm_glm52_fairr5",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r5 deferred write/edit post-change checks",
+  "component": "terminal",
+  "invalidTasks": 5,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572636747490941-2632898",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "dna-insert",
+      "trialId": "dna-insert__xW7jADL",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572647194144298-2632898",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__oFfBe3W",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572656806737043-2632898",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__jC2Ai8B",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572665490035676-2632898",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__GojCCCw",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572675273019694-2632898",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__WCBXhWA",
+      "validForScore": false
+    }
+  ],
+  "score": null,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572636747490941-2632898",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572647194144298-2632898",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572656806737043-2632898",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572665490035676-2632898",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr5-retry-1783572675273019694-2632898"
+  ],
+  "statusCounts": {
+    "harness_error": 5
+  },
+  "successes": 0,
+  "tasksSeen": 5,
+  "validTasks": 0,
+  "wilson95": [
+    0.0,
+    1.0
+  ]
+}

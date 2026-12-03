@@ -1,0 +1,42 @@
+{
+  "comboKey": "crazyglm_glm52_plainr3",
+  "comboLabel": "Crazy GLM + GLM-5.2 plain response-format rerun r3 240s turns",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_plainr3-retry-1783557761",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__yuYziNu",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_plainr3-retry-1783557530",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__JxTK6dV",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_plainr3-retry-1783557530",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_plainr3-retry-1783557761"
+  ],
+  "statusCounts": {
+    "failed_verifier": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "comboKey": "opencode_nemotron",
+  "comboLabel": "opencode + Nemotron-3-Ultra-550B",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_opencode_nemotron_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "agent_nonzero_exit": 1,
+        "agent_timeout": 3,
+        "failed_verifier": 12
+      },
+      "successes": 0.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.0,
+        0.19361341827271994
+      ]
+    },
+    "sweatlas": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_opencode_nemotron_sweatlas_taxonomy.json",
+      "score": 0.0918214240824535,
+      "statusCounts": {
+        "agent_nonzero_exit": 4,
+        "failed_verifier": 8,
+        "partial_rubric": 4
+      },
+      "successes": 1.469142785319256,
+      "validTasks": 16,
+      "wilson95": [
+        0.021213946244897863,
+        0.32048660061818335
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_opencode_nemotron_terminal_taxonomy.json",
+      "score": 0.1875,
+      "statusCounts": {
+        "agent_timeout": 2,
+        "failed_verifier": 11,
+        "solved": 3
+      },
+      "successes": 3.0,
+      "validTasks": 16,
+      "wilson95": [
+        0.06591478773586765,
+        0.4300935986845823
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.09310714136081784,
+  "microScore": 0.09310714136081784,
+  "microWilson95": [
+    0.0386054043567175,
+    0.20791255748548088
+  ],
+  "profile": "balanced48",
+  "repeat": 2,
+  "score": 0.09310714136081784,
+  "statusCounts": {
+    "agent_nonzero_exit": 5,
+    "agent_timeout": 5,
+    "failed_verifier": 31,
+    "partial_rubric": 4,
+    "solved": 3
+  },
+  "successes": 4.4691427853192565,
+  "targetTasks": 48,
+  "validTasks": 48
+}

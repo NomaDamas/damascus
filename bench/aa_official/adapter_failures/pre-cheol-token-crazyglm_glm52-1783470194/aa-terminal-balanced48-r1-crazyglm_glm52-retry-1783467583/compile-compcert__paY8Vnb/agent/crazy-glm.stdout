@@ -1,0 +1,19 @@
+{
+  "action_counts": {
+    "bash": 11,
+    "parse_error": 1
+  },
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.047893899239999996,
+  "harness": "crazy-glm-agent-loop",
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "max-steps-reached",
+  "steps": 12,
+  "tokens": 34031,
+  "tool_action_count": 11,
+  "verification_passed": null,
+  "wall_seconds": 284
+}

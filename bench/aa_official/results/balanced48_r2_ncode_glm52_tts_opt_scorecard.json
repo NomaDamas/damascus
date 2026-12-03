@@ -1,0 +1,50 @@
+{
+  "comboKey": "ncode_glm52_tts_opt",
+  "comboLabel": "n-code + GLM-5.2 optimized TTS harness",
+  "components": {
+    "deepswe": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_ncode_glm52_tts_opt_deepswe_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 10
+      },
+      "successes": 0.0,
+      "validTasks": 10,
+      "wilson95": [
+        0.0,
+        0.2775401687666165
+      ]
+    },
+    "terminal": {
+      "invalidTasks": 0,
+      "path": "bench/aa_official/results/balanced48_r2_ncode_glm52_tts_opt_terminal_taxonomy.json",
+      "score": 0.0,
+      "statusCounts": {
+        "failed_verifier": 1
+      },
+      "successes": 0.0,
+      "validTasks": 1,
+      "wilson95": [
+        0.0,
+        0.7934567085261071
+      ]
+    }
+  },
+  "invalidTasks": 0,
+  "macroScore": 0.0,
+  "microScore": 0.0,
+  "microWilson95": [
+    2.7755575615628914e-17,
+    0.2588400172488141
+  ],
+  "profile": "balanced48",
+  "repeat": 2,
+  "score": 0.0,
+  "statusCounts": {
+    "failed_verifier": 11
+  },
+  "successes": 0.0,
+  "targetTasks": 48,
+  "validTasks": 11
+}

@@ -1,0 +1,186 @@
+{
+  "comboKey": "omo_glm52",
+  "comboLabel": "oh-my-openagent + GLM-5.2",
+  "component": "deepswe",
+  "invalidTasks": 16,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040847911925516-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__mhPEmuA",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040847911925516-2610472",
+      "score": 0.0,
+      "status": "provider_limit",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__cBSLRMz",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040847911925516-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__spvhSdb",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040864767817964-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__KLGBaAV",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040864767817964-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__Le2UBLS",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040864767817964-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__p2h29Sg",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040881173987783-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__a8UoBUG",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040881173987783-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__CH7zL4Y",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040881173987783-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__LKNpKgN",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040899200613059-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__jBXN6un",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040899200613059-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__FyYtkFF",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040899200613059-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__tVL44Pt",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040917195440474-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__vUXHQfA",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040917195440474-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__Zchy7og",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040917195440474-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__JNGoVEK",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-deepswe-balanced48-r3-omo_glm52-retry-1784040932904500072-2610472",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__gqLPpcA",
+      "validForScore": false
+    }
+  ],
+  "score": null,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040648179988077-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040664712940919-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040680969493663-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040699103958868-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040717400894776-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040733709510030-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040747001942460-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040763176188331-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040780146550314-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040799996032698-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040817863108518-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040834143734509-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040847911925516-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040864767817964-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040881173987783-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040899200613059-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040917195440474-2610472",
+    "jobs/aa-deepswe-balanced48-r3-omo_glm52-retry-1784040932904500072-2610472"
+  ],
+  "statusCounts": {
+    "harness_error": 15,
+    "provider_limit": 1
+  },
+  "successes": 0,
+  "tasksSeen": 16,
+  "validTasks": 0,
+  "wilson95": [
+    0.0,
+    1.0
+  ]
+}

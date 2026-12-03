@@ -1,0 +1,163 @@
+{
+  "profile": "aa_small27",
+  "rows": [
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "build-pov-ray",
+        "path-tracing-reverse",
+        "sam-cell-seg"
+      ],
+      "repeat": 1,
+      "validTasks": 6
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "returns-validated-error-accumulation"
+      ],
+      "repeat": 1,
+      "validTasks": 6
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22"
+      ],
+      "repeat": 1,
+      "validTasks": 6
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "build-pov-ray",
+        "dna-insert",
+        "feal-differential-cryptanalysis",
+        "headless-terminal",
+        "log-summary-date-ranges",
+        "path-tracing",
+        "path-tracing-reverse",
+        "regex-chess",
+        "sam-cell-seg"
+      ],
+      "repeat": 2,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "arcane-drift-detection-baselines",
+        "clack-async-autocomplete-options",
+        "dateutil-rfc5545-timezone-interop",
+        "eicrud-keyset-pagination-cursor",
+        "httpx-deterministic-cookie-store",
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "meriyah-explicit-resource-declarations",
+        "returns-validated-error-accumulation"
+      ],
+      "repeat": 2,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97ba9b3",
+        "task-6905333b74f22949d97ba9bf",
+        "task-6905333b74f22949d97ba9cd",
+        "task-6905333b74f22949d97ba9ce",
+        "task-6905333b74f22949d97ba9fc",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22",
+        "task-6905333b74f22949d97baa23"
+      ],
+      "repeat": 2,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "terminal",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "build-pov-ray",
+        "dna-insert",
+        "feal-differential-cryptanalysis",
+        "headless-terminal",
+        "log-summary-date-ranges",
+        "path-tracing",
+        "path-tracing-reverse",
+        "regex-chess",
+        "sam-cell-seg"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "deepswe",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "arcane-drift-detection-baselines",
+        "clack-async-autocomplete-options",
+        "dateutil-rfc5545-timezone-interop",
+        "eicrud-keyset-pagination-cursor",
+        "httpx-deterministic-cookie-store",
+        "ipython-session-bundle-replay",
+        "kea-atomic-signal-selectors",
+        "meriyah-explicit-resource-declarations",
+        "returns-validated-error-accumulation"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    },
+    {
+      "comboKey": "opencode_glm52_tts_v21_fresh",
+      "complete": false,
+      "component": "sweatlas",
+      "invalidTasks": 0,
+      "missingValidTasks": [
+        "task-6905333b74f22949d97ba9a9",
+        "task-6905333b74f22949d97ba9b3",
+        "task-6905333b74f22949d97ba9bf",
+        "task-6905333b74f22949d97ba9cd",
+        "task-6905333b74f22949d97ba9ce",
+        "task-6905333b74f22949d97ba9fc",
+        "task-6905333b74f22949d97baa15",
+        "task-6905333b74f22949d97baa22",
+        "task-6905333b74f22949d97baa23"
+      ],
+      "repeat": 3,
+      "validTasks": 0
+    }
+  ],
+  "targetRepeats": [
+    1,
+    2,
+    3
+  ]
+}

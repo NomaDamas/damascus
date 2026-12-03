@@ -1,0 +1,158 @@
+{
+  "comboKey": "fable",
+  "comboLabel": "Claude Code + fable",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783209832",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__YXoT4Fe",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783209832",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__3sAe8z6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783536748",
+      "score": 1.0,
+      "status": "solved",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__q28gf9h",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783209832",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__TcPigZ3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783209832",
+      "score": 1.0,
+      "status": "solved",
+      "task": "feal-differential-cryptanalysis",
+      "trialId": "feal-differential-cryptanalysis__859FcaX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783209832",
+      "score": 1.0,
+      "status": "solved",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__D5oVshe",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783224337",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "install-windows-3.11",
+      "trialId": "install-windows-3.11__D6Bk2Tv",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783224337",
+      "score": 1.0,
+      "status": "solved",
+      "task": "llm-inference-batching-scheduler",
+      "trialId": "llm-inference-batching-scheduler__eS8Nbri",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783210481",
+      "score": 1.0,
+      "status": "solved",
+      "task": "log-summary-date-ranges",
+      "trialId": "log-summary-date-ranges__Q8Sg87g",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783224337",
+      "score": 1.0,
+      "status": "solved",
+      "task": "mteb-leaderboard",
+      "trialId": "mteb-leaderboard__cvsCuuP",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783210481",
+      "score": 1.0,
+      "status": "solved",
+      "task": "overfull-hbox",
+      "trialId": "overfull-hbox__ZNv6zA2",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783536748",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing",
+      "trialId": "path-tracing__4t4HRAR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783536748",
+      "score": 1.0,
+      "status": "solved",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__RnXRRQp",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783536748",
+      "score": 1.0,
+      "status": "solved",
+      "task": "regex-chess",
+      "trialId": "regex-chess__ciCMyUv",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783226170",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__o9bPz9C",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r1-fable-retry-1783226170",
+      "score": 1.0,
+      "status": "solved",
+      "task": "torch-pipeline-parallelism",
+      "trialId": "torch-pipeline-parallelism__xTAcbwS",
+      "validForScore": true
+    }
+  ],
+  "score": 0.75,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-fable-retry-1783209832",
+    "jobs/aa-terminal-balanced48-r1-fable-retry-1783210481",
+    "jobs/aa-terminal-balanced48-r1-fable-retry-1783210950",
+    "jobs/aa-terminal-balanced48-r1-fable-retry-1783224337",
+    "jobs/aa-terminal-balanced48-r1-fable-retry-1783226170",
+    "jobs/aa-terminal-balanced48-r1-fable-retry-1783536748"
+  ],
+  "statusCounts": {
+    "failed_verifier": 4,
+    "solved": 12
+  },
+  "successes": 12.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.5050123107060135,
+    0.8981809801576265
+  ]
+}

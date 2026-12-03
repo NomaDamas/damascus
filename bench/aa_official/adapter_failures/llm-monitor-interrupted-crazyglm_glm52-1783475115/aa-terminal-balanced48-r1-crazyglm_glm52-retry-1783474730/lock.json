@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "created_at": "2026-07-08T01:38:51.479073Z",
+    "harbor": {
+        "version": "0.16.1",
+        "is_editable": false
+    },
+    "invocation": [
+        "/home/cheol/.local/bin/harbor",
+        "run",
+        "--dataset",
+        "terminal-bench@2.0",
+        "--agent-import-path",
+        "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+        "--model",
+        "z-ai/glm-5.2",
+        "--n-concurrent",
+        "4",
+        "--job-name",
+        "aa-terminal-balanced48-r1-crazyglm_glm52-retry-1783474730",
+        "--yes",
+        "--include-task-name",
+        "llm-inference-batching-scheduler",
+        "--agent-timeout-multiplier",
+        "1.0"
+    ],
+    "n_concurrent_trials": 4,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "ApiUsageLimitError",
+            "AgentTimeoutError",
+            "RewardFileNotFoundError",
+            "RewardFileEmptyError",
+            "VerifierOutputParseError",
+            "VerifierTimeoutError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "task": {
+                "name": "llm-inference-batching-scheduler",
+                "type": "git",
+                "digest": "sha256:8431edee8deaaf215f2ad53ad3384a50337f67a55bed2255315ac34e535f3932",
+                "source": "terminal-bench",
+                "path": "llm-inference-batching-scheduler",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        }
+    ]
+}

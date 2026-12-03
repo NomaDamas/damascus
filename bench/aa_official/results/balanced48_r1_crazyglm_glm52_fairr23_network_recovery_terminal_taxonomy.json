@@ -1,0 +1,43 @@
+{
+  "comboKey": "crazyglm_glm52_fairr23_network_recovery",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r23 network rejection recovery",
+  "component": "terminal",
+  "invalidTasks": 2,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr23_network_recovery-retry-1783629953353495712-453052",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__6ZCbdRx",
+      "validForScore": false
+    },
+    {
+      "exceptionType": "RuntimeError",
+      "job": "aa-terminal-balanced48-r1-crazyglm_glm52_fairr23_network_recovery-retry-1783629953475289832-453056",
+      "score": 0.0,
+      "status": "harness_error",
+      "task": "dna-insert",
+      "trialId": "dna-insert__H5Lgu6J",
+      "validForScore": false
+    }
+  ],
+  "score": null,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr23_network_recovery-retry-1783629953353495712-453052",
+    "jobs/aa-terminal-balanced48-r1-crazyglm_glm52_fairr23_network_recovery-retry-1783629953475289832-453056"
+  ],
+  "statusCounts": {
+    "harness_error": 2
+  },
+  "successes": 0,
+  "tasksSeen": 2,
+  "validTasks": 0,
+  "wilson95": [
+    0.0,
+    1.0
+  ]
+}

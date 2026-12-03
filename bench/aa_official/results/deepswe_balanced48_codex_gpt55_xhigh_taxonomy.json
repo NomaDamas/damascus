@@ -1,0 +1,145 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-A-retry",
+      "score": 1.0,
+      "status": "solved",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__5GWkNAv",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraA-part1",
+      "score": 1.0,
+      "status": "solved",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__cBYsSJL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraA-part1",
+      "score": 1.0,
+      "status": "solved",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__8cKFEKe",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraA-part2",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__ka7kXHV",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-A-retry",
+      "score": 1.0,
+      "status": "solved",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__rEPVR9n",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraA-part2",
+      "score": 1.0,
+      "status": "solved",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__MfEG7z6",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__9vTKD8L",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__XNWAS58",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraB-part1",
+      "score": 1.0,
+      "status": "solved",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__dFU37Ru",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraB-part1",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__hJUimcA",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-C-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__sQiBDm4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-C-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__TtVik4z",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-D-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__jtR7mXx",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraB-part2",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__vpMJjrc",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-quick-codex-gpt55xhigh-D-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__3HpYFm4",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-codex-gpt55xhigh-extraB-part2",
+      "score": 1.0,
+      "status": "solved",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__Z8NUAEq",
+      "validForScore": true
+    }
+  ],
+  "score": 0.625,
+  "statusCounts": {
+    "failed_verifier": 6,
+    "solved": 10
+  },
+  "successes": 10.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.3864064709793481,
+    0.815190174452472
+  ]
+}

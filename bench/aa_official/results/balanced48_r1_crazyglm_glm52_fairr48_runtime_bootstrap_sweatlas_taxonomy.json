@@ -1,0 +1,156 @@
+{
+  "comboKey": "crazyglm_glm52_fairr48_runtime_bootstrap",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r48 shell-safe verifier with scripting runtime bootstrap",
+  "component": "sweatlas",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 1,
+  "rows": [
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017124485078148-2375701",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a5",
+      "trialId": "task-6905333b74f22949d97ba9a5__ZwkjoMK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022489076233955-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__j373kmB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022489076233955-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__cppUuGB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022489076233955-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__Fc8Chxm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022489076233955-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9bf",
+      "trialId": "task-6905333b74f22949d97ba9bf__NcJpDww",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022595195559640-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__LVUgw9C",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022595195559640-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9ce",
+      "trialId": "task-6905333b74f22949d97ba9ce__vz5isxy",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022595195559640-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9d0",
+      "trialId": "task-6905333b74f22949d97ba9d0__dsmaNjL",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022595195559640-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9dd",
+      "trialId": "task-6905333b74f22949d97ba9dd__rKHQfhs",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022693015029086-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__qop2FSZ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022693015029086-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__8kxdpzE",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022693015029086-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__4ef9xuN",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022693015029086-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa04",
+      "trialId": "task-6905333b74f22949d97baa04__yFmJcME",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022790455708297-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa15",
+      "trialId": "task-6905333b74f22949d97baa15__oKkoLXc",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022790455708297-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__KK8eNhw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022790455708297-3108710",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa23",
+      "trialId": "task-6905333b74f22949d97baa23__MYEKiUY",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784017124485078148-2375701",
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022489076233955-3108710",
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022595195559640-3108710",
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022693015029086-3108710",
+    "jobs/aa-sweatlas-balanced48-r1-crazyglm_glm52_fairr48_runtime_bootstrap-retry-1784022790455708297-3108710"
+  ],
+  "statusCounts": {
+    "failed_verifier": 16
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.0,
+    0.19361341827271994
+  ]
+}

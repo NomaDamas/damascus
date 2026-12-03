@@ -1,0 +1,24 @@
+{
+  "action_counts": {
+    "bash": 2,
+    "finish": 1,
+    "list": 1,
+    "read": 1
+  },
+  "answer": "summary.csv already generated at /app/summary.csv with correct structure and counts:\nperiod,severity,count\ntoday,ERROR,414\ntoday,WARNING,463\ntoday,INFO,1433\nlast_7_days,ERROR,3559\nlast_7_days,WARNING,4020\nlast_7_days,INFO,12203\nlast_30_days,ERROR,11432\nlast_30_days,WARNING,12847\nlast_30_days,INFO,38702\nmonth_to_date,ERROR,5594\nmonth_to_date,WARNING,6327\nmonth_to_date,INFO,19420\ntotal,ERROR,16774\ntotal,WARNING,18772\ntotal,INFO,56621",
+  "answer_out": null,
+  "claim_state": "SOTA-targeting",
+  "cost_usd": 0.0409011669,
+  "harness": "crazy-glm-agent-loop",
+  "model": "z-ai/glm-5.2",
+  "model_revision": "pinned-2026-06-23",
+  "publishable_sota": false,
+  "raw_log": "/logs/agent/crazy-glm-run/agent-loop-transcript.json",
+  "status": "finished",
+  "steps": 5,
+  "tokens": 24627,
+  "tool_action_count": 3,
+  "verification": null,
+  "verification_passed": null,
+  "wall_seconds": 14
+}

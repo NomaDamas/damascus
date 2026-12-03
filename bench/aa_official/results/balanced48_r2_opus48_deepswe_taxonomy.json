@@ -1,0 +1,175 @@
+{
+  "comboKey": "opus48",
+  "comboLabel": "Claude Code + Opus 4.8",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+      "score": 1.0,
+      "status": "solved",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__vnFm6sk",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+      "score": 1.0,
+      "status": "solved",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__sJvNdv5",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+      "score": 1.0,
+      "status": "solved",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__HhHd4Qh",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+      "score": 1.0,
+      "status": "solved",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__cEQGrYK",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__SJLQx75",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+      "score": 1.0,
+      "status": "solved",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__WzgjiZ3",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783281758",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__zULSy75",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783267208",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__5LPNKsH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783281758",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__hZWeBSQ",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783267208",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__g3G58mV",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783267208",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__BQJbQ8k",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783267208",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__HN9jTSQ",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783281758",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__KMdF9J8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783281758",
+      "score": 1.0,
+      "status": "solved",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__Gx2kEE8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783281758",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__8A5hKvT",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r2-opus48-retry-1783281758",
+      "score": 1.0,
+      "status": "solved",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__867wbRu",
+      "validForScore": true
+    }
+  ],
+  "score": 0.4375,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135325",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135380",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135523",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135588",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135641",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135691",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135737",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135936",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783135994",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783151864",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783152066",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783254106",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783254258",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783254501",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783264286",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783267208",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783268436",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783268531",
+    "jobs/aa-deepswe-balanced48-r2-opus48-retry-1783281758"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 3,
+    "failed_verifier": 6,
+    "solved": 7
+  },
+  "successes": 7.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.2309836333518552,
+    0.6682180439322347
+  ]
+}

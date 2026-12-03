@@ -1,0 +1,59 @@
+{
+  "comboKey": "ncode_glm52_fixed",
+  "comboLabel": "n-code + GLM-5.2 fixed OpenRouter reasoning output",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r2-ncode_glm52_fixed",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__UmuSrhj",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-ncode_glm52_fixed-retry-1783900392418795753-4034075",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__kWHBT5c",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-ncode_glm52_fixed-retry-1783900491895095835-4046817",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__EHFtMu8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-ncode_glm52_fixed-retry-1783900803093608123-4104753",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "dna-insert",
+      "trialId": "dna-insert__iTk3gJp",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r2-ncode_glm52_fixed",
+    "jobs/aa-terminal-balanced48-r2-ncode_glm52_fixed-retry-1783900392418795753-4034075",
+    "jobs/aa-terminal-balanced48-r2-ncode_glm52_fixed-retry-1783900491895095835-4046817",
+    "jobs/aa-terminal-balanced48-r2-ncode_glm52_fixed-retry-1783900803093608123-4104753"
+  ],
+  "statusCounts": {
+    "failed_verifier": 4
+  },
+  "successes": 0.0,
+  "tasksSeen": 4,
+  "validTasks": 4,
+  "wilson95": [
+    0.0,
+    0.48990002040399916
+  ]
+}

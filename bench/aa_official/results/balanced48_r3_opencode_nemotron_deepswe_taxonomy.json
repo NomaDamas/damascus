@@ -1,0 +1,160 @@
+{
+  "comboKey": "opencode_nemotron",
+  "comboLabel": "opencode + Nemotron-3-Ultra-550B",
+  "component": "deepswe",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "anko-default-function-arguments",
+      "trialId": "anko-default-function-arguments__2cyvLXm",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "arcane-drift-detection-baselines",
+      "trialId": "arcane-drift-detection-baselines__VbRGeZi",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "bandit-incremental-cache-control",
+      "trialId": "bandit-incremental-cache-control__J6QoCcr",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "clack-async-autocomplete-options",
+      "trialId": "clack-async-autocomplete-options__bX7ynW5",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "dateutil-rfc5545-timezone-interop",
+      "trialId": "dateutil-rfc5545-timezone-intero__6EZfhef",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "drizzle-orm-window-function-builders",
+      "trialId": "drizzle-orm-window-function-buil__5r9h5hr",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "NonZeroAgentExitCodeError",
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+      "score": 0.0,
+      "status": "agent_nonzero_exit",
+      "task": "eicrud-keyset-pagination-cursor",
+      "trialId": "eicrud-keyset-pagination-cursor__cUDvKVW",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "gql-incremental-graphql-delivery",
+      "trialId": "gql-incremental-graphql-delivery__UvS2m6T",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "httpx-deterministic-cookie-store",
+      "trialId": "httpx-deterministic-cookie-store__gwnFzaB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "ipython-session-bundle-replay",
+      "trialId": "ipython-session-bundle-replay__DZeV2eX",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "kea-atomic-signal-selectors",
+      "trialId": "kea-atomic-signal-selectors__ATqeBnP",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "koota-composite-trait-aspects",
+      "trialId": "koota-composite-trait-aspects__ZUSqEM8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "meriyah-explicit-resource-declarations",
+      "trialId": "meriyah-explicit-resource-declar__5gpL6v8",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "returns-validated-error-accumulation",
+      "trialId": "returns-validated-error-accumula__RbihRPt",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "updo-policy-alerting",
+      "trialId": "updo-policy-alerting__uyeV5Kw",
+      "validForScore": true
+    },
+    {
+      "job": "aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "wazero-multi-module-snapshots",
+      "trialId": "wazero-multi-module-snapshots__Yw7JdGD",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783422017",
+    "jobs/aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783441170",
+    "jobs/aa-deepswe-balanced48-r3-opencode_nemotron-retry-1783451362"
+  ],
+  "statusCounts": {
+    "agent_nonzero_exit": 1,
+    "agent_timeout": 3,
+    "failed_verifier": 12
+  },
+  "successes": 0.0,
+  "tasksSeen": 16,
+  "validTasks": 16,
+  "wilson95": [
+    0.0,
+    0.19361341827271994
+  ]
+}

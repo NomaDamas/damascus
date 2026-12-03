@@ -1,0 +1,81 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9a9",
+      "trialId": "task-6905333b74f22949d97ba9a9__2bgysDB",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9ac",
+      "trialId": "task-6905333b74f22949d97ba9ac__LaRyE2E",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9b3",
+      "trialId": "task-6905333b74f22949d97ba9b3__WQKT2DR",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-A-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9cd",
+      "trialId": "task-6905333b74f22949d97ba9cd__u9pBMUH",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9eb",
+      "trialId": "task-6905333b74f22949d97ba9eb__FRDvxwt",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 1.0,
+      "status": "solved",
+      "task": "task-6905333b74f22949d97ba9f1",
+      "trialId": "task-6905333b74f22949d97ba9f1__ZexWbJq",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97ba9fc",
+      "trialId": "task-6905333b74f22949d97ba9fc__M6stFoS",
+      "validForScore": true
+    },
+    {
+      "job": "aa-sweatlas-quick-codex-gpt55xhigh-B-foreground",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "task-6905333b74f22949d97baa22",
+      "trialId": "task-6905333b74f22949d97baa22__oCaLaMp",
+      "validForScore": true
+    }
+  ],
+  "score": 0.5,
+  "statusCounts": {
+    "failed_verifier": 4,
+    "solved": 4
+  },
+  "successes": 4.0,
+  "tasksSeen": 8,
+  "validTasks": 8,
+  "wilson95": [
+    0.21521252682444186,
+    0.7847874731755582
+  ]
+}

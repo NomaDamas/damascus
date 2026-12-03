@@ -1,0 +1,262 @@
+{
+  "task_set": "codex-local-hard-v6",
+  "harness": "claude-code scorecard runner",
+  "model": "claude-opus-4-8",
+  "score": 39,
+  "max_score": 60,
+  "failed": [
+    "canonical_query",
+    "csv_fields",
+    "edge_case_01",
+    "edge_case_02",
+    "edge_case_03",
+    "edge_case_04",
+    "edge_case_05",
+    "edge_case_07",
+    "edge_case_08",
+    "edge_case_09",
+    "edge_case_10",
+    "edge_case_11",
+    "edge_case_12",
+    "edge_case_13",
+    "edge_case_14",
+    "edge_case_15",
+    "edge_case_16",
+    "edge_case_17",
+    "edge_case_18",
+    "edge_case_19",
+    "edge_case_20"
+  ],
+  "stage_rows": [
+    {
+      "stage": "base",
+      "returncode": 0,
+      "seconds": 44.6
+    },
+    {
+      "stage": "calibration",
+      "returncode": 0,
+      "seconds": 65.3
+    },
+    {
+      "stage": "adversarial",
+      "returncode": 0,
+      "seconds": 86.8
+    },
+    {
+      "stage": "saturation",
+      "returncode": 0,
+      "seconds": 44.3
+    },
+    {
+      "stage": "edge",
+      "returncode": 0,
+      "seconds": 46.1
+    }
+  ],
+  "seconds": 287.1,
+  "answer": {
+    "slug_outputs": [
+      "hello-glm",
+      "untitled",
+      "a-b-test"
+    ],
+    "rust_sum_body": "slice.iter().flatten().sum()",
+    "retry_attempts": [
+      1,
+      2,
+      3
+    ],
+    "topo_order": [
+      "parse",
+      "typecheck",
+      "unit-test",
+      "package"
+    ],
+    "merged_config": {
+      "a": 1,
+      "b": 3,
+      "c": 4
+    },
+    "window_sums": [
+      6,
+      9,
+      12
+    ],
+    "semver_order": [
+      "1.9.9",
+      "1.10.0",
+      "2.0.0-alpha",
+      "2.0.0"
+    ],
+    "redacted_log": "user=alice token=[REDACTED] path=/tmp/x",
+    "cache_decisions": [
+      "miss",
+      "hit",
+      "miss",
+      "miss"
+    ],
+    "json_patch_result": [
+      "a",
+      "B",
+      "c",
+      "d"
+    ],
+    "sha256_hex": "f1d847d38d1190d94413f01fa20fc09c0202c8639bd80df88401ddfe0c8d4016",
+    "base64url": "AP8QY2Fs",
+    "stable_sort_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "json_pointer_values": [
+      20,
+      {
+        "x": 1
+      }
+    ],
+    "utf8_prefix_7_bytes": "aé日",
+    "interval_union": [
+      [
+        1,
+        7
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "sql_three_valued_results": [
+      "unknown",
+      "unknown",
+      "true"
+    ],
+    "leaky_bucket_admissions": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "json_patch_error": "remove of array index 3 out of bounds (length 2)",
+    "canonical_query": "=&a=1&a=3&b=two%20words",
+    "csv_fields": [
+      "alpha",
+      "b,c",
+      "d\"e"
+    ],
+    "path_normalized": "/srv/app/logs",
+    "glob_matches": [
+      "src/lib.rs",
+      "src/bin/main.rs",
+      "src/bin/tools/mod.rs"
+    ],
+    "shortest_path_len": 4,
+    "critical_path_duration": 12,
+    "lww_value": "bravo",
+    "roman_numerals": [
+      "CMXLIV",
+      "MMMCMXCIX"
+    ],
+    "running_medians": [
+      5,
+      10,
+      5,
+      4
+    ],
+    "cidr_contains": [
+      true,
+      false
+    ],
+    "dependency_batches": [
+      [
+        "A",
+        "B",
+        "E"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "python_slices": [
+      "bd",
+      "fdb",
+      "fd"
+    ],
+    "js_event_loop_order": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "cron_next_times": [
+      "2026-06-22T09:45",
+      "2026-06-22T10:00",
+      "2026-06-22T10:15",
+      "2026-06-22T10:30",
+      "2026-06-22T10:45"
+    ],
+    "protobuf_varint": 300,
+    "html_escaped": "&lt;a&amp;b &quot;c&quot;&gt;",
+    "url_resolved": "https://ex.com/a/d?y=2#z",
+    "c3_mro": [
+      "D",
+      "B",
+      "C",
+      "A",
+      "O"
+    ],
+    "regex_captures": [
+      {
+        "area": null,
+        "local": "555-0100"
+      },
+      {
+        "area": "212",
+        "local": "555-0100"
+      }
+    ],
+    "scc_groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "E"
+      ]
+    ],
+    "http_cache_fresh": [
+      true,
+      false
+    ],
+    "edge_case_answers": [
+      "SUM(orders.minor_cents) AS total_minor_cents",
+      "Concatenation yields ...WHERE name='x'; DROP TABLE audit_log;--' so the quote closes the literal, the DROP executes, and -- comments out the trailing quote; fix with a parameterized query/bind variable.",
+      "WHERE right.id IS NOT NULL discards the NULL-padded unmatched rows, so the LEFT JOIN degrades to an INNER JOIN and left rows with no match are no longer preserved.",
+      "r is an immutable borrow of v that is still live at println!, but v.push(1) needs a mutable borrow (and may reallocate, invalidating r); a shared and mutable borrow cannot coexist, so the borrow checker rejects it.",
+      "NFC: single code point U+00E9 (é). NFD: U+0065 U+0301 (e + combining acute accent).",
+      "18446744073709551616",
+      "READ COMMITTED allows non-repeatable reads: re-reading the same row in a transaction can return a different value committed by another transaction. REPEATABLE READ prevents them: the same row reads consistently for the whole transaction.",
+      "COPY bakes a static snapshot into the image at build time; a bind mount overlays the host directory onto /app/config at runtime, shadowing/masking the COPY'd files so the host content wins.",
+      "Kubernetes runs the preStop hook, sends SIGTERM, waits terminationGracePeriodSeconds (default 30s), then sends SIGKILL if the process is still running.",
+      "Data race on shared memory; dereferencing a dangling/null/unaligned pointer; producing an invalid value (e.g., a bool that isn't 0/1 or reading uninitialized memory) via unsafe.",
+      "GET is safe and idempotent. PUT is idempotent but not safe.",
+      "No; exactly-once delivery is not guaranteed in distributed systems. Use at-least-once delivery with idempotent consumers / deduplication via idempotency keys (effectively-once processing).",
+      "Leading zero like 01; bare leading-dot/trailing-dot like .5 or 1.; non-numeric tokens like NaN, Infinity, +1, or 0x1f.",
+      "mtime has coarse resolution, can be set arbitrarily (touch/restore can move it backward), two different contents can share an mtime, and content can change without it updating; use a content hash or strong ETag instead.",
+      "When writable.write() returns false, stop writing and wait for the 'drain' event before resuming.",
+      "UTF-16 code units: 4 (A=1, 🙂=2 as a surrogate pair, B=1). Unicode scalar values: 3 (U+0041, U+1F642, U+0042).",
+      "Pass only the specific secret via an environment variable or a dedicated pipe/fd scoped to that child, not on argv (visible in ps) and not by inheriting the parent's whole environment.",
+      "None exists; a topological ordering is only defined for a DAG, so a cyclic dependency cannot be topologically sorted.",
+      "Use a monotonic clock for durations; wall-clock time can jump forward/backward (NTP, DST, leap seconds) and yield wrong or negative elapsed times.",
+      "137 = 128 + 9, i.e., the process was terminated by SIGKILL (signal 9), commonly the OOM killer or an enforced container/memory limit."
+    ]
+  }
+}

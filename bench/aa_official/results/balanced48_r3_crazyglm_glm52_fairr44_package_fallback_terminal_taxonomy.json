@@ -1,0 +1,41 @@
+{
+  "comboKey": "crazyglm_glm52_fairr44_package_fallback",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r44 package fallback",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 3,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r3-crazyglm_glm52_fairr44_package_fallback-retry-1783948921991656507-3056259",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "compile-compcert",
+      "trialId": "compile-compcert__h3Bw3FG",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r3-crazyglm_glm52_fairr44_package_fallback-retry-1783952329826703236-3441791",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "headless-terminal",
+      "trialId": "headless-terminal__5rpoDoy",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r3-crazyglm_glm52_fairr44_package_fallback-retry-1783948921991656507-3056259",
+    "jobs/aa-terminal-balanced48-r3-crazyglm_glm52_fairr44_package_fallback-retry-1783952329826703236-3441791"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

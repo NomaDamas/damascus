@@ -1,0 +1,43 @@
+{
+  "invalidTasks": 0,
+  "rows": [
+    {
+      "job": "aa-terminal-aa_mini9-r7-munocode_glm52-build-pov-ray",
+      "score": 1.0,
+      "status": "solved",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__S2WDmww",
+      "validForScore": true
+    },
+    {
+      "exceptionType": "AgentTimeoutError",
+      "job": "aa-terminal-aa_mini9-r7-munocode_glm52-path-tracing-reverse",
+      "score": 0.0,
+      "status": "agent_timeout",
+      "task": "path-tracing-reverse",
+      "trialId": "path-tracing-reverse__WQMuAzz",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-aa_mini9-r7-munocode_glm52-sam-cell-seg",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "sam-cell-seg",
+      "trialId": "sam-cell-seg__gcgBAUU",
+      "validForScore": true
+    }
+  ],
+  "score": 0.3333333333333333,
+  "statusCounts": {
+    "agent_timeout": 1,
+    "failed_verifier": 1,
+    "solved": 1
+  },
+  "successes": 1.0,
+  "tasksSeen": 3,
+  "validTasks": 3,
+  "wilson95": [
+    0.0614903152761605,
+    0.7923450448735121
+  ]
+}

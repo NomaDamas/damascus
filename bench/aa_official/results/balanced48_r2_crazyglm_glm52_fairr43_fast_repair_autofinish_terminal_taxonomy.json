@@ -1,0 +1,44 @@
+{
+  "comboKey": "crazyglm_glm52_fairr43_fast_repair_autofinish",
+  "comboLabel": "Crazy GLM + GLM-5.2 fair fresh run r43 fast repair autofinish",
+  "component": "terminal",
+  "invalidTasks": 0,
+  "profile": "balanced48",
+  "repeat": 2,
+  "rows": [
+    {
+      "job": "aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783940103942205532-2079353",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "build-pov-ray",
+      "trialId": "build-pov-ray__g8MvNGh",
+      "validForScore": true
+    },
+    {
+      "job": "aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783932916715896837-1319783",
+      "score": 0.0,
+      "status": "failed_verifier",
+      "task": "chess-best-move",
+      "trialId": "chess-best-move__uuMeuWo",
+      "validForScore": true
+    }
+  ],
+  "score": 0.0,
+  "sourceJobs": [
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783931145469831876-1136594",
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783932916715896837-1319783",
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783939306225323203-1993501",
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783939826754403487-2045667",
+    "jobs/aa-terminal-balanced48-r2-crazyglm_glm52_fairr43_fast_repair_autofinish-retry-1783940103942205532-2079353"
+  ],
+  "statusCounts": {
+    "failed_verifier": 2
+  },
+  "successes": 0.0,
+  "tasksSeen": 2,
+  "validTasks": 2,
+  "wilson95": [
+    0.0,
+    0.6576280471103807
+  ]
+}

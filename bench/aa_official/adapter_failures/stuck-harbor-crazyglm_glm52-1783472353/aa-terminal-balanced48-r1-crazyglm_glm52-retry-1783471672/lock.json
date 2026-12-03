@@ -1,0 +1,206 @@
+{
+    "schema_version": 1,
+    "created_at": "2026-07-08T00:47:54.104377Z",
+    "harbor": {
+        "version": "0.16.1",
+        "is_editable": false
+    },
+    "invocation": [
+        "/home/cheol/.local/bin/harbor",
+        "run",
+        "--dataset",
+        "terminal-bench@2.0",
+        "--agent-import-path",
+        "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+        "--model",
+        "z-ai/glm-5.2",
+        "--n-concurrent",
+        "4",
+        "--job-name",
+        "aa-terminal-balanced48-r1-crazyglm_glm52-retry-1783471672",
+        "--yes",
+        "--include-task-name",
+        "feal-differential-cryptanalysis",
+        "--include-task-name",
+        "headless-terminal",
+        "--include-task-name",
+        "install-windows-3.11",
+        "--include-task-name",
+        "llm-inference-batching-scheduler",
+        "--agent-timeout-multiplier",
+        "1.0"
+    ],
+    "n_concurrent_trials": 4,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "VerifierTimeoutError",
+            "RewardFileEmptyError",
+            "VerifierOutputParseError",
+            "ApiUsageLimitError",
+            "AgentTimeoutError",
+            "RewardFileNotFoundError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "task": {
+                "name": "llm-inference-batching-scheduler",
+                "type": "git",
+                "digest": "sha256:8431edee8deaaf215f2ad53ad3384a50337f67a55bed2255315ac34e535f3932",
+                "source": "terminal-bench",
+                "path": "llm-inference-batching-scheduler",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "headless-terminal",
+                "type": "git",
+                "digest": "sha256:3b3121c308622cb7512eff792d4f62bfe2abe3d95af4af2c9c4ce5d20b580faf",
+                "source": "terminal-bench",
+                "path": "headless-terminal",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "install-windows-3.11",
+                "type": "git",
+                "digest": "sha256:8c94fd5fb4cc3c0a44ee7fea04ce2b295319a6c7ea9c071ec4fb08d456c19f7f",
+                "source": "terminal-bench",
+                "path": "install-windows-3.11",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "feal-differential-cryptanalysis",
+                "type": "git",
+                "digest": "sha256:eacf0f43b76f517f5a831d4f673e72c3ffadacfaf549b9ea2d6fd6d80442853f",
+                "source": "terminal-bench",
+                "path": "feal-differential-cryptanalysis",
+                "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+                "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_timeout_multiplier": 1.0,
+            "agent": {
+                "import_path": "bench.aa_official.crazy_glm_agent:CrazyGlmAgent",
+                "model_name": "z-ai/glm-5.2",
+                "skills": [],
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        }
+    ]
+}
